@@ -1,3 +1,8 @@
 # Weather at the Wise40 Observatory
 
-The observatory is equipped with its own _VantagePro2_ weather station, by the **Davis Instrumentation** company.  The station is connected via a serial port to the `weather-pc` computer.
+In order to have a comprehensive weather gathering subsystem for the Wise40 we use:
+* A [[VantagePro2|vantagepro]] weather station, by the **Davis Instrumentation** company.
+* A [[Boltwood CloudSensor|boltwood]] weather station.
+* An [[ASCOM ObservingConditions Hub|observingconditionshub]] configured to use the data from the two stations above.
+* A [[SafeToOpen|safetoimage]] ASCOM SafetyMonitor driver that decides whether it is safe to open the dome.
+* A [[SafeToImage|safetoimage]] ASCOM SafetyMonitor driver that decides whether it is safe to take images.
