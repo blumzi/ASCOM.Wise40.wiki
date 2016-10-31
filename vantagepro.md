@@ -21,9 +21,29 @@ The template file makes WeatherLink output the values of all its internal variab
 * Temperature (inside)
 
 ## Preliminary setup on the `weather-pc`
+
+### Copy template file to `weather-pc`
+
+Copy the [template file] (https://github.com/blumzi/ASCOM.Wise40/blob/master/DavisVantage/Template%20and%20Sample/Weather_Wise40_Vantage_Pro.htx) to `C:\WeatherLink\Vantagep\Templates\Weather_Wise40_Vantage_Pro.htx` on `weather-pc`
+
+### Setup WeatherLink on `weather-pc`
+
 * Open the _WeatherLink_ application
 * Select *Setup* on the main menu
 * Select *Internet Settings* in the drop-down menu
-[[ https://github.com/blumzi/ASCOM.Wise40/DavisVantage/Documents/Images/Setup/Internet%20Settings.PNG ]]
+
+![Internet Settings](https://github.com/blumzi/ASCOM.Wise40/blob/master/DavisVantage/Documents/Images/Setup/Internet%20Settings.PNG)
+
+Make sure the highlighted values are correct.
+
+Press the _Configure_ button for _Profile1_ to configure the data that gets reported.
+
+![Configure Profile 1](https://github.com/blumzi/ASCOM.Wise40/blob/master/DavisVantage/Documents/Images/Setup/Data Upload%20fort%20Profile%201.PNG)
+
+Press the *Select Template Files* button for the next screen
+
+![Select Template Files](https://github.com/blumzi/ASCOM.Wise40/blob/master/DavisVantage/Documents/Images/Setup/Weather%20Template%20Files%20for%20Data%20Upload%20Profile%201.PNG)
+
+Again, make sure both paths on the form and the file extension are correct.
 
 ## The VantagePro ASCOM driver
