@@ -1,0 +1,18 @@
+# Welcome to the __**ASCOM.Wise40**__ wiki!
+
+The motivation for this project was to re-automatize the ***Wise 40inch Observatory*** in a ASCOM compliant manner.
+
+The project spans a wide range of old and new hardware components, and a whole set of new software modules.
+
+This Wiki details the project's various setups, procedures and general common knowledge.
+
+Generally speaking, the project comprises:
+* A bunch of ASCOM drivers for:
+
+ * The 40 inch telescope
+ * The observatory's dome
+ * The focuser
+ * [[Weather stations|weather]]
+ * Safety
+
+* A Dashboard to rule-them-all
