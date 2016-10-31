@@ -24,5 +24,6 @@ The template file makes WeatherLink output the values of all its internal variab
 * Open the _WeatherLink_ application
 * Select *Setup* on the main menu
 * Select *Internet Settings* in the drop-down menu
+![blah](https://github.com/blumzi/ASCOM.Wise40/DavisVantage/Documents/Images/Setup/Internet Settings.PNG)
 
 ## The VantagePro ASCOM driver
