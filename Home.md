@@ -8,7 +8,7 @@ This Wiki details the project's various setups, procedures and general common kn
 
 Generally speaking, the project comprises:
 * Some [[computers|computers]]
-* A bunch of ASCOM drivers for:
+* A bunch of [[ASCOM drivers|ascomdrivers]] for:
 
  * The 40 inch telescope
  * The observatory's dome
