@@ -1,6 +1,6 @@
 # Welcome to the __**ASCOM.Wise40**__ wiki!
 
-The motivation for this project was to re-automatize the ***Wise 40inch Observatory*** at Mizpe Ramon, Israel, in an ASCOM compliant manner.
+The motivation for this project was to re-automatize the ***Wise 40inch Observatory*** at Mizpe Ramon, Israel (see the [Wise web-site](https://physics.tau.ac.il/astrophysics/wise_observatory)) in an ASCOM compliant manner.
 
 The project spans a wide range of old and new hardware components, and a whole set of new software modules.
 
