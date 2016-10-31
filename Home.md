@@ -7,6 +7,7 @@ The project spans a wide range of old and new hardware components, and a whole s
 This Wiki details the project's various setups, procedures and general common knowledge.
 
 Generally speaking, the project comprises:
+* Some [[computers|computers]]
 * A bunch of ASCOM drivers for:
 
  * The 40 inch telescope
