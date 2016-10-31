@@ -17,3 +17,4 @@ Generally speaking, the project comprises:
  * Safety
 
 * A Dashboard to rule-them-all
+* An ASCOM Remote Server
