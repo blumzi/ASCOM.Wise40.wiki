@@ -30,20 +30,30 @@ Copy the [template file] (https://github.com/blumzi/ASCOM.Wise40/blob/master/Dav
 
 * Open the _WeatherLink_ application
 * Select *Setup* on the main menu
-* Select *Internet Settings* in the drop-down menu
+
+#### Internet Settings
+Select *Internet Settings* in the drop-down menu
 
 ![Internet Settings](https://github.com/blumzi/ASCOM.Wise40/blob/master/DavisVantage/Documents/Images/Setup/Internet%20Settings.PNG)
 
 Make sure the highlighted values are correct.
 
-Press the _Configure_ button for _Profile1_ to configure the data that gets reported.
+#### Configure the Data Profile
+
+We use only the _Profile 1_ data profile. Press the *Configure* button for _Profile1_ to configure the data that gets reported.
 
 ![Configure Profile 1](https://github.com/blumzi/ASCOM.Wise40/blob/master/DavisVantage/Documents/Images/Setup/Data Upload%20fort%20Profile%201.PNG)
 
+#### Templates
+
+We use a single report based on a Web page template, the one we have uploaded to the `weather-pc` in a [previous step|vantagepro/copy-template-file-to-weather-pc].
 Press the *Select Template Files* button for the next screen
 
 ![Select Template Files](https://github.com/blumzi/ASCOM.Wise40/blob/master/DavisVantage/Documents/Images/Setup/Weather%20Template%20Files%20for%20Data%20Upload%20Profile%201.PNG)
 
 Again, make sure both paths on the form and the file extension are correct.
 
+Press ***OK*** twice to get back to the **Internet Settings** window and press the ***Internet Connection Settings*** button (upper right side of the window).  You get:
+
+![Internet Connection Settings](https://github.com/blumzi/ASCOM.Wise40/blob/master/DavisVantage/Documents/Images/Setup/Internet%20Connection%20Settings.PNG)
 ## The VantagePro ASCOM driver
