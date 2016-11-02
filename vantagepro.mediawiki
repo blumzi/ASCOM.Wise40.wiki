@@ -58,4 +58,4 @@ Press ''OK'' twice to get back to the '''Internet Settings''' window and press t
 
 [[https://github.com/blumzi/ASCOM.Wise40/blob/master/DavisVantage/Documents/Images/Setup/Internet%20Connection%20Settings.PNG|Internet Connection Settings]]
 
-== The VantagePro '''ASCOM''' driver ==
+= The VantagePro '''ASCOM''' driver =
