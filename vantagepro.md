@@ -46,7 +46,7 @@ We use only the _Profile 1_ data profile. Press the *Configure* button for _Prof
 
 #### Templates
 
-We use a single report based on a Web page template, the one we have uploaded to the `weather-pc` in a [previous step|vantagepro/copy-template-file-to-weather-pc].
+We use a single report based on a Web page template, the one we have uploaded to the `weather-pc` in a [[previous step|vantagepro#copy-template-file-to-weather-pc]].
 Press the *Select Template Files* button for the next screen
 
 ![Select Template Files](https://github.com/blumzi/ASCOM.Wise40/blob/master/DavisVantage/Documents/Images/Setup/Weather%20Template%20Files%20for%20Data%20Upload%20Profile%201.PNG)
