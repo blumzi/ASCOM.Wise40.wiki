@@ -34,7 +34,7 @@ Copy the [https://github.com/blumzi/ASCOM.Wise40/blob/master/DavisVantage/Templa
 ==== Internet Settings ====
 Select ''Internet Settings'' in the drop-down menu
 
-[[https://github.com/blumzi/ASCOM.Wise40/blob/master/DavisVantage/Documents/Images/Setup/Internet%20Settings.PNG|Internet Settings]])
+[[https://github.com/blumzi/ASCOM.Wise40/blob/master/DavisVantage/Documents/Images/Setup/Internet%20Settings.PNG|Internet Settings]]
 
 Make sure the highlighted values are correct.
 
