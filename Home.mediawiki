@@ -8,12 +8,12 @@ This Wiki details the project's various setups, procedures and general common kn
 
 Generally speaking, the project comprises:
 * Some [[computers|computers]]
-* A bunch of [[ASCOM drivers|ascomdrivers]] for:
+* A bunch of [[ascomdrivers|ASCOM drivers]] for:
 
 ** The 40 inch telescope
 ** The observatory's dome
 ** The focuser
-** [[Weather stations|weather]]
+** [[weather|Weather stations]]
 ** Safety
 
 * A Dashboard to rule-them-all
