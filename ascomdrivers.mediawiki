@@ -11,4 +11,4 @@ Each of the '''ASCOM''' drivers has its own ''Setup'' window where the user can:
 * Save the configuration to the driver's profile
 
 # The Profile Explorer
-'''ASCOM'''provides a '''Profile Explorer''' tool that allows the user to see (and alter) the drivers' profiles directly. 
+'''ASCOM''' provides a ''Profile Explorer'' tool that allows the user to see (and change) the drivers' profiles directly. 
