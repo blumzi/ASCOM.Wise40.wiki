@@ -1,0 +1,14 @@
+= ASCOM Drivers =
+
+The [http://www.ascom-standards.org/ ASCOM Organization] provides:
+* Development rules and frameworks
+* Protocol definitions
+for the development of hardware drivers for various astronomical observatory components.
+
+# Setup Windows
+Each of the '''ASCOM''' drivers has its own ''Setup'' window where the user can:
+* Configure the driver
+* Save the configuration to the driver's profile
+
+# The Profile Explorer
+'''ASCOM'''provides a '''Profile Explorer''' tool that allows the user to see (and alter) the drivers' profiles directly. 
