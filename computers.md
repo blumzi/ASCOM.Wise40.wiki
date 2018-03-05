@@ -8,8 +8,8 @@ Mainly due to historical reasons, more than one computers are involved:
  * An ASCOM ObservingConditions Hub
  * The ASCOM Remote Server
  * The **ACP** observatory control software and **FocusMax**.
+ * The ***WeatherLink*** software that controls a **VantagePro2** weather station (via RS-232).
 
-* The `weather-pc` computer is hooked via a serial line to a **VantagePro2** weather station, controlled by the ***WeatherLink*** software.
 * The `neo-pc` computer is hooked via USB to a **Boltwood CloudSensor** station, controlled by the ***ClarityII*** software package.
 
-The controlling software packages on both weather computers are configured to produce periodical reports in folders that are shared with `dome-ctlr` on the local network.
+The software packages controlling the weather stations are configured to produce periodical reports that get parsed by the ASCOM ObservingConditions drivers.
