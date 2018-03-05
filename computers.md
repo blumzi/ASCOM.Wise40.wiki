@@ -2,8 +2,8 @@
 
 Mainly due to historical reasons, more than one computers are involved:
 
-* The `dome-ctlr` computer runs:
- * The ASCOM dome, telescope and focuser drivers
+* The `dome-pc` computer runs:
+** The ASCOM dome, telescope and focuser drivers
  * The Wise40 Dashboard
  * An ASCOM ObservingConditions Hub
  * The ASCOM Remote Server
