@@ -10,4 +10,10 @@ The decision is based on:
 A few internal and external entities call the <code>IsSafe</code> method and act accordingly
 
 === The Wise40.Dome driver ===
-The dome driver will accept requests to open the shutter only if ''SafeToOperate'' replies with it <code>IsSafe=True</code>
+The dome driver will accept requests to open the shutter only if <code>SafeToOperate.IsSafe</code> replies with it <code>True</code>
+
+=== External Observatory Management Software ===
+External Observatory automation entities, such as '''LCO''' and maybe '''ACP''' can make sure it is safe to operate the equipment by querying the state of <code>SafeToOperate.IsSafe</code>.  If the answer is <code>False</code> these entities may decide to abort any ongoing observations.
+
+=== The Observatory Monitor ===
+The Observatory Monitor can decide, based on <code>SafeToOperate.IsSafe</code> whether to park 
