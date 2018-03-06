@@ -37,5 +37,10 @@ The driver uses these limits to:
 ** Stops the movement (any active motors)
 ** Moves the tube, at Slew speed, in the direction opposite to the last movement, for one second.
 
+== Human Intervention via software ==
+The operator can use the Observatory Monitor console application to generate a <code>HumanIntervention</code> tag-file.  As long as this file exists the <code>Wise40.SafeToOperate</code> safety monitor (see below) will deem it not safe to operate the Observatory, disregarding its other inputs.
+
+As soon as the tag-file is removed <code>Wise40.SafeToOperate</code> will resume monitoring its other inputs.
+
 == The <code>Wise40.SafeToOperate</code> safety monitor ==
 The [[safetooperate|SafeToOperate]] ASCOM SafetyMonitor driver decides whether it is safe to operate the Observatory.
