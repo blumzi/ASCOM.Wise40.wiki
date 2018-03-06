@@ -14,7 +14,7 @@ The decision is based on the following inputs:
 A few internal and external entities read the <code>SafeToOperate.IsSafe</code> property and act accordingly
 
 * The Wise40.Dome driver will accept requests to open the shutter only if <code>SafeToOperate.IsSafe</code> is True.
-* Observatory Automation entities, such as '''LCO''' and maybe '''ACP''' should make sure it is safe to operate the equipment by querying the state of <code>SafeToOperate.IsSafe</code>.<br>
-  When observations workload becomes available the software should wait for <code>SafeToOperate.IsSafe</code> to become <code>True</code> before opening the dome shutter and start working.<br>
-  While the workload is in progress the software should periodically query <code>SafeToOperate.IsSafe</code> and abort operations if the conditions have become unsafe.
+* Observatory Automation entities, such as '''LCO''' and maybe '''ACP''' should make sure it is safe to operate the equipment by querying the state of <code>SafeToOperate.IsSafe</code>. <br>
+When observations workload becomes available the software should wait for <code>SafeToOperate.IsSafe</code> to become <code>True</code> before opening the dome shutter and start working.<br>
+While the workload is in progress the software should periodically query <code>SafeToOperate.IsSafe</code> and abort operations if the conditions have become unsafe.
 * The Observatory Monitor can decide, based on <code>SafeToOperate.IsSafe</code> (and other inputs) whether to park the equipment and close the dome shutter.
