@@ -1,13 +1,15 @@
-''SafeToOperate'' is a well-behaved ASCOM ''ObservingConditions'' driver.  It has a single method (<code>IsSafe</code>) that returns either ''True'' or ''False'' according to whether it is safe to operate the observatory.
+''SafeToOperate'' is a well-behaved ASCOM ''ObservingConditions'' driver.  It has a single method (<code>IsSafe</code>) that returns either ''True'' or ''False''.
 
-The decision is based on:
+It servers as a ''single-point-of-information''  as to whether it is safe to operate the ''Wise40'' Observatory.
+
+The decision is based on the following inputs:
 
 * A human intervention tag.  This tag overrides all the other inputs and, if present, makes the conditions not-safe.
 * Weather sensors from the two weather stations
 * The calculated Sun elevation
 
-== Uses ==
-A few internal and external entities call the <code>IsSafe</code> method and act accordingly
+== Users ==
+A few internal and external entities call the <code>SafeToOperate.IsSafe</code> method and act accordingly
 
 === The Wise40.Dome driver ===
 The dome driver will accept requests to open the shutter only if <code>SafeToOperate.IsSafe</code> replies with it <code>True</code>
@@ -15,5 +17,9 @@ The dome driver will accept requests to open the shutter only if <code>SafeToOpe
 === External Observatory Management Software ===
 External Observatory automation entities, such as '''LCO''' and maybe '''ACP''' can make sure it is safe to operate the equipment by querying the state of <code>SafeToOperate.IsSafe</code>.  If the answer is <code>False</code> these entities may decide to abort any ongoing observations.
 
+When the scheduling software has some workload to perform it will wait for <code>SafeToOperate.IsSafe</code> to become <code>True</code> before opening the dome shutter and start working.
+
+The software should periodically query <code>SafeToOperate.IsSafe</code> while the workload is in progress and abort if the conditions have become unsafe.
+
 === The Observatory Monitor ===
-The Observatory Monitor can decide, based on <code>SafeToOperate.IsSafe</code> whether to park 
+The Observatory Monitor can decide, based on <code>SafeToOperate.IsSafe</code> whether to park the equipment and close the dome shutter.
