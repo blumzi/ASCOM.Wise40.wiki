@@ -6,8 +6,7 @@ A few safety features are implemented, some by the hardware, most by the ASCOM d
 The telescope is equipped with a set of mercury limit switches which get triggered when the tube points too low.
 
 ; Caveat
-: Once triggered the mercury switches cannot be reset via computer control, only by MANUAL intervention.
-: The software limits should avoid triggering the mercury switches.
+: Once triggered the mercury switches cannot be reset via computer control, only by MANUAL intervention. The software limits should prevent triggering the mercury switches.
 
 == Computer control (maintenance switch) and Platform ==
 At the back of the Observatory's original console there is a large toggle switch.  It is used as a maintenance switch.  Whenever the observatory needs to be serviced the switch is moved to its ON setting.
