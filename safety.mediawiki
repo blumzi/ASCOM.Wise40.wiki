@@ -14,8 +14,8 @@ The <code>Wise40.ComputerControl.SafetyMonitor</code> ASCOM driver<code>IsSafe</
 * The platform is at its lowest position 
 
 === Clients ===
-Observatory automation entities, such as '''LCO''' and maybe '''ACP'' should not try to operate the observatory if <code>IsSafe</code> is OFF.
+Observatory automation entities, such as '''LCO''' and maybe '''ACP''' should not try to operate the observatory if <code>IsSafe</code> is <code>False</code>.
 
-The Wise40.Telescope and Wise40.Dome drivers check this SafetyMonitor internally and will not accepts to move any observatory parts if it is in maintenance mode.
+The <code>Wise40.Telescope</code> and <code>Wise40.Dome</code> drivers check this SafetyMonitor internally and will not move any observatory parts if it is in maintenance mode.
 
 * A [[safetooperate|SafeToOperate]] ASCOM SafetyMonitor driver that decides whether it is safe to operate the equipment.
