@@ -13,7 +13,7 @@ The decision is based on the following inputs:
 == Clients ==
 A few internal and external entities read the <code>SafeToOperate.IsSafe</code> property and act accordingly
 
-* The Wise40.Dome driver will accept requests to open the shutter only if <code>SafeToOperate.IsSafe</code> is  <code>True</code>
+* The Wise40.Dome driver will accept requests to open the shutter only if <code>SafeToOperate.IsSafe</code> is  <code>True</code>.
 
 * Observatory Automation entities, such as '''LCO''' and maybe '''ACP''' should make sure it is safe to operate the equipment by querying the state of <code>SafeToOperate.IsSafe</code>.
 
