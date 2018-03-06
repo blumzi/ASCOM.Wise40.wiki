@@ -2,6 +2,8 @@
 
 A few safety features are implemented, some by the hardware, most by the ASCOM drivers.
 
+== Hardware limit switches ==
+
 == Computer control (maintenance switch) and Platform ==
 At the back of the Observatory's original console there is a large toggle switch.  It is used as a maintenance switch.  Whenever the observatory needs to be serviced the switch is moved to its ON setting.
 
@@ -16,6 +18,6 @@ The <code>Wise40.ComputerControl.SafetyMonitor</code> ASCOM driver<code>IsSafe</
 === Clients ===
 Observatory automation entities, such as '''LCO''' and maybe '''ACP''' should not try to operate the observatory if <code>IsSafe</code> is <code>False</code>.
 
-The <code>Wise40.Telescope</code> and <code>Wise40.Dome</code> drivers check this SafetyMonitor internally and will not move any observatory parts if it is in maintenance mode.
+The <code>Wise40.Telescope</code> and <code>Wise40.Dome</code> drivers check this SafetyMonitor internally and will deny requests to move any observatory parts if it is in maintenance mode.
 
 * A [[safetooperate|SafeToOperate]] ASCOM SafetyMonitor driver that decides whether it is safe to operate the equipment.
