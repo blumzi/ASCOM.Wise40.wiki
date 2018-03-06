@@ -5,3 +5,6 @@ A few safety features are implemented, some by the hardware, most by the ASCOM d
 == Computer control ==
 The computer that controls the telescope, dome and focuser is connected to the actual hardware 
 via a set of relays, whose power can be toggled via a physical switch.
+
+
+* A [[safetooperate|SafeToOperate]] ASCOM SafetyMonitor driver that decides whether it is safe to operate the equipment.
