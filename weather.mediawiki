@@ -1,7 +1,7 @@
 = Weather at the Wise40 Observatory =
 
-In order to have a comprehensive weather gathering subsystem for the Wise40 we use:
+For a comprehensive weather gathering subsystem for the ''Wise40'' we use:
 * A [[vantagepro|VantagePro2]] weather station, by the '''Davis Instrumentation''' company.
 * A [[boltwood|Boltwood CloudSensor]] weather station.
-* An [[observingconditionshub|ASCOM ObservingConditions Hub]] combining the data from the two weather stations.
-* A [[safetooperate|SafeToOperate]] ASCOM SafetyMonitor driver that decides whether it is safe to open the dome and operate the equipment.
+* An [[observingconditionshub|ASCOM ObservingConditions Hub]] that combines the data from the two weather stations.
+* A [[safetooperate|SafeToOperate]] ASCOM SafetyMonitor driver that decides whether it is safe to operate the equipment.
