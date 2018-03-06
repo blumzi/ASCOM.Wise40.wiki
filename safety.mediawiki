@@ -9,7 +9,7 @@ The telescope is equipped with a set of mercury limit switches which get trigger
 : Once triggered the mercury switches ''cannot be reset via computer control'', only by '''MANUAL''' intervention. The software limits should prevent triggering the mercury switches.
 
 == Maintenance and Platform switches ==
-At the back of the Observatory's original console there is a large toggle switch.  It is used as a maintenance switch.  Whenever the observatory needs to be serviced the switch is moved to its ''MAINTENANCE'' position.
+At the back of the Observatory's original console there is a large toggle switch, with ''NORMAL'' and ''MAINTENANCE'' positions. 
 
 When the switch at ''MAINTENANCE'' it cuts power to all the relays that connect the computer to the various motors and switches that operate the Observatory.
 
