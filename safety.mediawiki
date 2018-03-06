@@ -25,7 +25,7 @@ Observatory automation entities, such as '''LCO''' and maybe '''ACP''' should no
 The <code>Wise40.Telescope</code> and <code>Wise40.Dome</code> drivers check this SafetyMonitor internally and will deny requests to move any observatory parts if it is in maintenance mode.
 
 == Software limits ==
-The <code>Wise40.Telescope</code> driver implements the following limits:
+The <code>Wise40.Telescope</code> driver implements the following limits (hard-coded):
 * Altitude >= 16deg
 * -35deg <= Declination <= 89.9deg
 * HourAngle < 7h
