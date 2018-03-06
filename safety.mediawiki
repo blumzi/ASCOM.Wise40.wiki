@@ -2,12 +2,17 @@
 
 A few safety features are implemented, some by the hardware, most by the ASCOM drivers.
 
-* Computer control (maintenance switch) and Platform
-::  At the back of the Observatory's original console there is a large toggle switch.  It is used as a maintenance switch.  Whenever the observatory needs to be serviced the switch is moved to its OFF setting.
+== Computer control (maintenance switch) and Platform ==
+At the back of the Observatory's original console there is a large toggle switch.  It is used as a maintenance switch.  Whenever the observatory needs to be serviced the switch is moved to its ON setting.
 
-:: When the switch is OFF it cuts power to all the relays that connect the computer to the various motors and switches that operate the Observatory.
+When the switch is ON it cuts power to all the relays that connect the computer to the various motors and switches that operate the Observatory.
 
-The computer senses the state of the switch and reports it via the ASCOM <code>Wise40.ComputerControl.SafetyMonitor</code> driver.
+A limit switch is triggered when the dome's platform is at its lowest position.
 
+The <code>Wise40.ComputerControl.SafetyMonitor</code> ASCOM driver<code>IsSafe</code> will be <code>True</code> only if:
+* The maintenance switch is OFF
+* The platform is at its lowest position 
+
+=== Clients ===
 
 * A [[safetooperate|SafeToOperate]] ASCOM SafetyMonitor driver that decides whether it is safe to operate the equipment.
