@@ -34,8 +34,8 @@ The driver uses these limits to:
 * Reject requests to slew to unsafe coordinates
 * Abort <code>Tracking</code> or <code>SlewTo...</code> requests, if the coordinates become unsafe. The driver
 ** Records the direction of the last movement
-** Stops the movement, aborting any <code>SlewTo...</code> or <code>Tracking</code> requests
-** Moves the tube, at Slew speed, in the direction opposite to the last movement for one second.
+** Stops the movement (any active motors)
+** Moves the tube, at Slew speed, in the direction opposite to the last movement, for one second.
 
 == The <code>Wise40.SafeToOperate</code> safety monitor ==
 The [[safetooperate|SafeToOperate]] ASCOM SafetyMonitor driver decides whether it is safe to operate the Observatory.
