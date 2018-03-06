@@ -26,16 +26,16 @@ The <code>Wise40.Telescope</code> and <code>Wise40.Dome</code> drivers check thi
 
 == Software limits ==
 The <code>Wise40.Telescope</code> driver implements the following limits:
-* Altitude >= 14deg
+* Altitude >= 16deg
 * -35deg <= Declination <= 89.9deg
-* HourAngle < 7deg
+* HourAngle < 7h
 
 The driver uses these limits to:
 * Reject requests to slew to unsafe coordinates
-* While moving due to <code>Tracking</code> or <code>SlewTo...</code> requests. If the coordinates become unsafe the driver
-** Detects which motors were active
+* Abort <code>Tracking</code> or <code>SlewTo...</code> requests, if the coordinates become unsafe. The driver
+** Records the direction of the last movement
 ** Stops the movement, aborting any <code>SlewTo...</code> or <code>Tracking</code> requests
-** Moves the tube, at Slew speed, in the opposite direction of the last movement
+** Moves the tube, at Slew speed, in the direction opposite to the last movement for one second.
 
 == The <code>Wise40.SafeToOperate</code> safety monitor ==
 The [[safetooperate|SafeToOperate]] ASCOM SafetyMonitor driver decides whether it is safe to operate the Observatory.
