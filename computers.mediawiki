@@ -12,4 +12,5 @@ Mainly due to historical reasons, more than one computers are involved:
 
 * The '''neo-pc''' computer is hooked via USB to a ''Boltwood CloudSensor'' station, controlled by the ''ClarityII'' software package.
 
+
 The software packages controlling the weather stations are configured to produce periodical reports that get parsed by the ASCOM ObservingConditions drivers.
