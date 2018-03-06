@@ -20,4 +20,4 @@ Observatory automation entities, such as '''LCO''' and maybe '''ACP''' should no
 The <code>Wise40.Telescope</code> and <code>Wise40.Dome</code> drivers check this SafetyMonitor internally and will deny requests to move any observatory parts if it is in maintenance mode.
 
 == The <code>Wise40.SafeToOperate</code> safety monitor ==
-A [[safetooperate|SafeToOperate]] ASCOM SafetyMonitor driver that decides whether it is safe to operate the equipment.
+The [[safetooperate|SafeToOperate]] ASCOM SafetyMonitor driver decides whether it is safe to operate the Observatory.
