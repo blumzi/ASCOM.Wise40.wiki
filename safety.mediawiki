@@ -3,7 +3,7 @@
 A few safety features are implemented, some by the hardware, most by the ASCOM drivers.
 
 * Computer control (maintenance switch) and Platform
-  At the back of the Observatory's original console there is a large toggle switch.  It is used as a maintenance switch.  Whenever the observatory needs to be serviced the switch is moved to its OFF setting.
+::  At the back of the Observatory's original console there is a large toggle switch.  It is used as a maintenance switch.  Whenever the observatory needs to be serviced the switch is moved to its OFF setting.
 
 :: When the switch is OFF it cuts power to all the relays that connect the computer to the various motors and switches that operate the Observatory.
 
