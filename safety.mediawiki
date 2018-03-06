@@ -2,7 +2,7 @@
 
 A few safety features are implemented, some by the hardware, most by the ASCOM drivers.
 
-== Hardware limit switches ==
+== Mercury limit switches ==
 The telescope is equipped with a set of mercury limit switches which get triggered when the tube points too low.
 
 ; Caveat
