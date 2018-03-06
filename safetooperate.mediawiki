@@ -1,0 +1,1 @@
+''SafeToOperate'' is a well-behaved ASCOM ''ObservingConditions'' driver.  It has a single method (IsSafe) that returns either ''True'' or ''False'' according to whether it is safe to operate the observatory.
