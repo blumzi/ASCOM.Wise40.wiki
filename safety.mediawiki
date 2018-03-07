@@ -43,6 +43,5 @@ The operator can use the Observatory Monitor console application to generate a <
 As soon as the tag-file is removed <code>Wise40.SafeToOperate</code> will resume monitoring its other inputs.
 
 == The [[safetooperate|Wise40.SafeToOperate]] safety monitor ==
-The [[safetooperate|Wise40.SafeToOperate]] ASCOM SafetyMonitor driver decides whether it is safe to operate the Observatory.
 
 == The Observatory Monitor ==
