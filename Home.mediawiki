@@ -7,14 +7,15 @@ The project spans a wide range of old and new hardware components, and a whole s
 This Wiki details the project's various setups, procedures and general common knowledge.
 
 Generally speaking, the project comprises:
+* The [[obshardware|observatory hardware]].
 * Some [[computers|computers]]
 * A bunch of [[ascomdrivers|ASCOM drivers]] for the 40inch observatory:
 
-** The telescope
-** The dome
-** The focuser
-** [[weather|Weather stations]]
-** [[safety|Safety features]]
+** The [[wisetelescope|Wise40.Telescope]] driver
+** The [[wisedome|Wise40.Dome]] driver
+** The [[wisefocuser|<code>Wise40.Focuser</code>]] driver
+** Some [[weather|Weather stations]] drivers
+** Some [[safety|Safety Monitoring]] drivers
 
-* A Dashboard to rule-them-all
+* A [[dash|Dashboard]] to rule-them-all
 * An ASCOM Remote Server
