@@ -31,7 +31,7 @@ Each of the sensors has:
 * An interval (in seconds) at which it is sampled.
 * A number of repeats.  The number of samples needed to decide if the sensor is ''safe'' or ''unsafe''.
 
-The length (in minutes) of the ''stabilization'' period is common for all the sensors.
+The length (in minutes) of the ''stabilization'' period is common for all the sensors.<br>
 <br>
 The ''Sun'' sensor (calculated value)
 * Does not have a ''stabilization'' period
