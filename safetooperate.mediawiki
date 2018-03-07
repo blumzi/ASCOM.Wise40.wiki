@@ -25,12 +25,17 @@ A few internal and external entities read the <code>SafeToOperate.IsSafe</code> 
 
 The values are saved to the respective ASCOM profile.  They are read by the driver each time it is initiated.  This means that in order to re-load the settings the ASCOM Server needs to be re-started.
 
-== Sensors ==
 Each of the sensors has:
 * An enabled/disabled toggle switch.  A disabled sensor will not be sampled.
 * A maximal value.  When exceeded the sensor becomes ''unsafe''.
 * An interval (in seconds) at which it is sampled.
 * A number of repeats.  The number of samples needed to decide if the sensor is ''safe'' or ''unsafe''.
+
+The length (in minutes) of the ''stabilization'' period is common for all the sensors.
+
+The ''Sun'' sensor (calculated value)
+* Does not have a ''stabilization'' period
+* Becomes ''safe'' or ''unsafe'' immediately (no need for repeated readings)
 
 == Time Integration ==
 * All sensors start as ''unsafe'' at software startup.
