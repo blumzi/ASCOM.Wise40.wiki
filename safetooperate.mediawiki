@@ -28,7 +28,7 @@ Each of the sensors has:
 * An enabled/disabled toggle switch.  A disabled sensor will not be sampled.
 * A maximal value.  When exceeded the sensor becomes ''unsafe''.
 * An interval (in seconds) at which it is sampled.
-* A number of repeats.  The number of samples needed to decide if the sensor is safe or ''unsafe''.
+* A number of repeats.  The number of samples needed to decide if the sensor is ''safe'' or ''unsafe''.
 
 == Time Integration ==
 * All sensors start as ''unsafe'' at software startup.
