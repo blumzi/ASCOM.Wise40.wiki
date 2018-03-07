@@ -16,7 +16,7 @@ When at the '''''MAINTENANCE''''' position the switch cuts-off the power to all 
 A limit switch is triggered when the dome's platform is at its lowest position.
 
 The <code>Wise40.ComputerControl.SafetyMonitor</code> ASCOM driver<code>IsSafe</code> property will be <code>True</code> only if:
-* The maintenance switch is at the ''NORMAL'' position
+* The maintenance switch is at the '''''NORMAL''''' position
 * The platform is at its lowest position 
 
 Observatory automation entities, such as '''LCO''' and maybe '''ACP''' should not try to operate the observatory if <code>IsSafe</code> is <code>False</code>.
@@ -44,3 +44,5 @@ As soon as the tag-file is removed <code>Wise40.SafeToOperate</code> will resume
 
 == The <code>Wise40.SafeToOperate</code> safety monitor ==
 The [[safetooperate|SafeToOperate]] ASCOM SafetyMonitor driver decides whether it is safe to operate the Observatory.
+
+== The Observatory Monitor ==
