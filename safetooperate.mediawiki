@@ -32,7 +32,7 @@ Each of the sensors has:
 * A number of repeats.  The number of samples needed to decide if the sensor is ''safe'' or ''unsafe''.
 
 The length (in minutes) of the ''stabilization'' period is common for all the sensors.
-
+<br>
 The ''Sun'' sensor (calculated value)
 * Does not have a ''stabilization'' period
 * Becomes ''safe'' or ''unsafe'' immediately (no need for repeated readings)
