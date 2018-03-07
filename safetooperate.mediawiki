@@ -9,12 +9,33 @@ The decision is based on the following inputs:
 * A human intervention tag.  This tag overrides all the other inputs and, if present, makes the conditions not-safe.
 * Weather sensors from the two weather stations
 * The calculated Sun elevation
+* Various setup values
 
 == Clients ==
 A few internal and external entities read the <code>SafeToOperate.IsSafe</code> property and act accordingly
 
-* The Wise40.Dome driver will accept requests to open the shutter only if <code>SafeToOperate.IsSafe</code> is True.
+* The Wise40.Dome driver accepts requests to open the shutter only if <code>SafeToOperate.IsSafe</code> is True.
 * Observatory Automation entities, such as '''LCO''' and maybe '''ACP''' should make sure it is safe to operate the equipment by querying the state of <code>SafeToOperate.IsSafe</code>. <br>
 :: When observations workload becomes available the software should wait for <code>SafeToOperate.IsSafe</code> to become <code>True</code> before opening the dome shutter and start working.<br>
 :: While the workload is in progress the software should periodically query <code>SafeToOperate.IsSafe</code> and abort operations if the conditions have become unsafe.
 * The Observatory Monitor can decide, based on <code>SafeToOperate.IsSafe</code> (and other inputs) whether to park the equipment and close the dome shutter.
+
+== Setup ==
+<code>SafeToOperate</code> is configured by the following Setup window.
+
+== Sensors ==
+Each of the sensors has:
+* An enabled/disabled toggle switch.  A disabled sensor will not be sampled.
+* A maximal value.  When exceeded the sensor becomes ''unsafe''.
+* An interval (in seconds) at which it is sampled.
+* A number of repeats.  The number of samples needed to decide if the sensor is safe or ''unsafe''.
+
+== Time Integration ==
+* All sensors start as ''unsafe'' at software startup.
+* Each sensor starts reflecting the real measured entity only after the sensor's required number of samples have been gathered.
+* If a sensor becomes ''unsafe'' (reaches the required number of consequent ''unsafe'' readings), it enters a ''stabilization'' period.  During this time it remains ''unsafe''.  After this period the sensor resumes its normal behavior.
+
+== Unsafe Reasons ==
+The <code>SafeToOperate</code> driver will report a detailed list of reasons for being ''unsafe'' through the ASCOM 
+:: <code>string Command("unsafereasons")</code>
+method.
