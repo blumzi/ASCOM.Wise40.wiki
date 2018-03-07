@@ -56,7 +56,7 @@ Well, that's a lot of information but when is it ''safe'' and when is it ''unsaf
 
 === <code>SafeToOperate</code> is <code>False</code> when ... ===
 '''''At least one''''' of the items below is true
-* The operator has not created a <code>HumanIntervention</code> tag file
+* The operator has created a <code>HumanIntervention</code> tag file
 * The ''Sun'' elevation is above the setup value
 * One of the sensors has exceeded its maximal value for its required number of repeats in a row, and turned ''unsafe''.
 * One of the sensors has turned from ''unsafe'' to ''safe'' but the ''stabilization'' period has not passed.
