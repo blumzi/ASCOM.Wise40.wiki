@@ -60,5 +60,5 @@ Well, that's a lot of information but when is it ''safe'' and when is it ''unsaf
 '''''At least one''''' of the items below applies:
 * The operator has created a <code>HumanIntervention</code> tag file
 * The ''Sun'' elevation is above the setup value
-* A sensor has exceeded its maximal value for its required number of repeats in a row, and turned ''unsafe''.
+* A sensor has exceeded its maximal value for its required number of repeats in a row, thus turning ''unsafe''.
 * A sensor has turned from ''unsafe'' to ''safe'' but the ''stabilization'' period has not passed yet.
