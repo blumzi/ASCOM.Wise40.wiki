@@ -11,7 +11,7 @@ The decision is based on the following inputs:
 * The calculated Sun elevation
 * Various setup values
 
-== Clients ==
+== Consumers ==
 A few internal and external entities read the <code>SafeToOperate.IsSafe</code> property and act accordingly
 
 * The Wise40.Dome driver accepts requests to open the shutter only if <code>SafeToOperate.IsSafe</code> is True.
