@@ -51,13 +51,13 @@ The <code>SafeToOperate</code> driver will report a detailed list of reasons for
 == Summary ==
 Well, that's a lot of information but when is it ''safe'' and when is it ''unsafe'' to operate the Wise40 Observatory.  
 === <code>SafeToOperate</code> is <code>True</code> when ... ===
-'''''All''''' the items below are <code>True</code>
+'''''All''''' the items below apply:
 * The operator has not created a <code>HumanIntervention</code> tag file
 * The ''Sun'' elevation is below the setup value
 * All the sensors have been sampled enough times and found below their maximal value
 
 === <code>SafeToOperate</code> is <code>False</code> when ... ===
-'''''At least one''''' of the items below is true
+'''''At least one''''' of the items below applies:
 * The operator has created a <code>HumanIntervention</code> tag file
 * The ''Sun'' elevation is above the setup value
 * One of the sensors has exceeded its maximal value for its required number of repeats in a row, and turned ''unsafe''.
