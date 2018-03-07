@@ -6,7 +6,7 @@ It servers as a ''single-point-of-information''  as to whether it is safe to ope
 
 The decision is based on the following inputs:
 
-* A human intervention tag.  This tag overrides all the other inputs and, if present, makes the conditions not-safe.
+* A human intervention tag.  This tag overrides all the other inputs. If present, <code>IsSafe</code> reports <code>False</code> disregarding the actual values of the sensors..
 * Weather sensors from the two weather stations
 * The calculated Sun elevation
 * Various setup values
