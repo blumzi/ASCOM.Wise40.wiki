@@ -22,7 +22,7 @@ A few internal and external entities read the <code>SafeToOperate.IsSafe</code> 
 
 == Setup ==
 <code>SafeToOperate</code> is configured by the following Setup window.
-[[https://github.com/blumzi/ASCOM.Wise40/blob/master/SafeToOpen/Images/SafeToOperate-Setup.JPG|SafeToPerate Setup window]]
+[[center|https://github.com/blumzi/ASCOM.Wise40/blob/master/SafeToOpen/Images/SafeToOperate-Setup.JPG|SafeToPerate Setup window]]
 
 The values are saved to the respective ASCOM profile.  They are read by the driver each time it is initiated.  This means that in order to re-load the settings the ASCOM Server needs to be re-started.
 
