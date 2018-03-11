@@ -1,7 +1,7 @@
 == Legacy mode ==
 The control is performed via a list of non-ASCOM software Agents, written in Delphi.  This has been the de-facto mode of operations since the early 2000's.
 
-A series of supported instruments cam be mounted and operated on the telescope.
+A series of supported instruments can be mounted and operated on the telescope.
 
 == Wise40 mode ==
 The control is performed via the Wise40.Dashboard, which uses the internal ASCOM objects to drive the Observatory.  This mode is intended:
