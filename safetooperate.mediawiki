@@ -1,6 +1,6 @@
 = SafeToOperate =
 
-''SafeToOperate'' is an ASCOM ''SafetyMonitor'' driver.  It provides a single boolean property named <code>IsSafe</code>.
+''SafeToOperate'' is an ASCOM [http://www.ascom-standards.org/Help/Platform/html/T_ASCOM_DeviceInterface_ISafetyMonitor.htm SafetyMonitor] driver.  It provides a single boolean property named <code>IsSafe</code>.
 
 It servers as a '''''single-point-of-information'''''  as to whether it is safe to operate the ''Wise40'' Observatory or not.
 
