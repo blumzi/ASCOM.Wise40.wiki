@@ -1,4 +1,4 @@
 = Dashboard =
 
-Work in progress :-)
+The Wise40 Dashboard 
 [[https://github.com/blumzi/ASCOM.Wise40/blob/master/Dash/Images/Dashboard.JPG|Dashboard]]
