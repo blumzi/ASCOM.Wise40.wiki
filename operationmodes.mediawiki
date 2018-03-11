@@ -7,7 +7,7 @@ The control is performed via the Wise40.Dashboard, which uses the internal ASCOM
 * As a visual development/debugging environment
 
 == LCO mode ==
-The Wise40 Observatory will be operated in the near and mid-term future by the [https://lco.global|LCO]  (Las Cumbres Observatory) company.
+The Wise40 Observatory will be operated in the near and mid-term future by the [LCO|https://lco.global]  (Las Cumbres Observatory) company.
 
 == ACP mode ==
 When not controlled by '''LCO''' the Observatory will be automated with the ''ACP'' suite.  In this operational mode:
