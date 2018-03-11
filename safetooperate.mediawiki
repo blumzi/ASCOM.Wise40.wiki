@@ -21,7 +21,7 @@ A few internal and external entities read the <code>SafeToOperate.IsSafe</code> 
 * The [[obsmon|Observatory Monitor]] application can decide, based on <code>SafeToOperate.IsSafe</code> (and other inputs) whether to park the equipment and close the dome shutter.
 
 == Setup ==
-<code>SafeToOperate</code> is configured by the following Setup window.
+<code>SafeToOperate</code> is configured by the following Setup window.<br>
 [[https://github.com/blumzi/ASCOM.Wise40/blob/master/SafeToOpen/Images/SafeToOperate-Setup.JPG|SafeToPerate Setup window|center]]
 
 The values are saved to the respective ASCOM profile.  They are read by the driver each time it is initiated.  This means that in order to re-load the settings the ASCOM Server needs to be re-started.
