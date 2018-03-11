@@ -3,19 +3,9 @@
 The station itself is mounted on the wall inside the Wise40 observatory dome.  It monitors both internal and external weather sensors.  The external ones (wind vane, etc.) are mounted on the observatory's roof.
 
 The ''WeatherLink'' (by Davis Instruments) software is configured to:
-* Gather data every minute 
-* Use a [https://github.com/blumzi/ASCOM.Wise40/blob/master/DavisVantage/Template%20and%20Sample/Weather_Wise40_Vantage_Pro.htx template file] to produce a [https://github.com/blumzi/ASCOM.Wise40/blob/master/DavisVantage/Template%20and%20Sample/Weather_Wise40_Vantage_Pro.htm report] 
-* Both template and report reside in <code>c:\Wise40\Weather\Davis Vantage</code>
+* Gather data and every minute use a [https://github.com/blumzi/ASCOM.Wise40/blob/master/DavisVantage/Template%20and%20Sample/Weather_Wise40_Vantage_Pro.htx template file] to produce a [https://github.com/blumzi/ASCOM.Wise40/blob/master/DavisVantage/Template%20and%20Sample/Weather_Wise40_Vantage_Pro.htm report] 
+* Both template and report reside in the <code>c:\Wise40\Weather\Davis VantagePro</code> folder
 * The <code>Wise40.vantagepro</code> driver parses the report and presents its contents in an ASCOM compliant manner (see below).
-
-== Monitored data ==
-The template file makes ''WeatherLink'' output the values of all its internal variables.  The vantagepro driver picks up only the following ones:
-* Wind direction
-* Wind speed
-* Humidity
-* Temperature (outside)
-* Pressure (outside)
-* Rain rate
 
 == Preliminary ''WeatherLink'' setup ==
 
@@ -56,3 +46,12 @@ Press ''OK'' twice to get back to the '''Internet Settings''' window and press t
 [[https://github.com/blumzi/ASCOM.Wise40/blob/master/DavisVantage/Documents/Images/Setup/Internet%20Connection%20Settings.PNG|Internet Connection Settings]]
 
 = The VantagePro '''ASCOM''' driver =
+
+== Monitored data ==
+The template file makes ''WeatherLink'' output the values of all its internal variables.  The vantagepro driver picks up only the following ones:
+* Wind direction
+* Wind speed
+* Humidity
+* Temperature (outside)
+* Pressure (outside)
+* Rain rate
