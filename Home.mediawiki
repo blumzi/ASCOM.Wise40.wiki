@@ -6,6 +6,9 @@ The project spans a wide range of old and new hardware components, and a whole s
 
 This Wiki details the project's various setups, procedures and general common knowledge.
 
+At any given time the observatory is in one of a list of distinct [[operationmodes|operational modes]].
+
+
 Generally speaking, the project comprises:
 * The [[wisehardware|observatory hardware]].
 * Some [[computers|computers]]
