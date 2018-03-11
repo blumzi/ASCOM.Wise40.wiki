@@ -1,1 +1,2 @@
 Work in progress :-)
+[[https://github.com/blumzi/ASCOM.Wise40/blob/master/Dash/Images/Dashboard.JPG|Dashboard]]
