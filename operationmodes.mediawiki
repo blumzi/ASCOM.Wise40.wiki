@@ -7,7 +7,7 @@ The control is performed via the Wise40.Dashboard, which uses the internal ASCOM
 * As a visual development/debugging environment
 
 == LCO mode ==
-The Wise40 Observatory will be operated in the near and mid-term future by the https://lco.global  (Las Cumbres Observatory) company.  In this mode:
+The Wise40 Observatory will be operated in the near and mid-term future by the [https://lco.global Las Cumbres Observatory] company.  In this mode:
 * The telescope driver internally enslaves the dome
 * The filter wheel is not used
 * The LCO software schedules and performs the workload. The shutter will be opened when workload becomes available and closed otherwise.
