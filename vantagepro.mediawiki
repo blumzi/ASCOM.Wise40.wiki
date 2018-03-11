@@ -6,22 +6,18 @@ The ''WeatherLink'' (by Davis Instruments) software is configured to:
 * Gather data every minute 
 * Use a [https://github.com/blumzi/ASCOM.Wise40/blob/master/DavisVantage/Template%20and%20Sample/Weather_Wise40_Vantage_Pro.htx template file] to produce a [https://github.com/blumzi/ASCOM.Wise40/blob/master/DavisVantage/Template%20and%20Sample/Weather_Wise40_Vantage_Pro.htm report] 
 * Both template and report reside in <code>c:\Wise40\Weather\Davis Vantage</code>
-* The <code>Wise40.vantagepro</code> driver parses the report and presents its contents in an .
-
-== External documentation ==
-We used this [https://github.com/blumzi/ASCOM.Wise40/blob/master/DavisVantage/Documents/Template%20Descriptions.rtf description] of the ''WeatherLink'' template files .  It needs to be downloaded and opened in the Write application.
+* The <code>Wise40.vantagepro</code> driver parses the report and presents its contents in an ASCOM compliant manner (see below).
 
 == Monitored data ==
 The template file makes ''WeatherLink'' output the values of all its internal variables.  The vantagepro driver picks up only the following ones:
 * Wind direction
 * Wind speed
 * Humidity
-* Temperature (inside)
+* Temperature (outside)
 * Pressure (outside)
 * Rain rate
-* Temperature (inside)
 
-== Preliminary '''WeatherLink''' setup ==
+== Preliminary ''WeatherLink'' setup ==
 
 === Copy template file to <tt>weather-pc</tt> ===
 
