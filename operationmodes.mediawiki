@@ -11,7 +11,7 @@ The Wise40 Observatory will be operated in the near and mid-term future by the [
 * The telescope driver internally enslaves the dome
 * The filter wheel is not used
 * The LCO software schedules and performs the workload. The shutter will be opened when workload becomes available and closed otherwise.
-* The [obsmon <code>Wise40.ObservatoryMonitor</code>] will park the equipment and close the dome shutter
+* The [[obsmon|<code>Wise40.ObservatoryMonitor</code>]] parks the equipment and closes the dome shutter
 ** When it senses system-inactivity
 ** When weather conditions become unsafe
 ** On human intervention
