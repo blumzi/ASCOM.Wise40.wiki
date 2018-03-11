@@ -31,8 +31,10 @@ The values:
 * Are read by the driver at initialization-time. This means that in order to re-load the settings the application (e.g. the ''ASCOM Remote Driver Server'') needs to be re-started.
 
 Each of the sensors has:
-* An enabled/disabled toggle switch.  A disabled sensor will not be sampled.
-* A maximal value.  When exceeded the sensor becomes ''unsafe''.
+; An enabled/disabled toggle switch.
+:A disabled sensor will not be sampled.
+; A maximal value.
+: When exceeded the sensor becomes ''unsafe''.
 * An interval (in seconds) at which it is sampled.
 * A number of repeats.  The number of samples needed to decide if the sensor is ''safe'' or ''unsafe''.  The sensor is ''unsafe'' until at least this number of samples has been gathered.
 
