@@ -1,20 +1,27 @@
 == Legacy mode ==
 The control is performed via a list of non-ASCOM software Agents, written in Delphi.  This has been the de-facto mode of operations since the early 2000's.
+* The scheduling is manual
+* Science data acquisition is via MaximDL
+* Focus is manual
+* Guiding is via MaximDL
 
 A series of supported instruments can be mounted and operated on the telescope.
 
 == Wise40 mode ==
-The control is performed via the [https://github.com/blumzi/ASCOM.Wise40/wiki/dash Wise40.Dashboard], which uses the internal ASCOM objects to drive the Observatory.  This mode is intended:
+The control is performed via the [https://github.com/blumzi/ASCOM.Wise40/wiki/dash Wise40.Dashboard]. It uses .NET objects internal to the Wise40 ASCOM drivers.  This mode is intended:
 * For a local or remote human operator 
-* As a visual development/debugging environment
+* As a visual development/debugging tool
 
 == LCO mode ==
 The Wise40 Observatory will be operated in the near and mid-term future by the [https://lco.global Las Cumbres Observatory] company.  In this mode:
 * A single instrument, the NRES, is mounted permanently on the telescope
 * The telescope driver internally enslaves the dome
 * The filter wheel is not used
-* The LCO software schedules and performs the workload. The shutter will be opened when workload becomes available and closed otherwise.
-* The [[obsmon|<code>Wise40.ObservatoryMonitor</code>]] parks the equipment and closes the dome shutter
+* The LCO software:
+** Schedules and performs the workload
+** Performs guiding via ASCOM PulseGuiding
+** Operates the dome shutter via the <code>Wise40.Dome</code> driver when workload becomes available or ends.
+* The [[obsmon|<code>Wise40.ObservatoryMonitor</code>]] application parks the equipment and closes the dome shutter
 ** When it senses system-inactivity
 ** When weather conditions become unsafe
 ** On human intervention
@@ -22,3 +29,5 @@ The Wise40 Observatory will be operated in the near and mid-term future by the [
 == ACP mode ==
 When not controlled by '''LCO''' the Observatory will be automated with the ''ACP'' suite.  In this operational mode:
 * The dome-slaving is performed by '''ACP''' itself, not the telescope driver.
+* Science data acquisition is performed with MaximDL
+* Focusing is performed with FocusMax
