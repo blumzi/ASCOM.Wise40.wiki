@@ -21,18 +21,20 @@ A few internal and external entities read the <code>SafeToOperate.IsSafe</code> 
 * The [[obsmon|Observatory Monitor]] application can decide, based on <code>SafeToOperate.IsSafe</code> (and other inputs) whether to park the equipment and close the dome shutter.
 
 == Setup ==
-<code>SafeToOperate</code> is configured by the following Setup window.
+The <code>SafeToOperate</code> driver is configured by the following Setup window.
 
 
 [[https://github.com/blumzi/ASCOM.Wise40/blob/master/SafeToOpen/Images/SafeToOperate-Setup.JPG|SafeToPerate Setup window|center]]
 
-The values are saved to the respective ASCOM profile.  They are read by the driver each time it is initiated.  This means that in order to re-load the settings the ASCOM Server needs to be re-started.
+The values:
+* Are saved to the respective ASCOM profile.
+* Are read by the driver at initialization-time. This means that in order to re-load the settings the application (e.g. the ''ASCOM Remote Driver Server'') needs to be re-started.
 
 Each of the sensors has:
 * An enabled/disabled toggle switch.  A disabled sensor will not be sampled.
 * A maximal value.  When exceeded the sensor becomes ''unsafe''.
 * An interval (in seconds) at which it is sampled.
-* A number of repeats.  The number of samples needed to decide if the sensor is ''safe'' or ''unsafe''.
+* A number of repeats.  The number of samples needed to decide if the sensor is ''safe'' or ''unsafe''.  The sensor is ''unsafe'' until at least this number of samples has been gathered.
 
 The length (in minutes) of the ''stabilization'' period is common for all the sensors.<br>
 <br>
