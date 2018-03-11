@@ -36,10 +36,11 @@ Each of the sensors has:
 * An interval (in seconds) at which it is sampled.
 * A number of repeats.  The number of samples needed to decide if the sensor is ''safe'' or ''unsafe''.  The sensor is ''unsafe'' until at least this number of samples has been gathered.
 
-*: Data Age
-Both our weather stations include a time stamp in the data they produce.  The ''Unsafe if data is older than'' box sets the maximal age (in seconds) of the data we should use.  if the data is older than this, it will be deemed ''unsafe''.  A value of zero disables this check.
+; Data Age
+:Both our weather stations include a time stamp in the data they produce.  The ''Unsafe if data is older than'' box sets the maximal age (in seconds) of the data we should use.  if the data is older than this, it will be deemed ''unsafe''.  A value of zero disables this check.
 
-If the status changes from ''safe'' to ''unsafe'' the driver stays ''unsafe'' for a period of time to let conditions become stable again.  The ''Restore Safety after'' box specifies the length (in minutes) of the ''stabilization'' period. It is common for all the sensors.<br>
+; Stabilization period
+: If the status changes from ''safe'' to ''unsafe'' the driver stays ''unsafe'' for a period of time to let conditions become stable again.  The ''Restore Safety after'' box specifies the length (in minutes) of the ''stabilization'' period. It is common for all the sensors.<br>
 <br>
 The ''Sun'' sensor (calculated value)
 * Does not have a ''stabilization'' period
