@@ -11,7 +11,7 @@ This Wiki details the project's various setups, procedures and general common kn
 
 
 ; Components
-: The [[wisehardware|observatory hardware]].
+: *The [[wisehardware|observatory hardware]].
 * Some [[computers|computers]]
 * A bunch of [[ascomdrivers|ASCOM drivers]] for the 40inch observatory:
 
