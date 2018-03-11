@@ -1,5 +1,7 @@
 == Legacy mode ==
-The control is performed via a list of software Agents written in Delphi, not ASCOM compliant.  This has been the de-facto mode of operations since the early 2000's.
+The control is performed via a list of non-ASCOM software Agents, written in Delphi.  This has been the de-facto mode of operations since the early 2000's.
+
+A series of supported instruments cam be mounted and operated on the telescope.
 
 == Wise40 mode ==
 The control is performed via the Wise40.Dashboard, which uses the internal ASCOM objects to drive the Observatory.  This mode is intended:
@@ -8,6 +10,7 @@ The control is performed via the Wise40.Dashboard, which uses the internal ASCOM
 
 == LCO mode ==
 The Wise40 Observatory will be operated in the near and mid-term future by the [https://lco.global Las Cumbres Observatory] company.  In this mode:
+* A single instrument, the NRES, is mounted permanently on the telescope
 * The telescope driver internally enslaves the dome
 * The filter wheel is not used
 * The LCO software schedules and performs the workload. The shutter will be opened when workload becomes available and closed otherwise.
