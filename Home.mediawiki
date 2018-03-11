@@ -21,4 +21,4 @@ Generally speaking, the project comprises:
 ** Some [[safety|Safety Monitoring]] drivers
 
 * A [[dash|Dashboard]] to rule-them-all
-* An ASCOM [[remoteserver|Remote Device]] Server
+* An ASCOM [[remoteserver|Remote Device Server]]
