@@ -8,9 +8,11 @@ The dome of the Wise40 observatory is a massive 10 meter diameter structure.  It
 * A two door, vertical slit shutter.  It opens and closes in about 22 seconds.  It currently doesn't have a status sensor, but we're working on it (see below).
 
 == Calibration ==
+Most commercial domes have a ''Home'' switch that helps with calibration.  The driver will search for this switch at initialization-time and calibrate itself.  It can (optionally) re-calibrate itself each time the ''Home'' switch is triggered.  The ''Wise40'' dome is a bit more problematic :-)
+
 The 10bit encoder ranges from 0 to 1023 ticks.  A full rotation of the encoder doesn't exactly match a full rotation of the dome (due to a small error induced by the coupling mechanism).
 
-Due to this discrepancy the encoder will zero-out at a different azimuth in each and every dome rotation, thus raising the need for the following calibration mechanism:.
+Due to this discrepancy the encoder will zero-out at a different azimuth in each and every dome rotation.  This raises the need for the following calibration mechanism:.
 * Whenever any of the three calibration wand-switches is triggered (by a static rod afixed to the rotating dome) the driver '''''calibrates''''' itself with the well-known Azimuth of the respective wand-switch.  It records this calibration in the <code>c:\Wise40\Dome\CalibrationData</code> file, with the following contents:
  #
  # WiseDome calibration data, generated automatically, please don't change!
@@ -24,5 +26,5 @@ Due to this discrepancy the encoder will zero-out at a different azimuth in each
 ** The ''saved'' encoder-value matches the ''current'' encoder-value
 :: The ''saved'' Azimuth is loaded and the driver becomes '''''calibrated'''''.  From this point on it can report a valid Azimuth property.
 * The <code>Wise40.Dome</code> driver is initiated in a '''''not-calibrated''''' state.  In this state it cannot report an Azimuth when the Azimuth property is queried
-** If the ''AutoCalibrate'' setup value (see below) is <code>True</code>, the driver will rotate the dome counter-clock-wise until one of the calibration wand-switches is triggered, '''''calibrate''''' itself and report a valid Azimuth.
+** If the ''AutoCalibrate'' setup value (see below) is <code>True</code>, the driver will rotate the dome counter-clock-wise (left) until the nearest calibration wand-switches is triggered, '''''calibrate''''' itself and report a valid Azimuth.
 ** ... otherwise the driver will throw an exception when the Azimuth property is queried.
