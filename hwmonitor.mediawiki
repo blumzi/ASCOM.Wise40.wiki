@@ -3,12 +3,12 @@ Most of the components of the Wise40 Observatory are controlled via three Digita
 * Two [https://www.mccdaq.com/pci-data-acquisition/PCI-DIO24-Series.aspx DIO-24] boards (one for the dome, the other for the focuser)
 * One [https://www.mccdaq.com/pci-data-acquisition/PCI-DIO96-Series.aspx DIO-96] board (for the telescope)
 
-== The hardware monitor ==
+== The monitor ==
 This application provides a graphical visualization and is a real-time monitor of the hardware boards.  Here is a snapshot of the actual interface:
 
 [[https://github.com/blumzi/ASCOM.Wise40/blob/master/Dash/Images/Hardware%20Monitor.png|center|Hardware Monitor]]
 
-* The [I] or [O] by the port names indicates whether the port is configured for ''Input'' or ''Output''
+* The [I] or [O] by the port names indicate whether the port is configured for ''Input'' or ''Output''
 * A ticked checkbox indicates a bit value of '''1''', a non-ticked box indicates a bit value of '''0'''
 * The number in brackets by the checkbox is the index of the bit within the port
 * Owned bits are shown with the name of the owning object on their right
