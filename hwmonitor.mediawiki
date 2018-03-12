@@ -8,4 +8,4 @@ This application provides a graphical visualization and is a real-time monitor o
 
 Here is a snapshot of the actual interface:
 
-https://github.com/blumzi/ASCOM.Wise40/blob/master/Dash/Images/Hardware%20Monitor.png
+[[https://github.com/blumzi/ASCOM.Wise40/blob/master/Dash/Images/Hardware%20Monitor.png|Hardware Monitor]]
