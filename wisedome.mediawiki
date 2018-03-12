@@ -35,3 +35,7 @@ Due to this discrepancy the encoder will zero-out at a different azimuth in each
 *** '''''calibrate''''' itself
 *** report a valid Azimuth.
 ** ... otherwise (the ''AutoCalibrate'' setup value is <code>False</code>) the driver will throw an exception
+
+== Setup ==
+
+== The shutter ==
