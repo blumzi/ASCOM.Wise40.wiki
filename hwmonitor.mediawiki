@@ -4,7 +4,7 @@ Most of the components of the Wise40 Observatory are controlled via three Digita
 * One [https://www.mccdaq.com/pci-data-acquisition/PCI-DIO96-Series.aspx DIO-96] board (for the telescope)
 
 == The monitor ==
-This application provides a graphical visualization and is a real-time monitor of the hardware boards.  Here is a snapshot of the actual interface:
+This application provides a graphical visualization and real-time monitor of the hardware boards.  Here is a snapshot of the actual interface:
 
 [[https://github.com/blumzi/ASCOM.Wise40/blob/master/Dash/Images/Hardware%20Monitor.png|center|Hardware Monitor]]
 
