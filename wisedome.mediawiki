@@ -38,4 +38,10 @@ Due to this discrepancy the encoder will zero-out at a different azimuth in each
 
 == Setup ==
 
+== Optimization ==
+The <code>Wise40.Dome</code> driver, when calibrated, calculates the shortest distance from the current position to the requested Azimuth and send the dome moving ''CW'' or ''CCW'' accordingly.
+
+== Telescope tracking ==
+In most of the automated operating modes the dome is expected to track the movement of the telescope so that the shutter slit is positioned correctly for observations.  The actual behavior depends on the active operational mode.
+
 == The shutter ==
