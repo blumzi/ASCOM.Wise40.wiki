@@ -1,4 +1,11 @@
-== The Digital IO boards ==
+== The hardware ==
 Most of the components of the Wise40 Observatory are controlled via three Digital-IO boards from [https://www.mccdaq.com/index Measurement Computing] on the '''dome-pc''' computer.  Specifically these are:
 * Two [https://www.mccdaq.com/pci-data-acquisition/PCI-DIO24-Series.aspx DIO-24] boards (one for the dome, the other for the focuser)
 * One [https://www.mccdaq.com/pci-data-acquisition/PCI-DIO96-Series.aspx DIO-96] board (for the telescope)
+
+== The hardware monitor ==
+This application provides a graphical visualization and is a real-time monitor of the hardware boards.
+
+Here is a snapshot of the actual interface:
+
+
