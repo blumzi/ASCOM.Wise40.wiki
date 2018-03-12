@@ -55,4 +55,9 @@ In ''ACP'' mode the <code>Wise40.Telescope.EnslaveDome</code> setting defaults t
 === Wise40 mode ===
 This mode employs the same strategy as the ''LCO'' mode above.
 
+== The vent ==
+The vent state (open/closed) can be synchronized with the shutters state (open/close).  This will ensure there's good air circulation while the observatory is active.
+
+The <code>Wise40.Dome.SyncVent</code> setting is set to <code>True</code> while in ''LCO'' operating mode.
+
 == The shutter ==
