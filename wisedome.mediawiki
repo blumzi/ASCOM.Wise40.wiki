@@ -24,9 +24,10 @@ Due to this discrepancy the encoder will zero-out at a different azimuth in each
  Azimuth: 27.7603143418468
 
 * The <code>Wise40.Dome</code> driver is initiated in a '''''not-calibrated''''' state.  The first time the Azimuth property is queried:
-** If the <code>c:\Wise40\Dome\CalibrationData</code> file exists, and ...
+** If
+*** The <code>c:\Wise40\Dome\CalibrationData</code> file exists, and ...
 *** The ''saved'' encoder-value matches the ''current'' encoder-value
-*** The ''saved'' Azimuth is loaded and the driver becomes '''''calibrated'''''.  From this point on it can report a valid Azimuth property.
+::  The ''saved'' Azimuth is loaded and the driver becomes '''''calibrated'''''.  From this point on it can report a valid Azimuth property.
 :::: This mechanism assumes that the dome has not been moved in the meanwhile (the saved encoder-value is the same as the current encoder-value) and saves the time needed to find a calibration point.
 ** If the ''AutoCalibrate'' setup value (see below) is <code>True</code>, the driver will:
 *** rotate the dome counter-clock-wise (left) until the nearest calibration wand-switches is triggered
