@@ -42,7 +42,7 @@ Due to this discrepancy the encoder will zero-out at a different azimuth in each
 The <code>Wise40.Dome</code> driver, when calibrated, calculates the shortest distance between the current and  the requested Azimuths and sends the dome moving ''CW'' or ''CCW'' accordingly.
 
 == Synchronization with the Telescope ==
-In most of the automated operating modes the dome is expected to track the movement of the telescope so that the shutter slit is positioned correctly for observations.  The actual behavior depends on the active [[operationmodes|operational mode]].
+In most of the automated operating modes the dome is expected to track the movement of the telescope so that the shutter slit is positioned correctly for observations.  The actual behavior depends on the observatory's active [[operationmodes|operation mode]].
 === Legacy mode ===
 In ''Legacy'' mode the ''Remote Commander'' coordinates the telescope tracking.
 === LCO mode ===
