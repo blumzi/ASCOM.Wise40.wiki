@@ -49,7 +49,7 @@ In ''Legacy'' mode the ''Remote Commander'' coordinates the telescope tracking.
 In ''LCO'' mode the <code>Wise40.Telescope.EnslaveDome</code> setting defaults to <code>True</code> so the Telescope driver internally calls a <code>DomeEnslaver</code> to:
 * Send the dome to the calculated Azimuth before ''Slewing'' the telescope to new coordinates
 * Periodically synchronize the dome position while ''Tracking''
-* Park/Unpark the dome when the telescope is ''Park''ed or ''Unpark''ed
+* Park/Unpark the dome when the telescope is ''Park''-ed or ''Unpark''-ed
 === ACP mode ===
 In ''ACP'' mode the <code>Wise40.Telescope.EnslaveDome</code> setting defaults to <code>False</code>.  The <code>Wise40.Telescope</code> driver does not synchronize the dome position.  This task is performed by ''ACP'' itself by setting <code>Wise40.Dome.Slaved=True</code> (see the [http://www.ascom-standards.org/Help/Platform/html/P_ASCOM_DeviceInterface_IDomeV2_Slaved.htm ASCOM Dome Driver] definition).
 === Wise40 mode ===
