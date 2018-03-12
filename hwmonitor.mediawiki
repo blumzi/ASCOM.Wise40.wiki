@@ -12,3 +12,5 @@ This application provides a graphical visualization and is a real-time monitor o
 * A ticked checkbox indicates a bit value of '''1''', a non-ticked box indicates a bit value of '''0'''
 * The number in brackets by the checkbox is the index of the bit within the port
 * Owned bits are shown with the name of the owning object on their right
+
+The window is refreshed in real-time making it easy to observe the bits as they change.
