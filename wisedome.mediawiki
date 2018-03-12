@@ -14,7 +14,7 @@ The 10bit encoder ranges from 0 to 1023 ticks.  A full rotation of the encoder d
 
 Due to this discrepancy the encoder will zero-out at a different azimuth in each and every dome rotation.  This raises the need for the following calibration mechanism:.
 * Whenever any of the three calibration wand-switches is triggered (by a static rod affixed to the rotating dome) the driver '''''calibrates''''' itself with the well-known Azimuth of the respective wand-switch.
-* Whenever the dome stops moving and the driver is '''''calibrated''''' it records this calibration in the <code>c:\Wise40\Dome\CalibrationData</code> file, with the following contents:
+* Whenever the dome stops moving and the driver is '''''calibrated''''' it records the current position in the <code>c:\Wise40\Dome\CalibrationData</code> file, with the following contents:
  #
  # WiseDome calibration data, generated automatically, please don't change!
  #
