@@ -10,8 +10,7 @@ The dome of the Wise40 observatory is a massive 10 meter diameter structure.  It
 == Calibration ==
 The 10bit encoder ranges from 0 to 1023 ticks.  A full rotation of the encoder doesn't exactly match a full rotation of the dome (due to a small error induced by the coupling mechanism).
 
-Due to this discrepancy the encoder will zero-out at a different azimuth in each and every dome rotation, thus raising the need for the following calibration mechanism:
-* The <code>Wise40.Dome</code> driver is initiated in a '''''not-calibrated''''' state.  In this state it cannot report the Azimuth of the dome and will throw and exception when the Azimuth property is queried.
+Due to this discrepancy the encoder will zero-out at a different azimuth in each and every dome rotation, thus raising the need for the following calibration mechanism:.
 * Whenever any of the three calibration wand-switches is triggered (by a static rod afixed to the rotating dome) the driver '''''calibrates''''' itself with the well-known Azimuth of the respective wand-switch.  It records this calibration in the <code>c:\Wise40\Dome\CalibrationData</code> file, with the following contents:
  #
  # WiseDome calibration data, generated automatically, please don't change!
@@ -23,4 +22,7 @@ Due to this discrepancy the encoder will zero-out at a different azimuth in each
 * If, at initialization-time
 ** The file exists and ...
 ** The saved encoder-value matches the current encoder-value
-:: The saved Azimuth is loaded and the driver becomes '''''calibrated'''''.  From this point on it can report a valid Azimuth property. 
+:: The saved Azimuth is loaded and the driver becomes '''''calibrated'''''.  From this point on it can report a valid Azimuth property.
+* The <code>Wise40.Dome</code> driver is initiated in a '''''not-calibrated''''' state.  In this state it cannot report an Azimuth when the Azimuth property is queried
+** If the ''AutoCalibrate'' setup value (see below) is <code>True</code>, the driver will rotate the dome counter-clock-wise until one of the calibration wand-switches is triggered.
+** Otherwise the driver will throw an exception when the Azimuth property is queried.
