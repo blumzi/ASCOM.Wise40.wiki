@@ -10,7 +10,7 @@ The dome of the Wise40 observatory is a massive 10 meter diameter structure.  It
 The 10bit encoder ranges from 0 to 1023 ticks.  A full rotation of the encoder doesn't exactly match a full rotation of the dome (due to a small error induced by the coupling mechanism).
 
 Due to this discrepancy the encoder will zero-out at a different azimuth in each and every dome rotation, thus raising the need for the following calibration mechanism:
-* The <code>Wise40.Dome</code> driver is initiated in a '''''not-calibrated state'''''.  In this state it will throw and exception when the Azimuth property is queried.
+* The <code>Wise40.Dome</code> driver is initiated in a '''''not-calibrated''''' state.  In this state it cannot report the Azimuth of the dome and will throw and exception when the Azimuth property is queried.
 * When '''''calibrated''''', the driver constatntly writes the <code>c:\Wise40\Dome\CalibrationData</code> file
 
  #
