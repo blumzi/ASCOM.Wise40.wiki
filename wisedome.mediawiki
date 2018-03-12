@@ -29,6 +29,7 @@ Due to this discrepancy the encoder will zero-out at a different azimuth in each
 *** The ''saved'' encoder-value matches the ''current'' encoder-value
 :::: The ''saved'' Azimuth is loaded and the driver becomes '''''calibrated'''''.
 :::: This mechanism assumes that the dome has not been moved in the meanwhile (the saved encoder-value is the same as the current encoder-value) and saves the time needed to find a calibration point.
+
 ** If the ''AutoCalibrate'' setup value (see below) is <code>True</code>, the driver will:
 *** rotate the dome counter-clock-wise (left) until the nearest calibration wand-switches is triggered
 *** '''''calibrate''''' itself
