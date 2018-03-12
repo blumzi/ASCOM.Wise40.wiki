@@ -51,6 +51,7 @@ The single boolean value reported by the <code>IsSafe</code> method integrates t
 
 * All sensors start as ''unsafe'' at software startup.
 * Each sensor starts reflecting the real measured entity only after the sensor's required number of samples have been gathered.
+* A sensor is ''Safe'' if-and-only-if the last required number of samples were below the maximal value
 * If a sensor becomes ''unsafe'' (reaches the required number of consequent ''unsafe'' readings), it enters a ''stabilization'' period.  During this time it remains ''unsafe''.  After this period the sensor resumes its normal behavior.
 
 == Unsafe Reasons ==
