@@ -19,4 +19,7 @@ Due to this discrepancy the encoder will zero-out at a different azimuth in each
  #
  Encoder: 342
  Azimuth: 27.7603143418468
-* If, at initialization-time, this file exists and the saved encoder-value matches the current encoder-value, the Azimuth is loaded and the driver becomes '''''calibrated'''''.
+* If, at initialization-time
+** The file exists and 
+** The saved encoder-value matches the current encoder-value
+:: the Azimuth is loaded and the driver becomes '''''calibrated''''' and 
