@@ -30,4 +30,4 @@ Due to this discrepancy the encoder will zero-out at a different azimuth in each
 *** rotate the dome counter-clock-wise (left) until the nearest calibration wand-switches is triggered
 *** '''''calibrate''''' itself
 *** report a valid Azimuth.
-** ... otherwise the driver will throw an exception when the Azimuth property is queried.
+** ... otherwise (the ''AutoCalibrate'' setup value is <code>False</code>) the driver will throw an exception
