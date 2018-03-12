@@ -1,7 +1,25 @@
 
-The dome of the Wise40 observatory is a massive 10 meter diameter structure.  It includes the following hardware components:
-* Two friction-coupled motors move the dome clock- and counter-clock-wise
+The dome of the Wise40 observatory is a massive 10 meter diameter structure.  It includes the following hardware components connected to and driven by the <code>Wise40.Dome</code> ASCOM driver.
+* Two friction-coupled motors move the dome clock-wise and counter-clock-wise
 * One friction-coupled, 10bit absolute encoder on a spring-loaded arm senses the motion
 * Three wand switches are used for calibration
 * The platform that can raise/fall is used for servicing the telescope.  A limit switch senses the platform is at its lowest position
 * A vent in the wall can be switched on/off for air circulation
+
+== Calibration ==
+The 10bit encoder ranges from 0 to 1023 ticks.  A full rotation of the encoder doesn't exactly match a full rotation of the dome (due to a small error induced by the coupling mechanism).
+
+Due to this discrepancy the encoder will zero-out at a different azimuth in each and every dome rotation, thus raising the need for the following calibration mechanism:
+* The <code>Wise40.Dome</code> driver is initiated in a not-calibrated state.  In this state it will throw and exception when the Azimuth property is queried.
+* When calibrated, the driver constatntly writes the <code>c:\Wise40\Dome\CalibrationData</code> file
+</pre>
+<code>
+#
+# WiseDome calibration data, generated automatically, please don't change!
+#
+# Saved: 3/8/2018 9:43:03 AM
+#
+Encoder: 342
+Azimuth: 27.7603143418468
+</code>
+</pre>
