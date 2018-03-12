@@ -1,4 +1,4 @@
-
+= SafeToOperate =
 
 ''SafeToOperate'' is an [http://www.ascom-standards.org/Help/Platform/html/T_ASCOM_DeviceInterface_ISafetyMonitor.htm ASCOM SafetyMonitor] driver.  It provides a single boolean property named <code>IsSafe</code>.
 
