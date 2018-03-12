@@ -23,6 +23,8 @@ A few internal and external entities read the <code>SafeToOperate.IsSafe</code> 
 == Setup ==
 The <code>SafeToOperate</code> driver is configured by the following Setup window.
 
+<img align="center" src="https://github.com/blumzi/ASCOM.Wise40/blob/master/SafeToOpen/Images/SafeToOperate-Setup.JPG" alt="...">
+
 
 [[https://github.com/blumzi/ASCOM.Wise40/blob/master/SafeToOpen/Images/SafeToOperate-Setup.JPG|SafeToPerate Setup window|center]]
 
