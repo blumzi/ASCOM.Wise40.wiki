@@ -13,13 +13,13 @@ This Wiki details the project's various setups, procedures and general common kn
 ; Components
 :* The [[wisehardware|observatory hardware]].
 :* Some [[computers|computers]]
-:* A bunch of [[ascomdrivers|ASCOM drivers]] for the 40inch observatory:
+:* The following subsystems, most serviced by [[ascomdrivers|ASCOM drivers]]:
 
-:** The [[wisetelescope|Wise40.Telescope]] driver
-:** The [[wisedome|Wise40.Dome]] driver
-:** The [[wisefocuser|Wise40.Focuser]] driver
-:** Some [[weather|Weather stations]] drivers
-:** Some [[safety|Safety Monitoring]] drivers
+:** The [[wisetelescope|Telescope]]
+:** The [[wisedome|Dome]]
+:** The [[wisefocuser|Focuser]]
+:** Some [[weather|Weather stations]]
+:** Some [[safety|Safety Monitoring]] festures
 
 :* A [[dash|Dashboard]] to rule-them-all
 :* An ASCOM [[remoteserver|Remote Device Server]]
