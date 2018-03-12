@@ -13,7 +13,7 @@ Most commercial domes have a ''Home'' switch that helps with calibration.  The d
 The 10bit encoder ranges from 0 to 1023 ticks.  A full rotation of the encoder doesn't exactly match a full rotation of the dome (due to a small error induced by the coupling mechanism).
 
 Due to this discrepancy the encoder will zero-out at a different azimuth in each and every dome rotation.  This raises the need for the following calibration mechanism:.
-* Whenever any of the three calibration wand-switches is triggered (by a static rod afixed to the rotating dome) the driver '''''calibrates''''' itself with the well-known Azimuth of the respective wand-switch.  It records this calibration in the <code>c:\Wise40\Dome\CalibrationData</code> file, with the following contents:
+* Whenever any of the three calibration wand-switches is triggered (by a static rod affixed to the rotating dome) the driver '''''calibrates''''' itself with the well-known Azimuth of the respective wand-switch.  It records this calibration in the <code>c:\Wise40\Dome\CalibrationData</code> file, with the following contents:
  #
  # WiseDome calibration data, generated automatically, please don't change!
  #
