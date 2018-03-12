@@ -18,6 +18,7 @@ This Wiki details the project's various setups, procedures and general common kn
 :** The [[wisetelescope|Telescope]]
 :** The [[wisedome|Dome]]
 :** The [[wisefocuser|Focuser]]
+:** The [[wisefilterwheel|Filter Wheel]]
 :** Some [[weather|Weather stations]]
 :** Some [[safety|Safety Monitoring]] features
 
