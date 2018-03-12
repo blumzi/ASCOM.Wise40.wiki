@@ -1,1 +1,7 @@
-Work in progress :-)
+
+The dome of the Wise40 observatory is a massive 10 meter diameter structure.  It includes the following hardware components:
+* Two friction-coupled motors move the dome clock- and counter-clock-wise
+* One friction-coupled, 10bit absolute encoder on a spring-loaded arm senses the motion
+* Three wand switches are used for calibration
+* The platform that can raise/fall is used for servicing the telescope.  A limit switch senses the platform is at its lowest position
+* A vent in the wall can be switched on/off for air circulation
