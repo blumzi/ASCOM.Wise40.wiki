@@ -9,7 +9,7 @@ The project spans a wide range of old and new hardware components, and a whole s
 This Wiki details the project's various setups, procedures and general common knowledge.
 
 ; Operational modes
-: At any given time the observatory is in one of a list of distinct [[Operation Modes|operational modes]].
+: At any given time the observatory is in one of a list of distinct [[operationmodes|operational modes]].
 
 
 ; Components
