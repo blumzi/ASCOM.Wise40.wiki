@@ -42,6 +42,9 @@ Due to this discrepancy the encoder will zero-out at a different azimuth in each
 The values are maintained in an ASCOM Profile (accessible via the ASCOM''Profile Explorer'').
 ; Auto Calibrate
 : If not calibrated when asked for the current Azimuth, send the dome searching for the nearest calibration point.  This usually happens at driver initialization-time.  If not set, the driver will throw an exception.
+
+: Recommended value: Checked
+
 == Movement Optimization ==
 The <code>Wise40.Dome</code> driver, when calibrated, calculates the shortest distance between the current and  the requested Azimuths and sends the dome moving ''CW'' or ''CCW'' accordingly.
 
