@@ -30,7 +30,7 @@ Due to this discrepancy the encoder will zero-out at a different azimuth in each
 :::: The ''saved'' Azimuth is loaded and the driver becomes '''''calibrated'''''.
 :::: This mechanism assumes that the dome has not been moved in the meanwhile (the saved encoder-value is the same as the current encoder-value) and saves the time needed to find a calibration point.
 
-** Else, if the ''AutoCalibrate'' setup value (see below) is <code>True</code>, the driver:
+** Else, if the ''Auto Calibrate'' setup value (see below) is <code>True</code>, the driver:
 *** rotates the dome counter-clock-wise (left) until the nearest calibration wand-switch is triggered
 *** '''''calibrates''''' itself
 *** reports a valid Azimuth.
@@ -38,6 +38,9 @@ Due to this discrepancy the encoder will zero-out at a different azimuth in each
 
 == Setup ==
 [[https://github.com/blumzi/ASCOM.Wise40/blob/master/Dash/Images/Dome%20Setup.JPG]]
+The values are maintained in an ASCOM Profile (accessible via the ASCOM''Profile Explorer''.
+; Auto Calibrate
+: If not calibrated when asked for the current Azimuth, send the dome searching for the nearest calibration point.  This usually happens at driver initialization-time.  If not set, the driver will throw an exception.
 == Movement Optimization ==
 The <code>Wise40.Dome</code> driver, when calibrated, calculates the shortest distance between the current and  the requested Azimuths and sends the dome moving ''CW'' or ''CCW'' accordingly.
 
