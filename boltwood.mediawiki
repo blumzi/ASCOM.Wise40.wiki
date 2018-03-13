@@ -1,1 +1,6 @@
-The [http://diffractionlimited.com/product/boltwood-cloud-sensor-ii/ Boltwood CloudSensorII] weather station  actually belongs to the C18 observatory, on the ''Wise'' compound and is served by the ''ClarityII'' software on the '''neo-pc'' computer.
+The [http://diffractionlimited.com/product/boltwood-cloud-sensor-ii/ Boltwood CloudSensorII] weather station  actually belongs to the C18 observatory, on the ''Wise'' compound and is served by the ''ClarityII'' software on the '''neo-pc''' computer.
+
+* The ''ClarityII'' software is configured to output its sensors data to a single-data-line file
+* The file is shared through the standard Windows share
+* The share is attached to the '''dome-pc'''
+* The <code>Wise40.Boltwood</code> driver reads the file and provides the data in the ASCOM [http://www.ascom-standards.org/Help/Developer/html/T_ASCOM_DriverAccess_ObservingConditions.htm ObservingConditions Interface]
