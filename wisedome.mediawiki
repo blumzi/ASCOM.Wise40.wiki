@@ -2,7 +2,7 @@
 The dome of the Wise40 observatory is a massive 10 meter diameter structure.  It includes the following hardware components connected to and driven by the <code>Wise40.Dome</code> ASCOM driver.
 * Two friction-coupled motors move the dome clock-wise and counter-clock-wise
 * One friction-coupled, 10bit absolute encoder on a spring-loaded arm senses the motion
-* Three fixed wand switches used for calibration
+* Three wand switches, affixed to the dome's walls, used for calibration
 * A platform that can be raised and lowered is used for servicing the telescope.  A limit switch senses the platform is at its lowest position.  Only then the telescope is safe to be moved without fear of the instruments colliding with the platform.
 * A vent in the wall that can be switched on and off for air circulation
 * A two door, vertical slit shutter.  It opens and closes in about 22 seconds.  It currently doesn't have a status sensor, but we're working on it (see below).
