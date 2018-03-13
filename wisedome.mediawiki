@@ -48,7 +48,9 @@ The values are:
 : Recommended value: ''Checked''
 
 ; Bypass SafeToOperate
-: 
+: Usually the shutter will only be opened if [[https://github.com/blumzi/ASCOM.Wise40/wiki/safetooperate SafeToOperate]] allows it. This setting allows bypassing this safety check, and should be checked only for attended operation of the Observatory (e.g. via the Dashboard)
+
+: Recommended value: ''Unchecked''
 
 == Movement Optimization ==
 The <code>Wise40.Dome</code> driver, when calibrated, calculates the shortest distance between the current and  the requested Azimuths and sends the dome moving ''CW'' or ''CCW'' accordingly.
