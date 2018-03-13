@@ -1,4 +1,4 @@
-= Welcome to the '''ASCOM.Wise40''' wiki!=
+= Welcome to the '''Wise40''' wiki! =
 
 The motivation for this project was to re-automatize the '''''Wise 40inch Observatory''''' at Mizpe Ramon, Israel (visit the  [https://physics.tau.ac.il/astrophysics/wise_observatory web-site]) in an ASCOM compliant manner.
 
@@ -19,8 +19,8 @@ This Wiki details the project's various setups, procedures and general common kn
 :** The [[wisedome|Dome]]
 :** The [[wisefocuser|Focuser]]
 :** The [[wisefilterwheel|Filter Wheel]]
-:** Some [[weather|Weather stations]]
-:** Some [[safety|Safety Monitoring]] features
+:** [[weather|Weather stations]]
+:** [[safety|Safety Monitoring]] features
 
 :* A [[dash|Dashboard]] to rule-them-all
 :* A [[hwmonitor|Hardware Monitor]] to see what's going on
