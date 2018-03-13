@@ -9,7 +9,7 @@ The project spans a wide range of old and new hardware components, and a whole s
 This Wiki details the project's various setups, procedures and general common knowledge.
 
 ; Operational modes
-: At any given time the observatory is in one of a list of distinct [[operationmodes|operational modes]].
+: At any given time the observatory is in one of a list of distinct [[Operation Modes|operational modes]].
 
 
 ; Components
@@ -24,6 +24,6 @@ This Wiki details the project's various setups, procedures and general common kn
 :** [[weather|Weather stations]]
 :** [[safety|Safety Monitoring]] features
 
-:* A [[dash|Dashboard]] to rule-them-all
+:* A [[Dashboard|Dashboard]] to rule-them-all
 :* A [[hwmonitor|Hardware Monitor]] to see what's going on
 :* An ASCOM [[remoteserver|Remote Device Server]]
