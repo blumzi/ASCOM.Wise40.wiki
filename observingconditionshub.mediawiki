@@ -1,4 +1,4 @@
-The ''ObservingConditions Hub'' is a standard ASCOM tool.  It provides a standard ASCOM [[http://www.ascom-standards.org/Help/Developer/html/T_ASCOM_DriverAccess_ObservingConditions.htm ObservingConditions]] interface but, instead of gathering the data by itself, it is configured to gather data from one or more other ObservingConditions drivers.
+The ''ObservingConditions Hub'' is a standard ASCOM tool.  It provides a standard ASCOM [http://www.ascom-standards.org/Help/Developer/html/T_ASCOM_DriverAccess_ObservingConditions.htm ObservingConditions interface] but, instead of gathering the data by itself, it is configured to gather data from one or more other ObservingConditions drivers.
 
 Most of the available weather stations do not provide the whole gamut of sensors covered by the ObservingConditions Interface.  This tool allows the seamless consolidation of a few weather stations under a single interface.
 
