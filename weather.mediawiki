@@ -2,5 +2,5 @@
 
 For a comprehensive weather gathering subsystem we use:
 * A [[vantagepro|VantagePro2]] weather station, by the [https://www.davisnet.com/ Davis Instrumentation] company.
-* A [[boltwood|Boltwood CloudSensor]] weather station.
+* A [[boltwood|Boltwood CloudSensorII]] weather station, from [http://diffractionlimited.com/product/boltwood-cloud-sensor-ii Difraction Limited].
 * An [[observingconditionshub|ASCOM ObservingConditions Hub]] that combines the data from the two weather stations.
