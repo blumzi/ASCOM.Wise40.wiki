@@ -61,4 +61,4 @@ The vent state (open/closed) can be synchronized with the shutter's state (open/
 The <code>Wise40.Dome.SyncVent</code> setting is set to <code>True</code> while in ''LCO'' operating mode.
 
 == The shutter ==
-WOrk in progress!
+Work in progress!
