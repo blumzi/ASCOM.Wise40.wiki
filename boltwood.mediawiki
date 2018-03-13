@@ -1,1 +1,1 @@
-Work in progress :-)
+The [http://diffractionlimited.com/product/boltwood-cloud-sensor-ii/ Boltwood CloudSensorII] weather station  actually belongs to the C18 observatory, on the ''Wise'' compound and is served by the ''ClarityII'' software on the '''neo-pc'' computer.
