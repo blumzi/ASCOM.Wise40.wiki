@@ -48,7 +48,7 @@ The values are:
 : Recommended value: ''Checked''
 
 ; Bypass SafeToOperate
-: Usually the shutter will only be opened if [[https://github.com/blumzi/ASCOM.Wise40/wiki/safetooperate|SafeToOperate]] allows it. This setting allows bypassing this safety check, and should be checked only for attended operation of the Observatory (e.g. via the Dashboard)
+: Usually the shutter will only be opened if [https://github.com/blumzi/ASCOM.Wise40/wiki/safetooperate SafeToOperate] allows it. This setting allows bypassing this safety check, and should be checked only for attended operation of the Observatory (e.g. via the Dashboard)
 
 : Recommended value: ''Unchecked''
 
