@@ -57,6 +57,11 @@ The values are:
 
 : Recommended value: '''''Checked'''''
 
+; Minimal step when tracking
+: When tracking the telescope's motion don't adjust the dome position if the adjustment is less than this number of degrees.
+
+: Recommended value: '''''2.0''''' degrees
+
 == Movement Optimization ==
 The <code>Wise40.Dome</code> driver, when calibrated, calculates the shortest distance between the current and  the requested Azimuths and sends the dome moving ''CW'' or ''CCW'' accordingly.
 
