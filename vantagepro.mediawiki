@@ -5,7 +5,7 @@ The station itself is mounted on the wall inside the Wise40 observatory dome.  I
 The ''WeatherLink'' software (by Davis Instruments) is configured to:
 * Gather data and every minute use a [https://github.com/blumzi/ASCOM.Wise40/blob/master/DavisVantage/Template%20and%20Sample/Weather_Wise40_Vantage_Pro.htx template file] to produce a report file (see [https://github.com/blumzi/ASCOM.Wise40/blob/master/DavisVantage/Template%20and%20Sample/Weather_Wise40_Vantage_Pro.htm sample] )
 * Both template and report reside in the <code>c:\Wise40\Weather\Davis VantagePro</code> folder
-* The <code>Wise40.vantagepro</code> driver parses the report and presents its contents in an ASCOM compliant manner (see below).
+* The <code>Wise40.vantagepro</code> driver parses the report on-demand and presents its contents in an ASCOM compliant manner (see below).
 
 == Preliminary ''WeatherLink'' setup ==
 
@@ -45,9 +45,13 @@ Press ''OK'' twice to get back to the '''Internet Settings''' window and press t
 [[https://github.com/blumzi/ASCOM.Wise40/blob/master/DavisVantage/Documents/Images/Setup/Internet%20Connection%20Settings.PNG|Internet Connection Settings]]
 
 = The VantagePro '''ASCOM''' driver =
+The <code>Wise40.VantagePro</code> driver is an ASCOM ObservingConditions compliant driver.  Whenever queried about any weather data property, it:
+* Checks if the report file has changed from the last time it was loaded
+* If the file has changed, it loads the contents and answers the query
+* If it hasn't changed and the data was previously loaded, it answers from memory
 
 == Monitored data ==
-The template file makes ''WeatherLink'' output the values of all its internal variables.  The vantagepro driver picks up only the following ones:
+The template provided to the ''WeatherLink'' software outputs the values of all its internal variables.  The <code>Wise40.VantagePro</code> driver picks up only the following ones:
 * Wind direction
 * Wind speed
 * Humidity
