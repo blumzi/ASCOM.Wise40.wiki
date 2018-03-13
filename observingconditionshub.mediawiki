@@ -3,7 +3,7 @@ The '''OCH''' (''ObservingConditions Hub'') is a standard ASCOM tool.  It provid
 Most of the available weather stations do not provide the whole gamut of sensors covered by the ObservingConditions Interface.  This tool allows the seamless consolidation of several weather stations under a single interface.
 
 In the ''Wise40'' case we combine:
-* A VantagePro2 station (the one on the Wise40 Observatory roof) and 
+* A [https://github.com/blumzi/ASCOM.Wise40/wiki/vantagepro VantagePro2] station (the one on the Wise40 Observatory roof) and 
 * A Boltwood station (belonging to the C18 Observatory)
 
 == Who uses it ==
