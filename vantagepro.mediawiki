@@ -9,11 +9,11 @@ The ''WeatherLink'' software (by Davis Instruments) is configured to:
 
 == Preliminary ''WeatherLink'' setup ==
 
-=== Copy template file to <tt>weather-pc</tt> ===
+=== Copy the template file ===
 
-Copy the [https://github.com/blumzi/ASCOM.Wise40/blob/master/DavisVantage/Template%20and%20Sample/Weather_Wise40_Vantage_Pro.htx template file] to <tt>C:\WeatherLink\Vantagep\Templates\Weather_Wise40_Vantage_Pro.htx</tt> on <tt>weather-pc</tt>
+Copy the [https://github.com/blumzi/ASCOM.Wise40/blob/master/DavisVantage/Template%20and%20Sample/Weather_Wise40_Vantage_Pro.htx template file] to the <code>c:\Wise40\Weather\Davis VantagePro</code> folder
 
-=== Setup WeatherLink on <tt>weather-pc</tt> ===
+=== Setup WeatherLink ===
 
 * Open the ''WeatherLink'' application
 * Select ''Setup'' on the main menu
@@ -34,7 +34,6 @@ We use only the '''Profile 1''' data profile. Press the ''Configure'' button for
 
 ==== Templates ====
 
-We use a single report based on a Web page template, the one we have uploaded to the <tt>weather-pc</tt> in a [vantagepro#copy-template-file-to-weather-pc|previous step].
 Press the *Select Template Files* button for the next screen
 
 [[https://github.com/blumzi/ASCOM.Wise40/blob/master/DavisVantage/Documents/Images/Setup/Weather%20Template%20Files%20for%20Data%20Upload%20Profile%201.PNG|Select Template Files]]
