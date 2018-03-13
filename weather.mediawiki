@@ -1,6 +1,6 @@
 = Weather at the Wise40 Observatory =
 
 For a comprehensive weather gathering subsystem we use:
-* A [[vantagepro|VantagePro2]] weather station, by the [[https://www.davisnet.com/ Davis Instrumentation]] company.
+* A [[vantagepro|VantagePro2]] weather station, by the [https://www.davisnet.com/ Davis Instrumentation] company.
 * A [[boltwood|Boltwood CloudSensor]] weather station.
 * An [[observingconditionshub|ASCOM ObservingConditions Hub]] that combines the data from the two weather stations.
