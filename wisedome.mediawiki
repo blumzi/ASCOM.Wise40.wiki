@@ -39,9 +39,12 @@ Due to this discrepancy the encoder will zero-out at a different azimuth in each
 == Setup ==
 [[https://github.com/blumzi/ASCOM.Wise40/blob/master/Dash/Images/Dome%20Setup.JPG]]
 
-The values are:
-* Maintained in an ASCOM Profile (accessible via the ASCOM''Profile Explorer'').
-* Loaded by the <code>Wise40.Dome</code> driver at initialization-time
+Notes:
+* The values are kept in an ASCOM Profile (accessible via the ASCOM''Profile Explorer'').
+* The values are loaded by the <code>Wise40.Dome</code> driver at initialization-time
+* Pressing the '''''<OK>''''' button saves the values the profile and exits ''Setup''
+* Pressing the '''''<Cancel>''''' button discards any unsaved changes and exits ''Setup''
+
 ; Auto Calibrate
 : If not '''''calibrated''''' when asked for the current Azimuth, send the dome searching for the nearest calibration point. If not set, throw an exception.
 
