@@ -14,3 +14,6 @@ Our current setup for the '''OCH''' is:
 
 [[https://github.com/blumzi/ASCOM.Wise40/blob/master/Dash/Images/OCH%20Setup.JPG]]
 
+Most of the information is sourced from the VantagePro2 station, some from the Boltwood station.
+
+In the future we may hook-up additional stations to the '''OCH''', as we purchase new ones or gain access to more of the stations available in the ''Wise'' compound.
