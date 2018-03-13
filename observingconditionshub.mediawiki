@@ -4,10 +4,10 @@ Most of the available weather stations do not provide the whole gamut of sensors
 
 In the ''Wise40'' case we combine:
 * A [https://github.com/blumzi/ASCOM.Wise40/wiki/vantagepro VantagePro2] station (the one on the Wise40 Observatory roof) and 
-* A Boltwood station (belonging to the C18 Observatory)
+* A [https://github.com/blumzi/ASCOM.Wise40/wiki/boltwood Boltwood] station (belonging to the C18 Observatory)
 
 == Who uses it ==
-Observatory automation software packages (e.g. ''LCO'' or ''ACP'') can be configured to use the '''OCH''' as their single-point-of-information for weather data.  This way they don't need to know what actual weather stations we have and which of them provides what properties.
+Observatory automation software packages (e.g. ''LCO'' or ''ACP'') can be configured to use the '''OCH''' as their ''single-point-of-information'' for weather data.  This way they don't need to know what actual weather stations we have and which of them provides what properties.
 
 == Setup ==
 Our current setup for the '''OCH''' is:
