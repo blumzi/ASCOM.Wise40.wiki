@@ -11,7 +11,7 @@ This application provides a graphical visualization and real-time monitor of the
 * The [I] or [O] by the port names indicate whether the port is configured for ''Input'' (for encoders, calibration pins, etc.) or ''Output'' (for control pins).  
 * The checkboxes are:
 ** Ticked for a bit value of '''1'''
-** Not-ticked for a bit value of'''0'''.
+** Not-ticked for a bit value of '''0'''.
 ::This works both for ''Input'' and ''Output'' ports
 * The number in brackets by the checkbox is the index of the bit within the port
 * Owned bits are shown with the name of the owning object on their right.  Names starting with a NOT sign indicate inverted logic pins (high bit indicates a ''False'' value) 
