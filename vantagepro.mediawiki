@@ -34,7 +34,7 @@ We use only the '''Profile 1''' data profile. Press the ''Configure'' button for
 
 ==== Templates ====
 
-Press the *Select Template Files* button for the next screen
+Press the ''Select Template Files'' button for the next screen
 
 [[https://github.com/blumzi/ASCOM.Wise40/blob/master/DavisVantage/Documents/Images/Setup/Weather%20Template%20Files%20for%20Data%20Upload%20Profile%201.PNG|Select Template Files]]
 
