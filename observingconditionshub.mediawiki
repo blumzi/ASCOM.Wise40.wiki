@@ -1,7 +1,13 @@
-The ''ObservingConditions Hub'' is a standard ASCOM tool.  It provides a standard ASCOM [http://www.ascom-standards.org/Help/Developer/html/T_ASCOM_DriverAccess_ObservingConditions.htm ObservingConditions interface] but, instead of gathering the data by itself, it is configured to gather data from one or more other ObservingConditions drivers.
+The '''OCH''' (''ObservingConditions Hub'') is a standard ASCOM tool.  It provides a standard ASCOM [http://www.ascom-standards.org/Help/Developer/html/T_ASCOM_DriverAccess_ObservingConditions.htm ObservingConditions interface] but, instead of gathering the data by itself, it is configured to gather data from one or more other ObservingConditions drivers.
 
-Most of the available weather stations do not provide the whole gamut of sensors covered by the ObservingConditions Interface.  This tool allows the seamless consolidation of a few weather stations under a single interface.
+Most of the available weather stations do not provide the whole gamut of sensors covered by the ObservingConditions Interface.  This tool allows the seamless consolidation of several weather stations under a single interface.
 
 In the ''Wise40'' case we combine:
 * A VantagePro2 station (the one on the Wise40 Observatory roof) and 
 * A Boltwood station (belonging to the C18 Observatory)
+
+== Setup ==
+Our current setup for the '''OCH''' is:
+
+[[https://github.com/blumzi/ASCOM.Wise40/blob/master/Dash/Images/OCH%20Setup.JPG]]
+
