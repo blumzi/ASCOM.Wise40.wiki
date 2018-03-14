@@ -9,14 +9,14 @@ We switched to a new Posital/Fraba multi-turn parallel encoder, model OCD-PPA1B-
 
 Here are some notes from the [https://github.com/blumzi/ASCOM.Wise40/blob/master/Focus/WiseFocuserEnc.cs source code]:
 ;17 Jan 2017 - Arie Blumenzweig
-:    - The encoder family has an optional Preset pin that can be used to set the Zero point.  We have mistakenly ordered the PP (push-pull) version without the P1 (preset option).  The code still implements pinZero, which is not really used. 
+:* The encoder family has an optional Preset pin that can be used to set the Zero point.  We have mistakenly ordered the PP (push-pull) version without the P1 (preset option).  The code still implements pinZero, which is not really used. 
  In the future we may either:
-:    - get another encoder (not really likely to happen) or
-:    - use the wire for one more turn-bit.
+:* get another encoder (not really likely to happen) or
+:* use the wire for one more turn-bit.
 :
-:    - The encoder's family allows for up to 12 position bits and 13 turn bits.
-:    - This specific model has 12 position bits and 8 turn bits.
-:    - We use all the 12 position bits but only 4 turn-bits, due to wires-in-the-cable and DIO24 pins availability.
+:The encoder's family allows for up to 12 position bits and 13 turn bits.
+:* This specific model has 12 position bits and 8 turn bits.
+:* We use all the 12 position bits but only 4 turn-bits, due to wires-in-the-cable and DIO24 pins availability.
 :
 :  Ultimately we get 4096 positions in a turn and up to 16 turns (we estimate only about 7-8 turns to be physically required)
 :
