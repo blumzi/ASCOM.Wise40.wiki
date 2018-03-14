@@ -34,9 +34,9 @@ The <code>Wise40.Focuser</code> driver implements the ASCOM [http://www.ascom-st
 
 == Read latch ==
 The driver uses the ''latch'' pin provided by the encoder to avoid the encoder value being changed while the driver reads it.  The procedure works as follows:
-# The driver activates the ''latch'' pin, the encoder latches the current value
-# The driver reads the encoder value
-# The drive deactivates the ''latch'' pin
+# The driver activates the ''latch'' pin, the encoder latches the current value.  Even if the encoder's physical position changes, the latched value remains the same
+# The driver reads the latched value from the encoder
+# The driver deactivates the ''latch'' pin
 
 == Characteristics ==
 '''''Full physical travel''''': 50 millimeters<br>
