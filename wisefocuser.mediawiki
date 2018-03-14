@@ -21,7 +21,7 @@ Here are some notes from the [https://github.com/blumzi/ASCOM.Wise40/blob/master
 :
 :  Ultimately we get 4096 positions in a turn and up to 16 turns (we estimate only about 7-8 turns to be physically required)
 :
-: The upper and lower limits are maintained via software.  They have default natural values but these are overriden by values in the focuser's ASCOM profile.
+: The upper and lower limits are maintained via software.
 
 ; 7 Mar 2017 -  Arie Blumenzweig
 :We found that the new encoder increases/decreases in the oposite direction compared to the old one.
@@ -32,6 +32,17 @@ Here are some notes from the [https://github.com/blumzi/ASCOM.Wise40/blob/master
 :* The current 4 turn-bits are not enough.  The values wrap-around at about 5mm from the upper limit-switch.
 :*The wire that was supposed to be used for zeroing the encoder (reminder: the purchassed encoder does not have this capability)  was re-used for an additional turn-bit, so we have 5 turn bits (up-to 32 turns).
  
+== Characteristics ==
+;Full physical travel
+:50 millimeters
+;Number of ticks for full travel
+:10000
+;Hard limits (imposed by the limit switches)
+: low 20, high 10122 (measured May 29th, 2017)
+;Soft limits (imposed by the driver)
+: low 100, high 10100
+;Resolution
+:5micron/tick
 
 
 
