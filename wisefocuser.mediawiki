@@ -7,7 +7,7 @@ The motion is sensed by an encoder.  Originally this was a single turn encoder a
 
 We switched to a new Posital/Fraba multi-turn parallel encoder, model OCD-PPA1B-0812-C060-PRT , purchassed in Jan 2017.
 
-Here are some notes from the [[https://github.com/blumzi/ASCOM.Wise40/blob/master/Focus/WiseFocuserEnc.cs source code]]:
+Here are some notes from the [https://github.com/blumzi/ASCOM.Wise40/blob/master/Focus/WiseFocuserEnc.cs source code]:
 
    NOTES:
      - The encoder family has an optional Preset pin that can be used to set the Zero point.  We have mistakenly ordered
