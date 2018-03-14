@@ -40,5 +40,8 @@ Here are some notes from the [https://github.com/blumzi/ASCOM.Wise40/blob/master
 == Consistent approach ==
 We have noticed that we get better repeat-ability if the requested target position is achieved when the motor turns in the '''up''' direction before stopping.  If the target position is lower than the current position, the driver internally moves 100 units below the target and then moves up 100 units. 
 
+== Temperature compensation ==
+Not supported.
+
 
 
