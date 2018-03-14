@@ -1,5 +1,5 @@
 == The original hardware ==
-Focus is achieved by shifting the secondary mirror towards/away from the primary.  The mirror itself is mounted in a steel cylinder-within-a-cylinder at the upper end of the telescope tube.  The outer cylinder is affixed to the telescope tube by four vanes, the inner cylinder (and the secondary mirror) is moved in and out by a DC motor coupled to an ACME screw.  The motor has some freedom both in starting and in stopping, so it doesn't stop immediately when power is cut off.
+Focus is achieved by shifting the secondary mirror towards/away from the primary.  The mirror itself is mounted in a steel cylinder-within-a-cylinder at the upper end of the telescope tube.  The outer cylinder is affixed to the telescope tube by four vanes, the inner cylinder (and the secondary mirror) is moved in and out by a DC motor coupled to an ACME screw.  The motor has some slop both at starting and at stopping, so it doesn't stop immediately when power is cut off.
 
 The full range of movement is about 5 centimeters and there are limit switches at both ends.
 
