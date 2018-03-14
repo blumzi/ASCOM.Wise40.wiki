@@ -32,6 +32,12 @@ Here are some notes from the [https://github.com/blumzi/ASCOM.Wise40/blob/master
 
 The <code>Wise40.Focuser</code> driver implements the ASCOM [http://www.ascom-standards.org/Help/Developer/html/T_ASCOM_DriverAccess_Focuser.htm Focuser Interface].
 
+== Read latch ==
+The driver uses the ''latch'' pin provided by the encoder to avoid the encoder value being changed while the driver reads it.  The procedure works as follows:
+# The driver activates the ''latch'' pin, the encoder latches the current value
+# The driver reads the encoder value
+# The drive deactivates the ''latch'' pin
+
 == Characteristics ==
 '''''Full physical travel''''': 50 millimeters<br>
 '''''Number of ticks for full travel''''': 10000<br>
