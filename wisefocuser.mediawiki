@@ -31,13 +31,14 @@ Here are some notes from the [https://github.com/blumzi/ASCOM.Wise40/blob/master
 :We have too much jitter in the position values.  We'll discard some of the least-significant position bits (in software).
 :* The current 4 turn-bits are not enough.  The values wrap-around at about 5mm from the upper limit-switch.
 :*The wire that was supposed to be used for zeroing the encoder (reminder: the purchassed encoder does not have this capability)  was re-used for an additional turn-bit, so we have 5 turn bits (up-to 32 turns).
- 
 == Characteristics ==
 '''''Full physical travel''''': 50 millimeters<br>
 '''''Number of ticks for full travel''''': 10000<br>
 '''''Hard limits (imposed by the limit switches)''''': low 20, high 10122 (measured May 29th, 2017)<br>
 '''''Soft limits (imposed by the driver)''''': low 100, high 10100<br>
 '''''Resolution''''': 5microns/tick<br>
+== Consistent approach ==
+We have noticed that we get better repeat-ability if the requested target position is achieved when the motor turns in the '''up''' direction before stopping.  If the target position is lower than the current position, the driver internally moves 100 units below the target and then moves up 100 units. 
 
 
 
