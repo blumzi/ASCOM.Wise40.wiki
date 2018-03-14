@@ -11,7 +11,7 @@ The ''WeatherLink'' software (by Davis Instruments) is configured to:
 
 === Copy the template file ===
 
-Copy the [https://github.com/blumzi/ASCOM.Wise40/blob/master/VantagePro/Sample%20Files/Weather_Wise40_Vantage_Pro.htx template file] to <code>c:\Wise40\Weather\Davis VantagePro\Weather_Wise40_Vantage_Pro.htx</code>/
+Copy the [https://github.com/blumzi/ASCOM.Wise40/blob/master/VantagePro/Sample%20Files/Weather_Wise40_Vantage_Pro.htx template file] to <code>c:\Wise40\Weather\Davis VantagePro\Weather_Wise40_Vantage_Pro.htx</code>.
 
 === Setup WeatherLink ===
 
