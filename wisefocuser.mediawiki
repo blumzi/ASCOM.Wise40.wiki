@@ -30,7 +30,7 @@ Here are some notes from the [https://github.com/blumzi/ASCOM.Wise40/blob/master
 ;29 May, 2017 - Arie Blumenzweig
 :We have too much jitter in the position values.  We'll discard some of the least-significant position bits (in software).
 :* The current 4 turn-bits are not enough.  The values wrap-around at about 5mm from the upper limit-switch.
-:*The wire that was supposed to be used for zeroing the encoder (reminder: the purchassed encoder does not have this capability)
+:*The wire that was supposed to be used for zeroing the encoder (reminder: the purchassed encoder does not have this capability)  was re-used for an additional turn-bit, so we have 5 turn bits (up-to 32 turns).
  
 
 
