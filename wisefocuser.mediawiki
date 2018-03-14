@@ -45,7 +45,9 @@ The driver uses the ''latch'' pin provided by the encoder to avoid the encoder v
 '''''Soft limits (imposed by the driver)''''': low 100, high 10100<br>
 '''''Resolution''''': 5microns/tick<br>
 == Consistent approach ==
-We have noticed that we get better repeat-ability if the requested target position is achieved when the motor turns in the '''''up''''' direction before stopping.  If the target position is lower than the current position, the driver internally moves 100 units below the target and then moves up 100 units. 
+We have noticed that we get better repeat-ability if the requested target position is achieved when the motor turns in the '''''up''''' direction before stopping.
+
+If the target position is lower than the current position, the driver internally moves 100 units below the target and then moves up 100 units. 
 
 == Temperature compensation ==
 Not supported.
