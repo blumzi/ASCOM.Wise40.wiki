@@ -5,11 +5,12 @@ The full range of movement is about 5 centimeters and there are limit switches a
 
 The motion is sensed by an encoder.  Originally this was a single turn encoder although the full range of movement needed about seven encoder revolutions.  This induced all kind of weird software solutions, sometimes involving manual intervention to restore lost files :-(.
 
+== Some history ==
 We switched to a new Posital/Fraba multi-turn parallel encoder, model OCD-PPA1B-0812-C060-PRT , purchassed Jan 2017.
 
 Here are some notes from the [https://github.com/blumzi/ASCOM.Wise40/blob/master/Focus/WiseFocuserEnc.cs source code]:
 ;17 Jan 2017 - Arie Blumenzweig
-:* The encoder family has an optional Preset pin that can be used to set the Zero point.  We have mistakenly ordered the PP (push-pull) version without the P1 (preset option).  The code still implements pinZero, which is not really used. 
+:The encoder family has an optional Preset pin that can be used to set the Zero point.  We have mistakenly ordered the PP (push-pull) version without the P1 (preset option).  The code still implements pinZero, which is not really used. 
 :In the future we may either:
 :* get another encoder (not really likely to happen) or
 :* use the wire for one more turn-bit.
@@ -23,15 +24,13 @@ Here are some notes from the [https://github.com/blumzi/ASCOM.Wise40/blob/master
 : The upper and lower limits are maintained via software.  They have default natural values but these are overriden by values in the focuser's ASCOM profile.
 
 ; 7 Mar 2017 -  Arie Blumenzweig
-: NOTES:
-:   - We found that the new encoder increases/decreases in the oposite direction compared to the old one.
-:     The encoder has a pin that, when strapped to 5V, inverses the counting direction. We may do that in
-:      the future, till then we reverse the counter in software (with reversedDirection = true)
+:We found that the new encoder increases/decreases in the oposite direction compared to the old one.
+:The encoder has a pin that, when strapped to 5V, inverses the counting direction. We may do that in the future, till then we reverse the counter in software (with reversedDirection = true)
 
 ;29 May, 2017 - Arie Blumenzweig
-:  - We have too much jitter in the position values.  We'll discard some of the least-significant position bits (in software).
-:  - The current 4 turn-bits are not enough.  The values wrap-around at about 5mm from the upper limit-switch.
-:    The wire that was supposed to be used for zeroing the encoder (reminder: the purchassed encoder does not have this capability)
+:We have too much jitter in the position values.  We'll discard some of the least-significant position bits (in software).
+:* The current 4 turn-bits are not enough.  The values wrap-around at about 5mm from the upper limit-switch.
+:*The wire that was supposed to be used for zeroing the encoder (reminder: the purchassed encoder does not have this capability)
  
 
 
