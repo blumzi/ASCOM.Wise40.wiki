@@ -6,7 +6,7 @@ The full range of movement is about 5 centimeters and there are limit switches a
 The motion is sensed by an encoder.  Originally this was a single turn encoder although the full range of movement needed about seven encoder revolutions.  This induced all kind of weird software solutions, sometimes involving manual intervention to restore lost files :-(.
 
 == Some history ==
-We switched to a new [https://www.posital.com/en/products/absolute-encoders/absolute-encoder-finder/OCD-PPA1B-0812-C060-PRT/120904201/detail.php Posital/Fraba multi-turn parallel encoder, model OCD-PPA1B-0812-C060-PRT] , purchassed Jan 2017.
+We switched to a new Posital/Fraba multi-turn parallel encoder, model [https://www.posital.com/en/products/absolute-encoders/absolute-encoder-finder/OCD-PPA1B-0812-C060-PRT/120904201/detail.php  OCD-PPA1B-0812-C060-PRT] , purchassed Jan 2017.
 
 Here are some notes from the [https://github.com/blumzi/ASCOM.Wise40/blob/master/Focus/WiseFocuserEnc.cs source code]:
 ;17 Jan 2017 - Arie Blumenzweig
