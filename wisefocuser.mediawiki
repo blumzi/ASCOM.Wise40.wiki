@@ -18,9 +18,7 @@ Here are some notes from the [https://github.com/blumzi/ASCOM.Wise40/blob/master
 :The encoder's family allows for up to 12 position bits and 13 turn bits.
 :* This specific model has 12 position bits and 8 turn bits.
 :* We use all the 12 position bits but only 4 turn-bits, due to wires-in-the-cable and DIO24 pins availability.
-:
 :  Ultimately we get 4096 positions in a turn and up to 16 turns (we estimate only about 7-8 turns to be physically required)
-:
 : The upper and lower limits are maintained via software.
 
 ; 7 Mar 2017 -  Arie Blumenzweig
@@ -31,6 +29,9 @@ Here are some notes from the [https://github.com/blumzi/ASCOM.Wise40/blob/master
 :We have too much jitter in the position values.  We'll discard some of the least-significant position bits (in software).
 :* The current 4 turn-bits are not enough.  The values wrap-around at about 5mm from the upper limit-switch.
 :*The wire that was supposed to be used for zeroing the encoder (reminder: the purchassed encoder does not have this capability)  was re-used for an additional turn-bit, so we have 5 turn bits (up-to 32 turns).
+
+The <code>Wise40.Focuser</code> driver implements the ASCOM [http://www.ascom-standards.org/Help/Developer/html/T_ASCOM_DriverAccess_Focuser.htm Focuser Interface].
+
 == Characteristics ==
 '''''Full physical travel''''': 50 millimeters<br>
 '''''Number of ticks for full travel''''': 10000<br>
