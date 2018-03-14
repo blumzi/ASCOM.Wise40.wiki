@@ -21,7 +21,7 @@ This Wiki details the project's various setups, procedures and general common kn
 :** The [[wisedome|Dome]]
 :** The [[wisefocuser|Focuser]]
 :** The [[wisefilterwheel|Filter Wheel]]
-:** [[weather|Weather stations]]
+:** [[weather|Weather]]
 :** [[safety|Safety Monitoring]] features
 
 :* A [[Dashboard|Dashboard]] to rule-them-all
