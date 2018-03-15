@@ -1,4 +1,4 @@
-= Welcome to the '''Wise40''' wiki! =
+= Welcome '''Wise40'''! =
 
 [[https://github.com/blumzi/ASCOM.Wise40/blob/master/Dash/Images/Wise40%20-%20Nice%20perspective.JPG]]
 
