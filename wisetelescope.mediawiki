@@ -11,3 +11,5 @@ The inactivity timer is restarted whenever any of the following events occurs:
 * [http://www.ascom-standards.org/Help/Developer/html/M_ASCOM_DriverAccess_Telescope_PulseGuide.htm PulseGuide] ends
 * [http://www.ascom-standards.org/Help/Developer/html/P_ASCOM_DriverAccess_Telescope_TargetRightAscension.htm TargetRightAscenssion] or [http://www.ascom-standards.org/Help/Developer/html/P_ASCOM_DriverAccess_Telescope_TargetDeclination.htm TargetDeclination] are set
 * [http://www.ascom-standards.org/Help/Developer/html/M_ASCOM_DriverAccess_Telescope_AbortSlew.htm AbortSlew] occurs
+
+If the inactivity timer reaches its target value ('''''15''''' minutes) the telescope becomes '''''inactive'''''.
