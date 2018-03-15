@@ -46,10 +46,10 @@ The driver uses the ''latch'' pin provided by the encoder to avoid the encoder v
 |'''''Number of ticks for full travel'''''
 |10000
 |-
-|'''''Hard limits (imposed by the limit switches)'''''
-|low 20, high 10122 (measured May 29th, 2017)
+|'''''Hard (limit switches) limits'''''
+|low 20, high 10122 (May 29th, 2017)
 |-
-|'''''Soft limits (imposed by the driver)'''''
+|'''''Soft (driver)'''''
 |low 100, high 10100
 |-
 |'''''Resolution'''''
