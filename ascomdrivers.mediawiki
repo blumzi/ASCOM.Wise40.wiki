@@ -5,6 +5,7 @@ The [http://www.ascom-standards.org/ ASCOM Organization] provides:
 * Protocol definitions
 for the development of hardware drivers for various astronomical observatory components.
 
+== ASCOM Architecture ==
 = Setup Windows =
 Each of the '''ASCOM''' drivers has its own ''Setup'' window where the user can:
 * Configure the driver
