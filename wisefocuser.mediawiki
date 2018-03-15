@@ -40,17 +40,17 @@ The driver uses the ''latch'' pin provided by the encoder to avoid the encoder v
 
 == Characteristics ==
 {|
-|'''''Full physical travel'''''
+|'''''Full travel'''''
 |50 millimeters
 |-
-|'''''Number of ticks for full travel'''''
+|'''''Ticks per full travel'''''
 |10000
 |-
 |'''''Hard (limit switches) limits'''''
-|low 20, high 10122 (May 29th, 2017)
+|20 to 10122 (May 29th, 2017)
 |-
-|'''''Soft (driver)'''''
-|low 100, high 10100
+|'''''Soft (driver) limits'''''
+|100 to 10100
 |-
 |'''''Resolution'''''
 |5 microns/tick
