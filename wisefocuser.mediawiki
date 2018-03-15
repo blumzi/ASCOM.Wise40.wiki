@@ -41,19 +41,19 @@ The driver uses the ''latch'' pin provided by the encoder to avoid the encoder v
 == Characteristics ==
 {|
 |'''''Full travel'''''
-|50 millimeters
+|'''50''' millimeters
 |-
 |'''''Ticks per full travel'''''
-|10000
+|'''10000'''
 |-
 |'''''Hard (limit switches) limits'''''
-|20 to 10122 (May 29th, 2017)
+|'''20''' to '''10122''' (May 29th, 2017)
 |-
 |'''''Soft (driver) limits'''''
-|100 to 10100
+|'''100''' to '''10100'''
 |-
 |'''''Resolution'''''
-|5 microns/tick
+|approx. '''5''' microns/tick
 |}
 == Consistent approach ==
 We have noticed that we get better repeat-ability if the requested target position is achieved when the motor turns in the '''''up''''' direction before stopping.
