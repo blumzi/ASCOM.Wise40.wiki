@@ -8,8 +8,7 @@ The telescope is considered active if any of the following activities occur:
 : The telescope is currently tracking.  The telescope becomes inactive when Tracking is set to False
 ; Slewing
 : One of the following is in progress:
-:* [http://www.ascom-standards.org/Help/Developer/html/M_ASCOM_DriverAccess_Telescope_SlewToCoordinates.htm SlewToCoordinates]
-:*[http://www.ascom-standards.org/Help/Developer/html/M_ASCOM_DriverAccess_Telescope_SlewToCoordinatesAsync.htm SlewToCoordinatesAsync]
+:* [http://www.ascom-standards.org/Help/Developer/html/M_ASCOM_DriverAccess_Telescope_SlewToCoordinates.htm SlewToCoordinates], [http://www.ascom-standards.org/Help/Developer/html/M_ASCOM_DriverAccess_Telescope_SlewToCoordinatesAsync.htm SlewToCoordinatesAsync]
 :* [http://www.ascom-standards.org/Help/Developer/html/M_ASCOM_DriverAccess_Telescope_SlewToTarget.htm SlewToTargetAsync]
  The telescope becomes inactive when the slew is done (including slewing of the dome)
 ; Target setting
