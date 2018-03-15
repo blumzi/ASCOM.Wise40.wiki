@@ -3,15 +3,12 @@
 == Inactivity Timer ==
 This mechanism allows an external program, e.g. the <code>Wise40.ObservatoryMonitor</code>, to ask the telescope driver if it is active or not.  If the telescope is not active, the monitor may decide to park the equipment and close the dome's shutter.
 
-The telescope is considered active if any of the following activities occur:
-; Tracking
-: The telescope is currently tracking.  The telescope becomes inactive when Tracking is set to False
-; Slewing
-: One of the following is in progress:
-:* [http://www.ascom-standards.org/Help/Developer/html/M_ASCOM_DriverAccess_Telescope_SlewToCoordinates.htm SlewToCoordinates], [http://www.ascom-standards.org/Help/Developer/html/M_ASCOM_DriverAccess_Telescope_SlewToCoordinatesAsync.htm SlewToCoordinatesAsync]
-:* [http://www.ascom-standards.org/Help/Developer/html/M_ASCOM_DriverAccess_Telescope_SlewToTarget.htm SlewToTarget], [http://www.ascom-standards.org/Help/Developer/html/M_ASCOM_DriverAccess_Telescope_SlewToTargetAsync.htm SlewToTargetAsync]
-:* [http://www.ascom-standards.org/Help/Developer/html/M_ASCOM_DriverAccess_Telescope_MoveAxis.htm MoveAxis] relevant when working from the Dashboard.
-:* [http://www.ascom-standards.org/Help/Developer/html/M_ASCOM_DriverAccess_Telescope_PulseGuide.htm PulseGuide]
- The telescope becomes inactive when the slew is done (including slewing of the dome)
-; Target setting
-: A TargetRightAscenssion or TargetDeclination have been set
+The telescope is considered active if any of the following ASCOM activities occur:
+* [http://www.ascom-standards.org/Help/Developer/html/P_ASCOM_DriverAccess_Telescope_Tracking.htm Tracking] has been set to <code>True</code>. The telescope can become inactive when Tracking is set to False.
+* [http://www.ascom-standards.org/Help/Developer/html/M_ASCOM_DriverAccess_Telescope_SlewToCoordinates.htm SlewToCoordinates], [http://www.ascom-standards.org/Help/Developer/html/M_ASCOM_DriverAccess_Telescope_SlewToCoordinatesAsync.htm SlewToCoordinatesAsync]
+* [http://www.ascom-standards.org/Help/Developer/html/M_ASCOM_DriverAccess_Telescope_SlewToTarget.htm SlewToTarget], [http://www.ascom-standards.org/Help/Developer/html/M_ASCOM_DriverAccess_Telescope_SlewToTargetAsync.htm SlewToTargetAsync]
+* [http://www.ascom-standards.org/Help/Developer/html/M_ASCOM_DriverAccess_Telescope_MoveAxis.htm MoveAxis] relevant when working from the Dashboard.
+* [http://www.ascom-standards.org/Help/Developer/html/M_ASCOM_DriverAccess_Telescope_PulseGuide.htm PulseGuide]
+ The telescope can become inactive when the slew is done (including slewing of the dome)
+* [http://www.ascom-standards.org/Help/Developer/html/P_ASCOM_DriverAccess_Telescope_TargetRightAscension.htm TargetRightAscenssion] or [http://www.ascom-standards.org/Help/Developer/html/P_ASCOM_DriverAccess_Telescope_TargetDeclination.htm TargetDeclination] have been set
+* [http://www.ascom-standards.org/Help/Developer/html/M_ASCOM_DriverAccess_Telescope_AbortSlew.htm AbortSlew]
