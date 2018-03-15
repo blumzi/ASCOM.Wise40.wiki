@@ -14,6 +14,7 @@ The inactivity timer is '''''re-started''''' whenever any of the following event
 
 If the inactivity timer reaches its target value ('''''15''''' minutes) the telescope becomes '''''inactive'''''.
 
+
 An external program may query the current state by calling the ASCOM method:
  bool CommandBool("active")
 
