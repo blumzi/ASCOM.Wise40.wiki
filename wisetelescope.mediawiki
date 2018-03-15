@@ -20,3 +20,5 @@ An external program may query the current state by calling the ASCOM method:
 The timer can be '''''re-started''''' by calling the ASCOM method:
  void CommandBlind("active")
 This can be used as a ''keep-alive'' call to avoid equipment park.
+;Caveat
+:Once the equipment is [http://www.ascom-standards.org/Help/Developer/html/M_ASCOM_DriverAccess_Telescope_Park.htm Park]-ed it needs to be [http://www.ascom-standards.org/Help/Developer/html/M_ASCOM_DriverAccess_Telescope_Unpark.htm Unpark]-ed before work can continue
