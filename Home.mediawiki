@@ -17,10 +17,10 @@ This Wiki details the project's various setups, procedures and general common kn
 :* Some [[computers|computers]]
 :* The following subsystems, most serviced by [[ascomdrivers|ASCOM drivers]]:
 
-:** The [[wisetelescope|Telescope]]
-:** The [[wisedome|Dome]]
-:** The [[wisefocuser|Focuser]]
-:** The [[wisefilterwheel|Filter Wheel]]
+:** [[wisetelescope|Telescope]]
+:** [[wisedome|Dome]]
+:** [[wisefocuser|Focuser]]
+:** [[wisefilterwheel|Filter Wheel]]
 :** [[weather|Weather]]
 :** [[safety|Safety]]
 
