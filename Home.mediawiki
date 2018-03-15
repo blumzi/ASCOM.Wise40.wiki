@@ -6,7 +6,7 @@ The motivation for this project was to re-automatize the '''''Wise 40inch Observ
 
 The project spans a wide range of old and new hardware components, and a whole set of new software modules.
 
-This Wiki details the project's various setups, procedures and general common knowledge.
+This Wiki serves as the common knowledge vault for the project.
 
 ; Operational modes
 : At any given time the observatory is in one of a list of distinct [[operationmodes|operational modes]].
