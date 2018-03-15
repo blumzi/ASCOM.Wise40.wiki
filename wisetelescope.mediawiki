@@ -9,7 +9,9 @@ The telescope is considered active if any of the following activities occur:
 ; Slewing
 : One of the following is in progress:
 :* [http://www.ascom-standards.org/Help/Developer/html/M_ASCOM_DriverAccess_Telescope_SlewToCoordinates.htm SlewToCoordinates], [http://www.ascom-standards.org/Help/Developer/html/M_ASCOM_DriverAccess_Telescope_SlewToCoordinatesAsync.htm SlewToCoordinatesAsync]
-:* [http://www.ascom-standards.org/Help/Developer/html/M_ASCOM_DriverAccess_Telescope_SlewToTarget.htm SlewToTargetAsync]
+:* [http://www.ascom-standards.org/Help/Developer/html/M_ASCOM_DriverAccess_Telescope_SlewToTarget.htm SlewToTarget], [http://www.ascom-standards.org/Help/Developer/html/M_ASCOM_DriverAccess_Telescope_SlewToTargetAsync.htm SlewToTargetAsync]
+:* [http://www.ascom-standards.org/Help/Developer/html/M_ASCOM_DriverAccess_Telescope_MoveAxis.htm MoveAxis] relevant when working from the Dashboard.
+:* [http://www.ascom-standards.org/Help/Developer/html/M_ASCOM_DriverAccess_Telescope_PulseGuide.htm PulseGuide]
  The telescope becomes inactive when the slew is done (including slewing of the dome)
 ; Target setting
 : A TargetRightAscenssion or TargetDeclination have been set
