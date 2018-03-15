@@ -3,11 +3,11 @@
 == Inactivity Timer ==
 This mechanism allows an external program, e.g. the <code>Wise40.ObservatoryMonitor</code>, to ask the telescope driver if it is active or not.  If the telescope is not active, the monitor may decide to park the equipment and close the dome's shutter.
 
-The telescope is considered active if any of the following ASCOM activities is '''''in-progress''''':
-* [http://www.ascom-standards.org/Help/Developer/html/P_ASCOM_DriverAccess_Telescope_Tracking.htm Tracking] has been set to <code>True</code>. The telescope can become inactive when Tracking is set to False.
-* [http://www.ascom-standards.org/Help/Developer/html/M_ASCOM_DriverAccess_Telescope_SlewToCoordinates.htm SlewToCoordinates], [http://www.ascom-standards.org/Help/Developer/html/M_ASCOM_DriverAccess_Telescope_SlewToCoordinatesAsync.htm SlewToCoordinatesAsync]
-* [http://www.ascom-standards.org/Help/Developer/html/M_ASCOM_DriverAccess_Telescope_SlewToTarget.htm SlewToTarget], [http://www.ascom-standards.org/Help/Developer/html/M_ASCOM_DriverAccess_Telescope_SlewToTargetAsync.htm SlewToTargetAsync]
-* [http://www.ascom-standards.org/Help/Developer/html/M_ASCOM_DriverAccess_Telescope_MoveAxis.htm MoveAxis] relevant when working from the Dashboard.
-* [http://www.ascom-standards.org/Help/Developer/html/M_ASCOM_DriverAccess_Telescope_PulseGuide.htm PulseGuide]
-* [http://www.ascom-standards.org/Help/Developer/html/P_ASCOM_DriverAccess_Telescope_TargetRightAscension.htm TargetRightAscenssion] or [http://www.ascom-standards.org/Help/Developer/html/P_ASCOM_DriverAccess_Telescope_TargetDeclination.htm TargetDeclination] have been set
-* [http://www.ascom-standards.org/Help/Developer/html/M_ASCOM_DriverAccess_Telescope_AbortSlew.htm AbortSlew]
+The inactivity timer is restarted whenever any of the following events occurs:
+* [http://www.ascom-standards.org/Help/Developer/html/P_ASCOM_DriverAccess_Telescope_Tracking.htm Tracking] is stopped
+* [http://www.ascom-standards.org/Help/Developer/html/M_ASCOM_DriverAccess_Telescope_SlewToCoordinates.htm SlewToCoordinates] or [http://www.ascom-standards.org/Help/Developer/html/M_ASCOM_DriverAccess_Telescope_SlewToCoordinatesAsync.htm SlewToCoordinatesAsync] end
+* [http://www.ascom-standards.org/Help/Developer/html/M_ASCOM_DriverAccess_Telescope_SlewToTarget.htm SlewToTarget] or [http://www.ascom-standards.org/Help/Developer/html/M_ASCOM_DriverAccess_Telescope_SlewToTargetAsync.htm SlewToTargetAsync] end
+* [http://www.ascom-standards.org/Help/Developer/html/M_ASCOM_DriverAccess_Telescope_MoveAxis.htm MoveAxis] ends (relevant when working from the Dashboard)
+* [http://www.ascom-standards.org/Help/Developer/html/M_ASCOM_DriverAccess_Telescope_PulseGuide.htm PulseGuide] ends
+* [http://www.ascom-standards.org/Help/Developer/html/P_ASCOM_DriverAccess_Telescope_TargetRightAscension.htm TargetRightAscenssion] or [http://www.ascom-standards.org/Help/Developer/html/P_ASCOM_DriverAccess_Telescope_TargetDeclination.htm TargetDeclination] are set
+* [http://www.ascom-standards.org/Help/Developer/html/M_ASCOM_DriverAccess_Telescope_AbortSlew.htm AbortSlew] occurs
