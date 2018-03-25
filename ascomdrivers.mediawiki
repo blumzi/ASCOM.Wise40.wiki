@@ -10,7 +10,10 @@ for the development of hardware drivers for various astronomical observatory com
 Persistent configuration parameters are kept in '''ASCOM''' [http://www.ascom-standards.org/Help/Developer/html/T_ASCOM_Utilities_Profile.htm Profiles].  Drivers usually load the configuration parameters at ''init-time''.
 
 The parameters can be modified via:
-* The '''ASCOM''' ''DriverConnect32'' utility
-* The '''ASCOM''' ''Profile Explorer'' utility
-* The ''Wise40.Dash'' utility by the various entries in the ''Settings'' menu
+* The '''ASCOM''' ''DriverConnect32'' utility has a '''Setup''' button for it
+* The '''ASCOM''' ''Profile Explorer'' utility allows browsing and in-place modifications
+* The ''Wise40.Dash'' utility through the various entries in the ''Settings'' menu
+
+== Wise40 Design Decisions ==
+
 
