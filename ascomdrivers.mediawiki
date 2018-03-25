@@ -19,8 +19,8 @@ The parameters can be modified via:
 === The Facade Design Pattern ===
 === Simulation Mode ===
 === Common Areas ===
-==== Debugger ====
-==== WiseObject ====
-==== Hardware =====
+==== The WiseObject ====
+==== The Debugger ====
+==== The Hardware ====
 
 
