@@ -1,11 +1,10 @@
-= ASCOM Drivers =
+== ASCOM Architecture ==
 
 The [http://www.ascom-standards.org/ ASCOM Organization] provides:
 * Development rules and frameworks
 * Protocol definitions
 for the development of hardware drivers for various astronomical observatory components.
 
-== ASCOM Architecture ==
 === Profiles ===
 Persistent configuration parameters are kept in '''ASCOM''' [http://www.ascom-standards.org/Help/Developer/html/T_ASCOM_Utilities_Profile.htm Profiles].  Drivers usually load the configuration parameters at ''init-time''.
 
