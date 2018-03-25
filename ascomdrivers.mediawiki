@@ -6,9 +6,9 @@ The [http://www.ascom-standards.org/ ASCOM Organization] provides:
 for the development of hardware drivers for various astronomical observatory components.
 
 === Drivers ===
-'''ASCOM''' drivers are actually DLLs ([https://en.wikipedia.org/wiki/Dynamic-link_library Dynamic Link Libraries])
+'''ASCOM''' drivers are actually DLLs ([https://en.wikipedia.org/wiki/Dynamic-link_library Dynamic Link Libraries]) which get dynamically loaded in applications.
 === Profiles ===
-Persistent configuration parameters are kept in '''ASCOM''' [http://www.ascom-standards.org/Help/Developer/html/T_ASCOM_Utilities_Profile.htm Profiles].  Drivers usually load the configuration parameters at ''init-time''.
+Persistent configuration parameters are kept in '''ASCOM''' [http://www.ascom-standards.org/Help/Developer/html/T_ASCOM_Utilities_Profile.htm Profiles].  Drivers usually load these configuration parameters at ''init-time''.
 
 The parameters can be modified via:
 * The '''ASCOM''' ''DriverConnect32'' utility has a '''Setup''' button for it
@@ -16,5 +16,11 @@ The parameters can be modified via:
 * The ''Wise40.Dash'' utility through the various entries in the ''Settings'' menu
 
 == Wise40 Design Decisions ==
+=== The Facade Design Pattern ===
+=== Simulation Mode ===
+=== Common Areas ===
+==== Debugger ====
+==== WiseObject ====
+==== Hardware =====
 
 
