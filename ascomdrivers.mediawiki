@@ -12,4 +12,5 @@ Persistent configuration parameters are kept in '''ASCOM''' [http://www.ascom-st
 The parameters can be modified via:
 * The '''ASCOM''' ''DriverConnect32'' utility
 * The '''ASCOM''' ''Profile Explorer'' utility
+* The ''Wise40.Dash'' utility by the various entries in the ''Settings'' menu
 
