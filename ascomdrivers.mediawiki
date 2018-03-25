@@ -5,6 +5,8 @@ The [http://www.ascom-standards.org/ ASCOM Organization] provides:
 * Protocol definitions
 for the development of hardware drivers for various astronomical observatory components.
 
+=== Drivers ===
+'''ASCOM''' drivers are actually DLLs ([https://en.wikipedia.org/wiki/Dynamic-link_library Dynamic Link Libraries])
 === Profiles ===
 Persistent configuration parameters are kept in '''ASCOM''' [http://www.ascom-standards.org/Help/Developer/html/T_ASCOM_Utilities_Profile.htm Profiles].  Drivers usually load the configuration parameters at ''init-time''.
 
