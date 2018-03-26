@@ -26,7 +26,7 @@ The configurable parameters are:
 :''Recommended Value'': '''Unchecked'''
 
 == Features ==
-== Safety ==
+=== Safety ===
 === Slewing strategy ===
 === Pulse Guiding ===
 === Inactivity Timer ===
