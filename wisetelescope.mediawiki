@@ -18,8 +18,10 @@ The configurable parameters are:
 
 ;Bypass Safety
 :When '''Checked''' this disables the software safety checks performed by the driver.  It is intended '''''ONLY''''' for testing the hardware limits of the telescope (by bypassing the software limits)
-:''Recommended Value'': '''Unchecked'''
+:Affected source code
 :* [https://github.com/blumzi/ASCOM.Wise40/blob/331807cbb7a9841f9b4854ac95c20fc30d4882a0/Telescope/SafetyMonitorTimer.cs#L86 Periodic check while miving]
+:* [https://github.com/blumzi/ASCOM.Wise40/blob/331807cbb7a9841f9b4854ac95c20fc30d4882a0/Telescope/WiseTele.cs#L1118 Trying to use the Dash handpad when ComputerControl is not safe]
+:''Recommended Value'': '''Unchecked'''
 
 == Features ==
 == Safety ==
