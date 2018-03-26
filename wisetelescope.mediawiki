@@ -1,7 +1,7 @@
 == Setup ==
 The <code>Wise40.Telescope</code> setup looks like this:
 
-[https://github.com/blumzi/ASCOM.Wise40/blob/master/Dash/Images/Telescope%20Setup.JPG]
+[[https://github.com/blumzi/ASCOM.Wise40/blob/master/Dash/Images/Telescope%20Setup.JPG]]
 
 == Features ==
 == Safety ==
