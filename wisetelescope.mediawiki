@@ -3,6 +3,10 @@ The <code>Wise40.Telescope</code> setup looks like this:
 
 [[https://github.com/blumzi/ASCOM.Wise40/blob/master/Dash/Images/Telescope%20Setup.JPG]]
 
+The configurable parameters are:
+;Astrometric Accuracy
+:Sets the accuracy of the calculations of the [http://www.ascom-standards.org/Help/Developer/html/T_ASCOM_Astrometry_NOVAS_NOVAS31.htm ASCOM NOVAS31] library.  A Setting of Reduced is suitable for a less powerful computer
+:''Recommended Value'': '''Full'''
 == Features ==
 == Safety ==
 === Slewing strategy ===
