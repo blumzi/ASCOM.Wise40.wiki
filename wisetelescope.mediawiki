@@ -21,6 +21,8 @@ The configurable parameters are:
 :Affected source code
 :* [https://github.com/blumzi/ASCOM.Wise40/blob/331807cbb7a9841f9b4854ac95c20fc30d4882a0/Telescope/SafetyMonitorTimer.cs#L86 Periodic check while miving]
 :* [https://github.com/blumzi/ASCOM.Wise40/blob/331807cbb7a9841f9b4854ac95c20fc30d4882a0/Telescope/WiseTele.cs#L1118 Trying to use the Dash handpad when ComputerControl is not safe]
+:* [https://github.com/blumzi/ASCOM.Wise40/blob/331807cbb7a9841f9b4854ac95c20fc30d4882a0/Telescope/WiseTele.cs#L1138 Trying to Slew the telescope when CmputerControl is not safe]
+
 :''Recommended Value'': '''Unchecked'''
 
 == Features ==
