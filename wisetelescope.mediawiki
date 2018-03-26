@@ -7,6 +7,19 @@ The configurable parameters are:
 ;Astrometric Accuracy
 :Sets the accuracy of the calculations of the [http://www.ascom-standards.org/Help/Developer/html/T_ASCOM_Astrometry_NOVAS_NOVAS31.htm ASCOM NOVAS31] library.  A Setting of Reduced is suitable for a less powerful computer
 :''Recommended Value'': '''Full'''
+
+;Enslave dome
+:When checked this instructs the telescope driver to synchronize the dome's Azimuth with the telescope's slews and/or tracking.
+:''Recommended Value'': '''Checked''' for ''LCO'' and ''WISE'' operational modes, '''Unchecked''' for ''ACP'' mode.
+
+;Calculate refraction
+:Whether to include refraction in the equatorial to horizontal calculations
+:''Recommended Value'':  '''Checked''' for ''LCO'' operational mode.
+
+;Bypass Safety
+:When '''Checked''' this disables the periodic safety checks while the telescope is tracking or slewing.  It is intended '''''ONLY''''' for testing the hardware limits of the telescope (by bypassing the software limits)
+:''Recommended Value'': '''Unchecked'''
+
 == Features ==
 == Safety ==
 === Slewing strategy ===
