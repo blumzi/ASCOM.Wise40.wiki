@@ -5,7 +5,7 @@ The <code>Wise40.Telescope</code> setup looks like this:
 
 The configurable parameters are:
 ;Astrometric Accuracy
-:Sets the accuracy of the calculations of the [http://www.ascom-standards.org/Help/Developer/html/T_ASCOM_Astrometry_NOVAS_NOVAS31.htm ASCOM NOVAS31] library.  A Setting of Reduced is suitable for a less powerful computer
+:Sets the accuracy of the calculations of the [http://www.ascom-standards.org/Help/Developer/html/T_ASCOM_Astrometry_NOVAS_NOVAS31.htm ''ASCOM NOVAS31''] library.  A Setting of Reduced is suitable for a less powerful computer
 :''Recommended Value'': '''Full'''
 
 ;Enslave dome
@@ -19,9 +19,9 @@ The configurable parameters are:
 ;Bypass Safety
 :When '''Checked''' this disables the software safety checks performed by the driver.  It is intended '''''ONLY''''' for testing the hardware limits of the telescope (by bypassing the software limits)
 :Affected source code
-:* [https://github.com/blumzi/ASCOM.Wise40/blob/331807cbb7a9841f9b4854ac95c20fc30d4882a0/Telescope/SafetyMonitorTimer.cs#L86 Periodic check while miving]
+:* [https://github.com/blumzi/ASCOM.Wise40/blob/331807cbb7a9841f9b4854ac95c20fc30d4882a0/Telescope/SafetyMonitorTimer.cs#L86 Periodic safety check while moving]
 :* [https://github.com/blumzi/ASCOM.Wise40/blob/331807cbb7a9841f9b4854ac95c20fc30d4882a0/Telescope/WiseTele.cs#L1118 Trying to use the Dash handpad when ComputerControl is not safe]
-:* [https://github.com/blumzi/ASCOM.Wise40/blob/331807cbb7a9841f9b4854ac95c20fc30d4882a0/Telescope/WiseTele.cs#L1138 Trying to Slew the telescope when CmputerControl is not safe]
+:* [https://github.com/blumzi/ASCOM.Wise40/blob/331807cbb7a9841f9b4854ac95c20fc30d4882a0/Telescope/WiseTele.cs#L1138 Trying to Slew the telescope when ComputerControl is not safe]
 
 :''Recommended Value'': '''Unchecked'''
 
