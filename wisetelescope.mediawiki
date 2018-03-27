@@ -54,6 +54,8 @@ The configurable parameters are:
 
 == Features ==
 === Safety ===
+=== Pointing Model ===
+The current <code>wIse40.Telescope</code> driver does not incorporate a pointing model.
 === Slewing strategy ===
 === Pulse Guiding ===
 === Inactivity Timer ===
