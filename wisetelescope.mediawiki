@@ -9,7 +9,7 @@ Tracking:
 * The ''HourAngle'' gearing mechanism also incorporates a Tracking motor. The tracking-rate is fixed at Sidereal , the original variable-tracking-rate mechanism is disabled
 * The original ''Declination'' tracking mechanism is disabled
 
-The <code>Wise40.Telescope</code> driver uses WiseVirtualMotor objects.
+The <code>Wise40.Telescope</code> driver uses [https://github.com/blumzi/ASCOM.Wise40/blob/331807cbb7a9841f9b4854ac95c20fc30d4882a0/Telescope/WiseMotor.cs#L23 WiseVirtualMotor] objects.
 
 === Controlling hardware ===
 * The various controls on the original old-school console were augmented with mechanical relays, driven by the computer through Digital IO boards (via small solid-state relays).  The control scheme has not been altered.  For example, a single ''Slew'' control is available for both axes so they cannot move independently at '''Set''' and '''Slew''' rates at the same time.
