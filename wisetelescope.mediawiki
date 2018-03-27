@@ -17,7 +17,7 @@ The <code>Wise40.Telescope</code> driver uses [https://github.com/blumzi/ASCOM.W
 The various controls on the original ''old-school'' console were augmented with mechanical relays.  They are driven by the computer through Digital IO boards (via small solid-state relays).
 
 The control scheme has not been altered.  For example, a single ''Slew'' control is available for both axes (shadowing the original '''Slew''' button on the console).  The result is that the axes will both either
-* Move at the '''Slew''' rate if ''Slew'' is activate
+* Move at the '''Slew''' rate if ''Slew'' control is active
 * Move at the '''Set''' rate otherwise
 
 === Positioning hardware ===
