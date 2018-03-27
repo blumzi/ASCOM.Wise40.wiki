@@ -3,7 +3,7 @@ Most of the original hardware is still happily working, and is the pride and joy
 === Driving hardware ===
 Each of the axes (''HourAngle'' and ''Declination'') is driven by a worm and gear wheel mechanism.
 * The ''HourAngle'' axis gear wheel has 720 teeth while the ''Declination'' has a 600
-* Gear boxes combine the drive from the rate-specific motors (slew, set, guide) motors and drive the worm
+* Gear boxes combine the movement from the rate-specific motors (slew, set, guide) motors and drive the worm
 
 Tracking:
 * The ''HourAngle'' gearing mechanism also incorporates a Tracking motor. The tracking-rate is fixed at Sidereal , the original variable-tracking-rate mechanism is disabled
