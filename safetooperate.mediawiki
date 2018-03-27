@@ -56,7 +56,7 @@ The single boolean value reported by the <code>IsSafe</code> method integrates t
 
 == Unsafe Reasons ==
 The <code>SafeToOperate</code> driver will report a detailed list of reasons for being ''unsafe'' through the ASCOM method:
-:: <code>string Command("unsafereasons")</code>
+::<code>string Command("unsafereasons")</code>
 
 == Summary ==
 Well, that's a lot of information but when is it ''safe'' and when is it ''unsafe'' to operate the Wise40 Observatory.  
