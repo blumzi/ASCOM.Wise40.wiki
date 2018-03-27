@@ -1,9 +1,11 @@
 == Hardware ==
 * The original driving motors are still in use
 * Each of the axes is driven by a worm gear mechanism.
-** The HourAngle axis gear wheel has 720 teeth while the Declination has a 600 teeth gear wheel
-** Each axis has a series of gear boxes that combine the drive from the various motors into the drive of the worm
-** In addition to the rate-specific motors (slew, set, guide) the HourAngle gearing mechanism also includes a  Tracking motor.  The tracking is at a fixed sidereal rate.
+** The ''HourAngle'' axis gear wheel has 720 teeth while the ''Declination'' has a 600
+** Each axis has a series of gear boxes that combine the drive from the rate-specific motors (slew, set, guide) motors and drives the worm
+** In addition to the rate-specific motors the ''HourAngle'' gearing mechanism also incorporates a Tracking motor.
+** The original ''Declination'' tracking mechanism is disabled
+** The Tracking is fixed at Sidereal rate (the original variable-tracking-rate mechanism is disabled)
 * The various controls on the original old-school console were augmented with mechanical relays, driven by the computer via Digital IO boards (via small solid-state relays).  The control scheme has not been altered.  For example, a single ''Slew'' control is available for both axes so they cannot move independently at '''Set''' and '''Slew''' rates at the same time.
 * Encoders were added on both axes
 == Setup ==
