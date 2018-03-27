@@ -12,14 +12,19 @@ Tracking:
 The <code>Wise40.Telescope</code> driver uses [https://github.com/blumzi/ASCOM.Wise40/blob/331807cbb7a9841f9b4854ac95c20fc30d4882a0/Telescope/WiseMotor.cs#L23 WiseVirtualMotor] objects.
 
 === Controlling hardware ===
-* The various controls on the original old-school console were augmented with mechanical relays, driven by the computer through Digital IO boards (via small solid-state relays).  The control scheme has not been altered.  For example, a single ''Slew'' control is available for both axes so they cannot move independently at '''Set''' and '''Slew''' rates at the same time.
+The various controls on the original ''old-school'' console were augmented with mechanical relays.  They are driven by the computer through Digital IO boards (via small solid-state relays).
+
+The control scheme has not been altered.  For example, a single ''Slew'' control is available for both axes (shadowing the original '''Slew''' button on the console).  The result is that the axes will both either
+* Move at the '''Slew''' rate if ''Slew'' is activate
+* Move at the '''Set''' rate otherwise
 
 === Positioning hardware ===
-* A set of two absolute optical encoders were added on each axis
-** A 16bit encoder on the axis of the driving gear wheel
-** A 12bit encoder on the axis of the driving worm
-** The encoders are connected in parallel to the IO boards (on wire per each bit)
-** The values read from the wheel and the worm encoders are combined to produce the current position of the axis
+A set of two absolute optical encoders were added on each axis
+* A 16bit encoder on the axis of the driving gear wheel
+* A 12bit encoder on the axis of the driving worm
+* The encoders are connected in parallel to the IO boards (on wire per each bit)
+* The values read from the wheel and the worm encoders are combined to produce the current position of the axis
+
 == Setup ==
 The <code>Wise40.Telescope</code> setup looks like this:
 
