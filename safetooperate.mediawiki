@@ -34,7 +34,7 @@ Each of the sensors has:
 * An '''enabled/disabled''' toggle switch. A disabled sensor will not be sampled.
 * A '''maximal value'''. When exceeded the sensor becomes ''unsafe''.
 * An '''interval''' (in seconds) at which it is sampled.
-* A number of '''repeats'''.  The number of samples needed to decide if the sensor is ''safe'' or ''unsafe''.  The sensor is ''unsafe'' until at least this number of samples has been gathered.
+* A number of '''repeats'''.  The number of samples needed to decide if the sensor is ''safe'' or ''unsafe''.  The sensor is initially ''unsafe'' until at least this number of samples has been gathered.
 
 ; Data Age
 :Both our weather stations include a time stamp in the data they produce.  The ''Unsafe if data is older than'' box sets the maximal age (in seconds) of the data we should use.  if the data is older than this, it will be deemed ''unsafe''.  A value of zero disables this check.
