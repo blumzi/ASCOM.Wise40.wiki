@@ -55,7 +55,7 @@ The configurable parameters are:
 == Features ==
 === Safety ===
 === Pointing Model ===
-The current <code>wIse40.Telescope</code> driver does not incorporate a pointing model.
+The current <code>Wise40.Telescope</code> driver does not incorporate a pointing model.  It is up to external software such as ''LCO'' or ''ACP'' to produce such a model and feed the resulting coordinates to and from the <code>Wise40.Telescope</code> driver.
 === Slewing strategy ===
 === Pulse Guiding ===
 === Inactivity Timer ===
