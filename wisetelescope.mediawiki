@@ -32,7 +32,7 @@ The console has:
 * a square button for raising/lowering the platform
 * position indicators for the telescope axes and focuser.  They are currently disabled
 
-A set of mechanical relays were installed in parallel to the console buttons.  They are driven by the computer through Digital IO boards (via small solid-state relays).
+A set of mechanical relays were installed in parallel to the console buttons.  They are driven by the computer through Digital IO boards (via small solid-state relays).<br>
 <br>
 The control scheme has not been changed.  The result is that the axes will either
 * Both move at the '''Slew''' rate if ''Slew'' control is active
