@@ -34,7 +34,7 @@ The console has:
 
 A set of mechanical relays were installed in parallel to the console buttons.  They are driven by the computer through Digital IO boards (via small solid-state relays).<br>
 <br>
-The control scheme has not been changed.  The result is that the axes will either
+The control scheme has not been changed.  The result is that if both axes are activated simultaneously
 * Both move at the '''Slew''' rate if ''Slew'' control is active
 * Both move at the '''Set''' rate otherwise
 
