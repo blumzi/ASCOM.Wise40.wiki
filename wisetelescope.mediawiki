@@ -5,6 +5,13 @@ Each of the axes (''HourAngle'' and ''Declination'') is driven by a worm and gea
 * The ''HourAngle'' axis gear wheel has 720 teeth while the ''Declination'' has 600
 * Gear boxes combine the movement from the rate-specific motors (slew, set, guide) and drive the worm
 
+Here is a view of the ''HourAngle'' motors and gear box
+[[https://github.com/blumzi/ASCOM.Wise40/blob/master/Dash/Images/HA%20Gears.JPG]]
+
+and a detail of the worm screw 
+
+[[https://github.com/blumzi/ASCOM.Wise40/blob/master/Dash/Images/HA%20Worm.JPG]]
+
 Tracking:
 * The ''HourAngle'' gearing mechanism also incorporates a Tracking motor. The tracking-rate is fixed at ''Sidereal''.  The original system included a mechanism for variable-tracking-rate but it is no longer used
 * The original system also had a ''Declination'' tracking mechanism but it is no longer in use
