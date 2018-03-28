@@ -106,28 +106,28 @@ If the driver is configured to enslave the dome it calculates the target azimuth
 
 For each of the main axes, in a separate thread:
 * Derive the movement direction and distance from the current and target positions
-* Decide at which rate to move the axis. The check is from the highest to the lowest rate, namely ''SlewRate'', ''SetRate'' and ''GuideRate''
-* If the overall distance is greater than the checked rate's ''minimalMovement'', choose the checked rate
-* If not try the next slower rate
-* If the distance is smaller than the smallest ''minimalMovement''no move is needed on this axis
+* Decide at which rate to move the axis. Check from the highest to the lowest rate, namely ''SlewRate'', ''SetRate'' and ''GuideRate''
+* If the overall distance is greater than the checked rate's ''minimalMovement'' parameter, select the checked rate, else try the next slower rate
+* If the distance is smaller than the smallest ''minimalMovement'' parameter no move is needed on this axis
 * Activate the respective WiseVirtualMotor at the selected rate
-* Periodically check if the current position of the axis is within ''stopMovement'' distance from the target.  If so
+* Periodically check if the current position of the axis is within the ''stopMovement'' distance parameter from the target.  If so
 ** Stop the driving motor
 ** Wait for the axis to reach full-stop.  A series of position change samples are taken until 5 of them are within and epsilon distance from zero
 *** For ''Declination'' just wait for the ''Declination'' coordinate to stop changing
 *** For ''HourAngle'', if Tracking wait for the ''RightAscension'' coordinate to stop changing, else wait for the ''HourAngle'' encoder to stop changing
 
 After the axis has stopped moving, the whole situation is reassessed.  The possible decisions are:
-* If we have over-shot while stopping
-** the direction of movement will be flipped
-** a new rate will be chosen according to the movement parameters
-** the motor will be activated
+We have over-shot while stopping
+* the direction of movement will be flipped
+* a new rate will be chosen according to the movement parameters
+* the motor will be activated
 
-* If we moved closer to the target
-** a new rate will be chosen according to the movement parameters
-** the motor will be activated
+We moved closer to the target
+* a new rate will be chosen according to the movement parameters
+* the motor will be activated
 
-* If we are as close to the target as we can be the thread will die
+We are as close to the target as we can be
+* the thread will end
 
 All the threads respect the thread cancellation protocol to allow for the [http://www.ascom-standards.org/Help/Platform/html/M_ASCOM_DeviceInterface_ITelescopeV3_AbortSlew.htm ASCOM AbortSlew] method
 
