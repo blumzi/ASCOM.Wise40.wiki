@@ -14,7 +14,7 @@ and a detail of the ''HourAngle'' worm screw
 [[https://github.com/blumzi/ASCOM.Wise40/blob/master/Dash/Images/HA%20Worm.JPG]]
 
 Tracking:
-* The ''HourAngle'' gearing mechanism also incorporates a Tracking motor. The tracking-rate is fixed at ''Sidereal''.  The original system included a mechanism for variable-tracking-rate but it is no longer used
+* The ''HourAngle'' gearing mechanism incorporates a Tracking motor. The rate is fixed at ''Sidereal''.  The original system included a mechanism for variable-tracking-rate but it is no longer used
 * The original system also had a ''Declination'' tracking mechanism but it is no longer in use
 
 The <code>Wise40.Telescope</code> driver uses four [https://github.com/blumzi/ASCOM.Wise40/blob/331807cbb7a9841f9b4854ac95c20fc30d4882a0/Telescope/WiseMotor.cs#L23 WiseVirtualMotor] objects, one per cardinal direction and one tracking motor
@@ -27,12 +27,12 @@ The original (commissioned in 1971) setup was manually controlled by this consol
 [[https://github.com/blumzi/ASCOM.Wise40/blob/master/Dash/Images/Console.JPG]]
 
 The console has:
-* a handpad of round buttons for moving the telescope.  When any of the cardinal directions buttons is pressed the telescope moves at ''SetRate'' (approx. 1 arc-minute per second).   If the middle (Slew) button is pressed as well, the telescope moves at ''SlewRate'' (approx. 2 degrees per second) 
+* a handpad of round buttons for moving the telescope.  When any of the cardinal directions buttons is pressed the telescope moves at ''SetRate'' (approx. 1 arc-minute per second).   If the middle (Slew) button is pressed simultaneously, the telescope moves at ''SlewRate'' (approx. 2 degrees per second) 
 * square buttons for moving the dome left or right and opening/closing the shutter
 * a square button for raising/lowering the platform
 * position indicators for the telescope axes and focuser.  They are currently disabled
 
-The various buttons were supplemented with mechanical relays.  They are driven by the computer through Digital IO boards (via small solid-state relays).
+A set of mechanical relays were installed in parallel to the console buttons.  They are driven by the computer through Digital IO boards (via small solid-state relays).
 
 The control scheme has not been altered.  The result is that the axes will both either
 * Move at the '''Slew''' rate if ''Slew'' control is active
