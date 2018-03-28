@@ -18,14 +18,15 @@ The original (commissioned in 1971) setup was manually controlled by this consol
 
 [[https://github.com/blumzi/ASCOM.Wise40/blob/master/Dash/Images/Console.JPG]]
 
-The console includes:
+The console has:
 * a handpad of round buttons for moving the telescope.  When any of the cardinal directions buttons is pressed the telescope moves at ''SetRate'' (approx. 1 arc-minute per second).   If the middle (Slew) button is pressed as well, the telescope moves at ''SlewRate'' (approx. 2 degrees per second) 
 * square buttons for moving the dome left or right and opening/closing the shutter
+* a square button for raising/lowering the platform
+* position indicators for the telescope axes and focuser.  They are currently disabled
 
 The various buttons were supplemented with mechanical relays.  They are driven by the computer through Digital IO boards (via small solid-state relays).
 
-
-The control scheme has not been altered.  For example, a single ''Slew'' control is available for both axes (shadowing the original '''Slew''' button on the console).  The result is that the axes will both either
+The control scheme has not been altered.  The result is that the axes will both either
 * Move at the '''Slew''' rate if ''Slew'' control is active
 * Move at the '''Set''' rate otherwise
 
