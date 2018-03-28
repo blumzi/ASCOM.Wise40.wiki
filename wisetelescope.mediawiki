@@ -117,6 +117,7 @@ For each of the main axes, in a separate thread:
 *** For ''HourAngle'', if Tracking wait for the ''RightAscension'' coordinate to stop changing, else wait for the ''HourAngle'' encoder to stop changing
 
 After the axis has stopped moving, the whole situation is reassessed.  The possible decisions are:
+
 We have over-shot while stopping
 * the direction of movement will be flipped
 * a new rate will be chosen according to the movement parameters
