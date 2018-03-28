@@ -5,7 +5,7 @@ Each of the axes (''HourAngle'' and ''Declination'') is driven by a worm and gea
 * The ''HourAngle'' axis gear wheel has 720 teeth while the ''Declination'' has 600
 * Gear boxes combine the movement from the rate-specific motors (slew, set, guide) and drive the worm
 
-Here is a view of the telescope's South end
+Here is a view of the telescope's South end.  The box with the cable in the middle of the ''HourAngle'' axis gear wheel is an encoder protected by sponges.
 
 [[https://github.com/blumzi/ASCOM.Wise40/blob/master/Dash/Images/Rear%20End%20View.JPG]]
 
