@@ -99,7 +99,7 @@ The current <code>Wise40.Telescope</code> driver does not incorporate a pointing
 
 The <code>Wise40.Telescope</code> driver implements all the restrictions above.
 
-For each of the two main axes the driver maintains a [[https://github.com/blumzi/ASCOM.Wise40/blob/331807cbb7a9841f9b4854ac95c20fc30d4882a0/Telescope/WiseTele.cs#L556 movement parameters]] table 
+For each of the two main axes the driver maintains a [https://github.com/blumzi/ASCOM.Wise40/blob/331807cbb7a9841f9b4854ac95c20fc30d4882a0/Telescope/WiseTele.cs#L556 movement parameters] table 
 === Guiding ===
 The <code>Wise40.Telescope</code> driver implements the [http://www.ascom-standards.org/Help/Platform/html/M_ASCOM_DeviceInterface_ITelescopeV3_PulseGuide.htm ASCOM PulseGuide] method and activates the respective directional motor(s) at ''GuideRate'' (approx. 1 arc-sec/sec)
 
