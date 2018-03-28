@@ -99,7 +99,38 @@ The current <code>Wise40.Telescope</code> driver does not incorporate a pointing
 
 The <code>Wise40.Telescope</code> driver implements all the restrictions above.
 
-For each of the two main axes the driver maintains a [https://github.com/blumzi/ASCOM.Wise40/blob/331807cbb7a9841f9b4854ac95c20fc30d4882a0/Telescope/WiseTele.cs#L556 movement parameters] table 
+For each of the two main axes the driver maintains a [https://github.com/blumzi/ASCOM.Wise40/blob/331807cbb7a9841f9b4854ac95c20fc30d4882a0/Telescope/WiseTele.cs#L556 movement parameters] table.
+
+
+If the driver is configured to enslave the dome it calculates the target azimuth and creates a thread that moves the dome accordingly, in the background.
+
+For each of the main axes, in a separate thread:
+* Derive the movement direction and distance from the current and target positions
+* Decide at which rate to move the axis. The check is from the highest to the lowest rate, namely ''SlewRate'', ''SetRate'' and ''GuideRate''
+* If the overall distance is greater than the checked rate's ''minimalMovement'', choose the checked rate
+* If not try the next slower rate
+* If the distance is smaller than the smallest ''minimalMovement''no move is needed on this axis
+* Activate the respective WiseVirtualMotor at the selected rate
+* Periodically check if the current position of the axis is within ''stopMovement'' distance from the target.  If so
+** Stop the driving motor
+** Wait for the axis to reach full-stop.  A series of position change samples are taken until 5 of them are within and epsilon distance from zero
+*** For ''Declination'' just wait for the ''Declination'' coordinate to stop changing
+*** For ''HourAngle'', if Tracking wait for the ''RightAscension'' coordinate to stop changing, else wait for the ''HourAngle'' encoder to stop changing
+
+After the axis has stopped moving, the whole situation is reassessed.  The possible decisions are:
+* If we have over-shot while stopping
+** the direction of movement will be flipped
+** a new rate will be chosen according to the movement parameters
+** the motor will be activated
+
+* If we moved closer to the target
+** a new rate will be chosen according to the movement parameters
+** the motor will be activated
+
+* If we are as close to the target as we can be the thread will die
+
+All the threads respect the thread cancellation protocol to allow for the [http://www.ascom-standards.org/Help/Platform/html/M_ASCOM_DeviceInterface_ITelescopeV3_AbortSlew.htm ASCOM AbortSlew] method
+
 === Guiding ===
 The <code>Wise40.Telescope</code> driver implements the [http://www.ascom-standards.org/Help/Platform/html/M_ASCOM_DeviceInterface_ITelescopeV3_PulseGuide.htm ASCOM PulseGuide] method and activates the respective directional motor(s) at ''GuideRate'' (approx. 1 arc-sec/sec)
 
