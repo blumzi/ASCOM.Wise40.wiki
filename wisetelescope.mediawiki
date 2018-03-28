@@ -87,7 +87,14 @@ The configurable parameters are:
 === Safety ===
 === Pointing Model ===
 The current <code>Wise40.Telescope</code> driver does not incorporate a pointing model.  It is up to external software such as ''LCO'' or ''ACP'' to produce such a model and feed the resulting coordinates to and from the <code>Wise40.Telescope</code> driver.
+
 === Slewing strategy ===
+* Both axes can be slewed simultaneously
+* Not all the slew rate combinations are valid.  If one axis moves at ''SlewRate'' the other can 
+** not move at all
+** move at ''SlewRate
+** move at ''GuideRate''
+:: but not move at ''SetRate''
 === Guiding ===
 The <code>Wise40.Telescope</code> driver implements the [http://www.ascom-standards.org/Help/Platform/html/M_ASCOM_DeviceInterface_ITelescopeV3_PulseGuide.htm ASCOM PulseGuide] method and activates the respective directional motor(s) at ''GuideRate'' (approx. 1 arc-sec/sec)
 
