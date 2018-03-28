@@ -22,7 +22,7 @@ The <code>Wise40.Telescope</code> driver uses four [https://github.com/blumzi/AS
 * Each has control its own set of the digital IO pins
 
 === Controlling hardware ===
-The original (commissioned in 1971) setup was manually controlled by this console:
+The original system (commissioned in 1971) was manually controlled by this console
 
 [[https://github.com/blumzi/ASCOM.Wise40/blob/master/Dash/Images/Console.JPG]]
 
@@ -34,9 +34,9 @@ The console has:
 
 A set of mechanical relays were installed in parallel to the console buttons.  They are driven by the computer through Digital IO boards (via small solid-state relays).
 
-The control scheme has not been altered.  The result is that the axes will both either
-* Move at the '''Slew''' rate if ''Slew'' control is active
-* Move at the '''Set''' rate otherwise
+The control scheme has not been altered.  The result is that the axes will either
+* Both move at the '''Slew''' rate if ''Slew'' control is active
+* Both move at the '''Set''' rate otherwise
 
 === Positioning hardware ===
 A set of two absolute optical encoders were added on each axis
