@@ -6,9 +6,10 @@ Each of the axes (''HourAngle'' and ''Declination'') is driven by a worm and gea
 * Gear boxes combine the movement from the rate-specific motors (slew, set, guide) and drive the worm
 
 Here is a view of the ''HourAngle'' motors and gear box
+
 [[https://github.com/blumzi/ASCOM.Wise40/blob/master/Dash/Images/HA%20Gears.JPG]]
 
-and a detail of the worm screw 
+and a detail of the ''HourAngle'' worm screw 
 
 [[https://github.com/blumzi/ASCOM.Wise40/blob/master/Dash/Images/HA%20Worm.JPG]]
 
