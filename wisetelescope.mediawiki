@@ -93,7 +93,7 @@ The <code>Wise40.Telescope</code> driver supplements the existing [https://githu
 
 The driver checks if it is <code>SafeAtCoordinates(ra, dec)</code>:
 * When asked to Slew to new coordinates by an ASCOM slewing method.  The request will be rejected by throwing the required exception if it is not safe to slew to the required coordinates
-* Periodically while the telescope is ''Tracking'', ''Slewing'' or moving because a ''Handpad'' directional button has been pressed on the ''Dashboard''.  This is implemented by the [https://github.com/blumzi/ASCOM.Wise40/blob/681e5b5eb57d4ab6d4a71157928a1d2dc46d5c45/Telescope/SafetyMonitorTimer.cs#L17 SafetyMonitorTimer]. If the coordinates become unsafe, the driver initiates one of the following automatic recovery strategies:
+* Periodically while the telescope is ''Tracking'', ''Slewing'' or moving because a ''Handpad'' directional button has been pressed on the ''Dashboard''.  This is implemented by the [https://github.com/blumzi/ASCOM.Wise40/blob/681e5b5eb57d4ab6d4a71157928a1d2dc46d5c45/Telescope/SafetyMonitorTimer.cs#L17 SafetyMonitorTimer] running at 10Hz. If the coordinates become unsafe, the driver initiates one of the following automatic recovery strategies:
 
 ::;Do nothing
 :::Just ignore the unsafe condition.  Used only for debugging.
