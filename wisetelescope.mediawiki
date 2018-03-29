@@ -180,3 +180,13 @@ The timer can be '''''re-started''''' by calling the ASCOM method:
 This can be used as a ''keep-alive'' call to avoid equipment park.
 ;Caveat
 :Once the equipment is [http://www.ascom-standards.org/Help/Developer/html/M_ASCOM_DriverAccess_Telescope_Park.htm Park]-ed it '''''MUST''''' be [http://www.ascom-standards.org/Help/Developer/html/M_ASCOM_DriverAccess_Telescope_Unpark.htm Unpark]-ed before work can continue
+
+=== Motion Sampler ===
+The following mechanism is initiated whenever any of the telescope axes starts a new motion.
+
+Each new [https://github.com/blumzi/ASCOM.Wise40/blob/331807cbb7a9841f9b4854ac95c20fc30d4882a0/Telescope/WiseTele.cs#L1585 ''ScopeSlewer''] task creates a [https://github.com/blumzi/ASCOM.Wise40/blob/681e5b5eb57d4ab6d4a71157928a1d2dc46d5c45/Telescope/Grapher.cs#L13 Grapher] object.  This object records every 500 milliseconds the:
+* Elapsed milliseconds from the start of the movement
+* Current coordinate of the axis
+* Log10 of the error (distance to target)
+
+The data files, named <code>slew-started-atHHhMMmSSs-{RA|DEC}.dat</code> are created in the <code>c:\Wise40\Logs\yyyy-mm-dd\</code> folder.  They can be used for plotting and analyzing the axis motion.
