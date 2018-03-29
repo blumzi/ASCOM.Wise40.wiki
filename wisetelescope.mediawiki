@@ -193,3 +193,11 @@ Each new [https://github.com/blumzi/ASCOM.Wise40/blob/331807cbb7a9841f9b4854ac95
 * Log10 of the error (distance to target)
 
 The data files, named <code>slew-started-atHHhMMmSSs-{RA|DEC}.dat</code> are created in the <code>c:\Wise40\Logs\yyyy-mm-dd\</code> folder.  They can be used for plotting and analyzing the axis motion.
+
+=== Simulation Mode ===
+As with all the other ''Wise40'' drivers, when not running on the target machine (''dome-pc'') the hardware elements are fully simulated.  This allows for full testing and integration of the driver on development machines.
+
+This allowed for endeavors such as:
+* Conformity tests
+* Integration with ''ACP''
+to be ran on a home development machine
