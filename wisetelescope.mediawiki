@@ -56,7 +56,7 @@ Here's a (rather fuzzy) detail of the ''HourAngle'' worm encoder
 
 [[https://github.com/blumzi/ASCOM.Wise40/blob/master/Dash/Images/HA%20Worm%20Encoder.JPG]]
 
-== The <code>Wise40.Telescope</code> Setup ==
+== The <code>Wise40.Telescope</code> Driver Setup ==
 The <code>Wise40.Telescope</code> setup looks like this:
 
 <br>
@@ -84,7 +84,10 @@ The configurable parameters are:
 
 :''Recommended Value'': '''Unchecked'''
 
-== <code>Wise40.Telescope</code> Features ==
+== <code>Wise40.Telescope</code> Driver Features ==
+This is a summary of the driver's features
+=== Conformity ===
+The driver passes the '''ASCOM''' conformity (32bit) tests.  A validated conformity test can be found here.
 === Safety ===
 The <code>Wise40.Telescope</code> driver supplements the existing [https://github.com/blumzi/ASCOM.Wise40/wiki/safety#safety-features hardware limits and safety features] with a set of software limits, implemented by the [https://github.com/blumzi/ASCOM.Wise40/blob/681e5b5eb57d4ab6d4a71157928a1d2dc46d5c45/Telescope/WiseTele.cs#L1378 SafeAtCoordinates] function.  The limits are:
 * Altitude >= 16deg
