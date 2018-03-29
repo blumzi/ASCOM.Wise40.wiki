@@ -87,7 +87,7 @@ The configurable parameters are:
 == Driver Features ==
 This is a summary of the driver's features
 === Conformity ===
-The driver passes the '''ASCOM''' conformity (32bit) tests.  This is the ''ASCOM Conform32'' [https://github.com/blumzi/ASCOM.Wise40/blob/master/Telescope/Documents/Telescope%20Conform32%20Results.txt test results].
+The driver passes the '''ASCOM''' conformity (32bit) tests.  These are the ''ASCOM Conform32'' [https://github.com/blumzi/ASCOM.Wise40/blob/master/Telescope/Documents/Telescope%20Conform32%20Results.txt test results].
 === Safety ===
 The <code>Wise40.Telescope</code> driver supplements the existing [https://github.com/blumzi/ASCOM.Wise40/wiki/safety#safety-features hardware limits and safety features] with a set of software limits, implemented by the [https://github.com/blumzi/ASCOM.Wise40/blob/681e5b5eb57d4ab6d4a71157928a1d2dc46d5c45/Telescope/WiseTele.cs#L1378 SafeAtCoordinates] function.  The limits are:
 * Altitude >= 16deg
