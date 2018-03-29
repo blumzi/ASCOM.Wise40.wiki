@@ -93,13 +93,14 @@ The <code>Wise40.Telescope</code> driver supplements the existing [https://githu
 
 The driver checks if it is <code>SafeAtCoordinates(ra, dec)</code>:
 * When asked to Slew to new coordinates by an ASCOM slewing method.  The request will be rejected by throwing the required exception if it is not safe to slew to the required coordinates
-* Periodically while the telescope is ''Tracking'', ''Slewing'' or moving because a ''Handpad'' directional button has been pressed on the ''Dashboard''.  This is implemented by the [https://github.com/blumzi/ASCOM.Wise40/blob/681e5b5eb57d4ab6d4a71157928a1d2dc46d5c45/Telescope/SafetyMonitorTimer.cs#L17 SafetyMonitorTimer]. If the coordinates become unsafe, the driver initiates one of the following recovery strategies:
+* Periodically while the telescope is ''Tracking'', ''Slewing'' or moving because a ''Handpad'' directional button has been pressed on the ''Dashboard''.  This is implemented by the [https://github.com/blumzi/ASCOM.Wise40/blob/681e5b5eb57d4ab6d4a71157928a1d2dc46d5c45/Telescope/SafetyMonitorTimer.cs#L17 SafetyMonitorTimer]. If the coordinates become unsafe, the driver initiates one of the following automatic recovery strategies:
 ;Do nothing
 :Just ignore the unsafe condition.  Used only for debugging.
 ;Backoff
-:- Records which telescope axis(es) are currently moving and in which direction(s)
-:- Stops the movement (any active motors)
-:- Moves the telescope, at Slew speed, in the direction(s) opposite to the last movement, for one second.
+:The driver will try to move the telescope away from the unsafe coordinates by
+:- Recording which motors are currently active and in which directions they're currently moving the telescope
+:- Stopping any active motors
+:- Moving the telescope, at Slew speed, in the directions opposite to the last movement, for one second
 ;Stop
 :Stops any active motors
 === Pointing Model ===
