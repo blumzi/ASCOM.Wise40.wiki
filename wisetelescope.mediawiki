@@ -85,11 +85,8 @@ The configurable parameters are:
 :''Recommended Value'': '''Unchecked'''
 
 == <code>Wise40.Telescope</code> Features ==
-=== Safety ===<br>
-The <code>Wise40.Telescope</code> and <code>Wise40.Dome</code> drivers check this SafetyMonitor internally and will deny requests to move any observatory parts if it is in maintenance mode.
-
-== Software limits ==
-The <code>Wise40.Telescope</code> driver implements the following limits (hard-coded):
+=== Safety ===
+The <code>Wise40.Telescope</code> driver supplements the existing hardware limits and safety features with a set of software limits, implemented by the [https://github.com/blumzi/ASCOM.Wise40/blob/681e5b5eb57d4ab6d4a71157928a1d2dc46d5c45/Telescope/WiseTele.cs#L1378 SafeAtCoordinates] function
 * Altitude >= 16deg
 * -35deg <= Declination <= 89.9deg
 * HourAngle < 7h
