@@ -85,7 +85,21 @@ The configurable parameters are:
 :''Recommended Value'': '''Unchecked'''
 
 == <code>Wise40.Telescope</code> Features ==
-=== Safety ===
+=== Safety ===<br>
+The <code>Wise40.Telescope</code> and <code>Wise40.Dome</code> drivers check this SafetyMonitor internally and will deny requests to move any observatory parts if it is in maintenance mode.
+
+== Software limits ==
+The <code>Wise40.Telescope</code> driver implements the following limits (hard-coded):
+* Altitude >= 16deg
+* -35deg <= Declination <= 89.9deg
+* HourAngle < 7h
+
+The driver uses these limits to:
+* Reject requests to slew to unsafe coordinates
+* Abort <code>Tracking</code> or <code>SlewTo...</code> requests, if the coordinates become unsafe. The driver
+** Records which telescope axis(es) are currently moving and in which direction(s)
+** Stops the movement (any active motors)
+** Moves the telescope, at Slew speed, in the direction(s) opposite to the last movement, for one second.
 === Pointing Model ===
 The current <code>Wise40.Telescope</code> driver does not incorporate a pointing model.  It is up to external software such as ''LCO'' or ''ACP'' to produce such a model and feed the resulting coordinates to and from the <code>Wise40.Telescope</code> driver.
 
