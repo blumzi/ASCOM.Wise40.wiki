@@ -97,9 +97,9 @@ The driver checks if it is <code>SafeAtCoordinates(ra, dec)</code>:
 ;Do nothing
 :Just ignore the unsafe condition.  Used only for debugging.
 ;Backoff
-:** Records which telescope axis(es) are currently moving and in which direction(s)
-:** Stops the movement (any active motors)
-:** Moves the telescope, at Slew speed, in the direction(s) opposite to the last movement, for one second.
+:- Records which telescope axis(es) are currently moving and in which direction(s)
+:- Stops the movement (any active motors)
+:- Moves the telescope, at Slew speed, in the direction(s) opposite to the last movement, for one second.
 ;Stop
 :Stops any active motors
 === Pointing Model ===
