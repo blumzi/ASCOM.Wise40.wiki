@@ -86,17 +86,22 @@ The configurable parameters are:
 
 == <code>Wise40.Telescope</code> Features ==
 === Safety ===
-The <code>Wise40.Telescope</code> driver supplements the existing hardware limits and safety features with a set of software limits, implemented by the [https://github.com/blumzi/ASCOM.Wise40/blob/681e5b5eb57d4ab6d4a71157928a1d2dc46d5c45/Telescope/WiseTele.cs#L1378 SafeAtCoordinates] function
+The <code>Wise40.Telescope</code> driver supplements the existing [https://github.com/blumzi/ASCOM.Wise40/wiki/safety#safety-features hardware limits and safety features] with a set of software limits, implemented by the [https://github.com/blumzi/ASCOM.Wise40/blob/681e5b5eb57d4ab6d4a71157928a1d2dc46d5c45/Telescope/WiseTele.cs#L1378 SafeAtCoordinates] function.  The limits are:
 * Altitude >= 16deg
 * -35deg <= Declination <= 89.9deg
 * HourAngle < 7h
 
-The driver uses these limits to:
-* Reject requests to slew to unsafe coordinates
-* Abort <code>Tracking</code> or <code>SlewTo...</code> requests, if the coordinates become unsafe. The driver
-** Records which telescope axis(es) are currently moving and in which direction(s)
-** Stops the movement (any active motors)
-** Moves the telescope, at Slew speed, in the direction(s) opposite to the last movement, for one second.
+The driver checks if it is <code>SafeAtCoordinates(ra, dec)</code>:
+* When asked to Slew to new coordinates by an ASCOM slewing method.  The request will be rejected by throwing the required exception if it is not safe to slew to the required coordinates
+* Periodically while the telescope is ''Tracking'', ''Slewing'' or moving because a ''Handpad'' directional button has been pressed on the ''Dashboard''.  This is implemented by the [https://github.com/blumzi/ASCOM.Wise40/blob/681e5b5eb57d4ab6d4a71157928a1d2dc46d5c45/Telescope/SafetyMonitorTimer.cs#L17 SafetyMonitorTimer]. If the coordinates become unsafe, the driver initiates one of the following recovery strategies:
+;Do nothing
+:Just ignore the unsafe condition.  Used only for debugging.
+;Backoff
+:** Records which telescope axis(es) are currently moving and in which direction(s)
+:** Stops the movement (any active motors)
+:** Moves the telescope, at Slew speed, in the direction(s) opposite to the last movement, for one second.
+;Stop
+:Stops any active motors
 === Pointing Model ===
 The current <code>Wise40.Telescope</code> driver does not incorporate a pointing model.  It is up to external software such as ''LCO'' or ''ACP'' to produce such a model and feed the resulting coordinates to and from the <code>Wise40.Telescope</code> driver.
 
