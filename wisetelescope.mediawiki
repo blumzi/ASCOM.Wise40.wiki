@@ -6,7 +6,7 @@ Each of the axes (''HourAngle'' and ''Declination'') is driven by a worm and gea
 * Gear boxes combine the movement from the rate-specific motors (slew, set, guide) and drive the worm
 
 Here is a view of the telescope's South end.
-* The box with the cable in the middle of the ''HourAngle'' axis gear wheel is an encoder protected by sponges.
+* The box with the cable in the middle of the ''HourAngle'' axis gear wheel is an encoder encased in a protective foam.
 * At the very upper right corner we can partially see the ''Declination'' gear wheel
 
 
@@ -59,6 +59,7 @@ Here's a (rather fuzzy) detail of the ''HourAngle'' worm encoder
 == The <code>Wise40.Telescope</code> Setup ==
 The <code>Wise40.Telescope</code> setup looks like this:
 
+<br>
 [[https://github.com/blumzi/ASCOM.Wise40/blob/master/Dash/Images/Telescope%20Setup.JPG]]
 
 The configurable parameters are:
@@ -99,8 +100,11 @@ The current <code>Wise40.Telescope</code> driver does not incorporate a pointing
 
 The <code>Wise40.Telescope</code> driver implements all the restrictions above.
 
-For each of the two main axes the driver maintains a [https://github.com/blumzi/ASCOM.Wise40/blob/331807cbb7a9841f9b4854ac95c20fc30d4882a0/Telescope/WiseTele.cs#L556 movement parameters] table.
-
+The driver maintains a [https://github.com/blumzi/ASCOM.Wise40/blob/331807cbb7a9841f9b4854ac95c20fc30d4882a0/Telescope/WiseTele.cs#L556 movement parameters] table that governs the movement decisions below. For each combination of axis and rate, it defines:
+;A minimal movement angle
+:The least distance the axis can move at the given rate.  The rate will not be selected if the target position is closer than this distance, otherwise it will be overshot.
+;A stop movement angle
+:How much will the axis keep moving between motor-stop and full-stop
 
 If the driver is configured to enslave the dome it calculates the target azimuth and creates a thread that moves the dome accordingly, in the background.
 
