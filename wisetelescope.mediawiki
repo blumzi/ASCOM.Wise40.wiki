@@ -119,6 +119,7 @@ The current <code>Wise40.Telescope</code> driver does not incorporate a pointing
 ** move at ''GuideRate''
 :: but cannot move at ''SetRate''
 * Before changing slew rate or changing direction the axis must reach full-stop.
+* A SlewingArbiter implements the following truth table and decides whether to let an axis slew at a specified rate according to the other axis' current rate.  An axis will retry slewing at a given rate for up to 10 minutes.
 
 {|
 |+ Slewing truth table
