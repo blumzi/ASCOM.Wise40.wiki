@@ -50,11 +50,6 @@ Notes:
 
 : Recommended value: '''''Checked'''''
 
-; Bypass SafeToOperate
-: Usually the shutter will only be opened if [https://github.com/blumzi/ASCOM.Wise40/wiki/safetooperate SafeToOperate] allows it. This setting allows bypassing this safety check, and should be checked only for attended operation of the Observatory (e.g. via the [https://github.com/blumzi/ASCOM.Wise40/wiki/Dashboard Dashboard])
-
-: Recommended value: '''''Unchecked'''''
-
 ; Sync vent with shutter
 : Synchronize the opening and closing of the vent with the opening and closing of the dome shutter, to improve air circulation during observing sessions
 
@@ -64,6 +59,11 @@ Notes:
 : When tracking the telescope's motion don't adjust the dome position if the adjustment is less than this number of degrees.
 
 : Recommended value: '''''2.0''''' degrees
+
+;Shutter
+: This box contains the configuration for the WiFi shutter encoder agent
+
+: The Highest and Lowest values define the range between shutter fully-open and fully-closed.
 
 == Movement Optimization ==
 The <code>Wise40.Dome</code> driver, when calibrated, calculates the shortest distance between the current and  the requested Azimuths and sends the dome moving ''CW'' or ''CCW'' accordingly.
