@@ -123,15 +123,15 @@ The current <code>Wise40.Telescope</code> driver does not incorporate a pointing
 
 {|
 |+ Slewing truth table
-!Axis wants !! Other at rateStopped!!Other at rateSlew!!Other at rateSet!!Other at rateGuide
+!Axis wants rate!!Other axis at rateStopped!!Other axis at rateSlew!!Other axis at rateSet!!Other axis at rateGuide
 |-
-|rateStopped||Granted||Granted||Granted||Granted
+|rateStopped||Grant||Grant||Grant||Grant
 |-
-|   rateSlew    ||   Granted     ||   Granted||'''Denied''' || Granted
+|   rateSlew    ||   ''Grant''     ||   ''Grant''||'''Deny''' || ''Grant''
 |-
-|   rateSet   || Granted||'''Denied''' ||Granted||Granted
+|   rateSet   || ''Grant''||'''Deny''' ||''Grant''||''Grant''
 |-
-| rateGuide || Granted || Granted || Granted||Granted
+| rateGuide || ''Grant'' || ''Grant'' || ''Grant''||''Grant''
 |}
 
 
