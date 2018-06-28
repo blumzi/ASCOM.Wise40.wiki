@@ -120,6 +120,11 @@ The current <code>Wise40.Telescope</code> driver does not incorporate a pointing
 :: but cannot move at ''SetRate''
 * Before changing slew rate or changing direction the axis must reach full-stop.
 
+| First Header  | Second Header |
+| ------------- | ------------- |
+| Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  |
+
 The <code>Wise40.Telescope</code> driver implements the restrictions mentioned above.  It maintains a [https://github.com/blumzi/ASCOM.Wise40/blob/331807cbb7a9841f9b4854ac95c20fc30d4882a0/Telescope/WiseTele.cs#L556 movement parameters] table that governs the movement decisions it makes. For each combination of axis and rate, it defines:
 ;A minimal movement angle
 :The least distance the axis can move at the given rate.  The rate will not be selected if the target position is closer than this distance, otherwise it will be overshot.
