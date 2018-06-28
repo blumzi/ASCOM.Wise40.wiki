@@ -190,7 +190,7 @@ The mechanism can be enabled/disabled via the Telescope's Setup window (or the A
 
 When enabled, it is activated whenever an axis starts slewing towards a target.
 
-Each new [https://github.com/blumzi/ASCOM.Wise40/blob/331807cbb7a9841f9b4854ac95c20fc30d4882a0/Telescope/WiseTele.cs#L1585 ''ScopeSlewer''] task creates a [https://github.com/blumzi/ASCOM.Wise40/blob/681e5b5eb57d4ab6d4a71157928a1d2dc46d5c45/Telescope/SlewPlotter.cs#L13 ''SlewPlotter''] object.  This object records to a data-file, every 500 milliseconds:
+Each new [https://github.com/blumzi/ASCOM.Wise40/blob/331807cbb7a9841f9b4854ac95c20fc30d4882a0/Telescope/WiseTele.cs#L1585 ''ScopeSlewer''] task creates a [https://github.com/blumzi/ASCOM.Wise40/blob/b4cb8bb514b4e7f708d0228f2257f221f4278eea/Telescope/Grapher.cs#L15 ''SlewPlotter''] object.  This object records to a data-file, every 500 milliseconds:
 * Elapsed milliseconds from the start of the movement
 * Current coordinate of the axis
 * Log10 of the error (distance to target)
