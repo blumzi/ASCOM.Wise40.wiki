@@ -94,5 +94,5 @@ The Web server answers queries to the http://.../encoder URL by reading the enco
 
 The <code>Wise40.Dome</code> driver uses this interface to
 * get the position of the shutter
-* normalize it between the '''Highest''' and '''Lowest'' setup values and
+* normalize it between the ''Highest'' and ''Lowest'' setup values and
 * produce a ''percent-open'' value.
