@@ -128,7 +128,7 @@ The current <code>Wise40.Telescope</code> driver does not incorporate a pointing
 |-
 |   rateSlew    ||   Granted     ||   Granted||'''Denied''' || Granted
 |-
-|   rateSet   || Granted||'''Denied''' ||Granted||Granted||Granted
+|   rateSet   || Granted||'''Denied''' ||Granted||Granted
 |-
 | rateGuide || Granted || Granted || Granted||Granted
 |}
