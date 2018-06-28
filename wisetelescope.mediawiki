@@ -121,7 +121,9 @@ The current <code>Wise40.Telescope</code> driver does not incorporate a pointing
 * Before changing slew rate or changing direction the axis must reach full-stop.
 
 {|
-|  Orange    ||   Apple   ||   more
+|+ Slewing truth table
+!Wanted rate!!Stopped!!Slew!!Set!!Guide!
+|Stopped||Granted||Granted||Granted||Granted|
 |-
 |   Bread    ||   Pie     ||   more
 |-
