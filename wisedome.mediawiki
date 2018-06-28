@@ -5,7 +5,7 @@ The dome of the Wise40 observatory is a massive 10 meter diameter structure.  It
 * Three wand switches, affixed to the dome's walls, used for calibration
 * A platform that can be raised and lowered is used for servicing the telescope.  A limit switch senses the platform is at its lowest position.  Only then the telescope is safe to be moved without fear of the instruments colliding with the platform.
 * A vent in the wall that can be switched on and off for air circulation
-* A two door, vertical slit shutter.  It opens and closes in about 22 seconds.  It currently doesn't have a status sensor, but we're working on it (see below).
+* A two door, vertical slit shutter.  It opens and closes in about 22 seconds.  It is equipped with a WiFi absolute encoder that produces a ''percent-open'' value.
 
 == Calibration ==
 Most commercial domes have a ''Home'' switch that helps with calibration.  The driver will search for this switch at initialization-time and calibrate itself.  It can (optionally) re-calibrate itself each time the ''Home'' switch is triggered.  The ''Wise40'' dome is a bit more challenging :-)
