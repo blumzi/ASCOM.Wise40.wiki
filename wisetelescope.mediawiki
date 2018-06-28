@@ -184,10 +184,13 @@ This can be used as a ''keep-alive'' call to avoid equipment park.
 ;Caveat
 :Once the equipment is [http://www.ascom-standards.org/Help/Developer/html/M_ASCOM_DriverAccess_Telescope_Park.htm Park]-ed it '''''MUST''''' be [http://www.ascom-standards.org/Help/Developer/html/M_ASCOM_DriverAccess_Telescope_Unpark.htm Unpark]-ed before work can continue
 
-=== Motion Sampler ===
-The following mechanism is initiated whenever any of the telescope axes starts a new motion.
+=== Motion Plotter ===
+We have a mechanism for plotting the telescope axes as they move towards the target.
+The mechanism can be enabled/disabled via the Telescope's Setup window (or the ASCOM Profile Explorer).  It is disabled by default.
 
-Each new [https://github.com/blumzi/ASCOM.Wise40/blob/331807cbb7a9841f9b4854ac95c20fc30d4882a0/Telescope/WiseTele.cs#L1585 ''ScopeSlewer''] task creates a [https://github.com/blumzi/ASCOM.Wise40/blob/681e5b5eb57d4ab6d4a71157928a1d2dc46d5c45/Telescope/Grapher.cs#L13 ''Grapher''] object.  This object records to a data-file, every 500 milliseconds:
+When enabled, it is activated whenever an axis starts slewing towards a target.
+
+Each new [https://github.com/blumzi/ASCOM.Wise40/blob/331807cbb7a9841f9b4854ac95c20fc30d4882a0/Telescope/WiseTele.cs#L1585 ''ScopeSlewer''] task creates a [https://github.com/blumzi/ASCOM.Wise40/blob/681e5b5eb57d4ab6d4a71157928a1d2dc46d5c45/Telescope/SlewPlotter.cs#L13 ''SlewPlotter''] object.  This object records to a data-file, every 500 milliseconds:
 * Elapsed milliseconds from the start of the movement
 * Current coordinate of the axis
 * Log10 of the error (distance to target)
