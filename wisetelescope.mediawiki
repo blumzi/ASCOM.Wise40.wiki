@@ -112,18 +112,14 @@ The driver checks if it is <code>SafeAtCoordinates(ra, dec)</code>:
 The current <code>Wise40.Telescope</code> driver does not incorporate a pointing model.  It is up to external software such as ''LCO'' or ''ACP'' to produce such a model and feed the resulting coordinates to and from the <code>Wise40.Telescope</code> driver.
 
 === Slewing strategy ===
-* Both axes can be slewed simultaneously
-* Not all the slew rate combinations are valid.  If one axis moves at ''SlewRate'' the other can 
-** not move at all
-** move at ''SlewRate
-** move at ''GuideRate''
-:: but cannot move at ''SetRate''
+* The axes slew independently
 * Before changing slew rate or changing direction the axis must reach full-stop.
-* A SlewingArbiter implements the following truth table and decides whether to let an axis slew at a specified rate according to the other axis' current rate.  An axis will retry slewing at a given rate for up to 10 minutes.
+* A SlewingArbiter implements the following truth table and decides whether to let an axis slew at a specified rate according to the other axis' current rate.
+:: An axis will retry slewing at a given rate for up to 10 minutes.
 
 {|
 |+ Slewing truth table
-!Axis wants rate!!Other axis at rateStopped!!Other axis at rateSlew!!Other axis at rateSet!!Other axis at rateGuide
+!This axis wants rate!!Other axis at rateStopped!!Other axis at rateSlew!!Other axis at rateSet!!Other axis at rateGuide
 |-
 |rateStopped||Grant||Grant||Grant||Grant
 |-
