@@ -88,7 +88,7 @@ The vent state (open/closed) can be synchronized with the shutter's state (open/
 The <code>Wise40.Dome.SyncVent</code> setting is set to <code>True</code> while in ''LCO'' operating mode.
 
 == The shutter ==
-The dome shutter is equipped with an draw-wire absolute encoder, read by a [[ESP8266|https://en.wikipedia.org/wiki/ESP8266]] card via [[SSI|https://en.wikipedia.org/wiki/Synchronous_Serial_Interface]].  
+The dome shutter is equipped with an draw-wire absolute encoder, read by a [[ESP8266|https://en.wikipedia.org/wiki/ESP8266]] card (model ESP-12) via [[SSI|https://en.wikipedia.org/wiki/Synchronous_Serial_Interface]].  
 The card runs a mini Web server (accessible within the Wise40 WiFi network).
 The Web server answers queries to the http://.../encoder URL by reading the encoder and replying with the value.
 
