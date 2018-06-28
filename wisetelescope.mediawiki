@@ -124,6 +124,7 @@ The current <code>Wise40.Telescope</code> driver does not incorporate a pointing
 |+ Slewing truth table
 ! !! Other axis rate
 !Wanted rate!!Stopped!!Slew!!Set!!Guide
+|-
 |Stopped||Granted||Granted||Granted||Granted|
 |-
 |   Bread    ||   Pie     ||   more
