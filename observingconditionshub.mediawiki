@@ -22,3 +22,4 @@ In the future we may hook-up additional stations to the '''OCH''', as we purchas
 * We don't use the averaging feature of the OCH.  The values are the ones immediately provided by the underlying drivers
 * The ''Wise40.SafeToOperate'' driver provides setup and logic for accumulating more than the latest weather property
 * The ''ASCOM ObservingConditions'' class provides information about the freshness of the weather readings.  It is up to the user system to decide whether the data is fresh enough and what to do about it.  The ''Wise40.SafeToOperate'' driver considers stale data as not safe.
+* The OCH does not provide any means of combining any given property from more than one source.  For example, at Wise we currently have six Boltwood CloudSensorII stations.  Getting a single value for ''CloudCoverage'' is an open issue (similar to knowing what time it is in a watchmaker's shop :-)
