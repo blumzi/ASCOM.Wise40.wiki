@@ -14,7 +14,7 @@
 == Setup ==
 The <code>SafeToOperate</code> driver is configured by the following Setup window.
 
-<img align="center" src="https://github.com/blumzi/ASCOM.Wise40/SafeToOperate/Images/SafeToOperate-Setup.JPG" alt="...">
+<img align="center" src="https://github.com/blumzi/ASCOM.Wise40/blob/master/SafeToOperate/Images/SafeToOperate-Setup.JPG" alt="...">
 
 
 The values:
