@@ -4,8 +4,8 @@ The station itself is mounted on the wall inside the Wise40 observatory dome.  I
 
 The ''WeatherLink'' software (by Davis Instruments) is configured to:
 * Gather data and every minute use a [https://github.com/blumzi/ASCOM.Wise40/blob/master/VantagePro/Sample%20Files/Weather_Wise40_Vantage_Pro.htx template file] to produce a report file (see [https://github.com/blumzi/ASCOM.Wise40/blob/master/VantagePro/Sample%20Files/Weather_Wise40_Vantage_Pro.htm sample] )
-* Both template and report reside in the <code>c:\Wise40\Weather\Davis VantagePro</code> folder
-* The <code>Wise40.vantagepro</code> driver parses the report on-demand and presents its contents in an ASCOM compliant manner (see below).
+* Both template and report reside in the <code>c:\Wise40\Weather\Davis VantagePro</code> folder on ''dome-pc''
+* The <code>Wise40.vantagepro</code> driver parses the report, on-demand, and presents its contents in an ASCOM compliant manner (see below).
 
 == Preliminary ''WeatherLink'' setup ==
 
@@ -13,7 +13,7 @@ The ''WeatherLink'' software (by Davis Instruments) is configured to:
 
 Copy the [https://github.com/blumzi/ASCOM.Wise40/blob/master/VantagePro/Sample%20Files/Weather_Wise40_Vantage_Pro.htx template file] to <code>c:\Wise40\Weather\Davis VantagePro\Weather_Wise40_Vantage_Pro.htx</code>.
 
-=== Setup WeatherLink ===
+=== Setup ''WeatherLink'' ===
 
 * Open the ''WeatherLink'' application
 * Select ''Setup'' on the main menu
