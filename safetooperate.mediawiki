@@ -9,12 +9,13 @@
 
 * Observatory Automation entities, such as '''LCO''' and maybe '''ACP''' should make sure it is safe to operate the equipment by querying the state of <code>SafeToOperate.IsSafe</code>.
 * The [[obsmon|Observatory Monitor]] application decides, based on <code>SafeToOperate.IsSafe</code> (and other inputs) whether to park the equipment and close the dome shutter.
-* ''Wise40'' drivers (e.g. Telescope, Dome, Focuser, etc.) will throw <code>ASCOM.InvalidOperationException</code>s when asked to perform various actions while <code>SafeToOperate.IsSafe</code> is <code>False</code>.
+* ''Wise40'' drivers (e.g. Telescope, Dome, Focuser, etc.) will throw <code>ASCOM.InvalidOperationException</code> when asked to perform various actions while <code>SafeToOperate.IsSafe</code> is <code>False</code>.
 
 == Setup ==
 The <code>SafeToOperate</code> driver is configured by the following Setup window.
 
-<img align="center" src="https://github.com/blumzi/ASCOM.Wise40/blob/master/SafeToOpen/Images/SafeToOperate-Setup.JPG" alt="...">
+<img align="center" src="https://github.com/blumzi/ASCOM.Wise40/SafeToOperate/Images/SafeToOperate-Setup.JPG
+      " alt="...">
 
 
 The values:
