@@ -3,7 +3,7 @@
 * ''SafeToOperate'' is an [http://www.ascom-standards.org/Help/Platform/html/T_ASCOM_DeviceInterface_ISafetyMonitor.htm ASCOM SafetyMonitor] driver.  It provides a single boolean property named <code>IsSafe</code>.
 * It servers as a '''''single-point-of-information'''''  as to whether it is safe to operate the ''Wise40'' Observatory or not.
 * The decision is based on a [https://github.com/blumzi/ASCOM.Wise40/blob/7bb90981c15c3f75d4fb8133fb4ba6f43f556a8a/SafeToOperate/WiseSafeToOperate.cs#L143 prioritized list] of sensors (see below).  The first unsafe sensor forces the main ''IsSafe'' property to ''False''
-* ''SafeToOperate'' provides a ''''Action("unsafereasons")''''' interface for getting the list of reasons for not being safe
+* ''SafeToOperate'' provides a '''''Action("unsafereasons")''''' interface for getting the list of reasons for not being safe
 
 == Consumers ==
 A few internal and external entities read the <code>SafeToOperate.IsSafe</code> property and act accordingly
