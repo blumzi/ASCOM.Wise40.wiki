@@ -7,7 +7,7 @@ In the ''Wise40'' case we combine:
 * A [https://github.com/blumzi/ASCOM.Wise40/wiki/boltwood Boltwood] station (belonging to the C18 Observatory)
 
 == Who uses it ==
-Observatory automation software packages (e.g. ''LCO'' or ''ACP'') can be configured to use the '''OCH''' as their ''single-point-of-information'' for weather data.  This way they don't need to know what actual weather stations we have and which of them provides what properties.
+Observatory automation software packages (e.g. ''LCO'' or ''ACP'') can be configured to use the '''OCH''' as their ''single-point-of-information'' for weather data.  This way they don't need to know what actual weather stations we have and which of them provide what properties.
 
 == Setup ==
 Our current setup for the '''OCH''' is:
@@ -17,3 +17,8 @@ Our current setup for the '''OCH''' is:
 Most of the information is sourced from the VantagePro2 station, some from the Boltwood station.
 
 In the future we may hook-up additional stations to the '''OCH''', as we purchase new ones or gain access to more of the stations available in the ''Wise'' compound.
+
+== Notes ==
+* We don't use the averaging feature of the OCH.  The values are the ones immediately provided by the underlying drivers
+* The ''Wise40.SafeToOperate'' driver provides setup and logic for accumulating more than the latest weather property
+* The ''ASCOM ObservingConditions'' class provides information about the freshness of the weather readings.  It is up to the user system to decide whether the data is fresh enough and what to do about it.  The ''Wise40.SafeToOperate'' driver considers stale data as not safe.
