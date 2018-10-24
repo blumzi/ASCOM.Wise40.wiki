@@ -6,13 +6,10 @@
 * <code>SafeToOperate</code> provides an <code>Action("unsafereasons")</code> interface for getting the list of reasons for not being safe
 
 == Consumers ==
-A few internal and external entities read the <code>SafeToOperate.IsSafe</code> property and act accordingly
 
-* The <code>Wise40.Dome</code> driver accepts requests to open the shutter only if <code>SafeToOperate.IsSafe</code> is True.
-* Observatory Automation entities, such as '''LCO''' and maybe '''ACP''' should make sure it is safe to operate the equipment by querying the state of <code>SafeToOperate.IsSafe</code>. <br>
-:: When observations workload becomes available the software should wait for <code>SafeToOperate.IsSafe</code> to become <code>True</code> before opening the dome shutter and start working.<br>
-:: While the workload is in progress the software should periodically query <code>SafeToOperate.IsSafe</code> and abort operations if the conditions have become unsafe.
-* The [[obsmon|Observatory Monitor]] application can decide, based on <code>SafeToOperate.IsSafe</code> (and other inputs) whether to park the equipment and close the dome shutter.
+* Observatory Automation entities, such as '''LCO''' and maybe '''ACP''' should make sure it is safe to operate the equipment by querying the state of <code>SafeToOperate.IsSafe</code>.
+* The [[obsmon|Observatory Monitor]] application decides, based on <code>SafeToOperate.IsSafe</code> (and other inputs) whether to park the equipment and close the dome shutter.
+* ''Wise40'' drivers (e.g. Telescope, Dome, Focuser, etc.) will throw <code>ASCOM.InvalidOperationException</code>s when asked to perform various actions while <code>SafeToOperate.IsSafe</code> is <code>False</code>.
 
 == Setup ==
 The <code>SafeToOperate</code> driver is configured by the following Setup window.
