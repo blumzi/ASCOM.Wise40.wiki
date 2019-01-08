@@ -32,3 +32,4 @@ This Wiki serves as the common knowledge vault for the project.
 
 ; What happens when ... 
 : Some [[sequences|sequence diagrams]] explaining the flow of logics
+: Another diagrams [[diagram|page]]
