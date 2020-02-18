@@ -1,7 +1,7 @@
 # The Observatory Monitor
 This application monitors the status of the Wise40 Observatory and may decide to shut it down when any of the following conditions occur:
 * A [[Human Intervention|humanintervention]] has been activated
-* It is not [[safetooperate|SafeToOperate]]
+* It is not [[SafeToOperate|safetooperate]]
 * The telescope has been idle for a long while (settable, defaulting to 1 hour)
 
 ## The interface
@@ -14,7 +14,7 @@ Some statuses are displayed:
 * The observatory's operating mode (can be either **LCO**, **Wise** or **ACP**)
 * A countdown to when the next status check will be performed (see below)
 * The _Computer Control_ status (either **operational** or **maintenance**) reflects the position of the respective toggle switch at the back of the console
-* The _Safety_ status reflects the current value of the [[safetooperate|SafeToOperate]] component.  If not safe, the tool tip will show the reasons for it not being safe
+* The _Safety_ status reflects the current value of the [[SafeToOperate|safetooperate]] component.  If not safe, the tool tip will show the reasons for it not being safe
 * The _Telescope_ status reflects whether the telescope is **Active** (the tool tip will show the current activities) or **Idle**
 
 The operator can use the buttons to:
