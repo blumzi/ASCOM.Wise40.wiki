@@ -4,3 +4,7 @@ As things are not ideal (the code is not that clever and the sensors not very re
 
 ## Activation/Deactivation
 The _Human Intervention_ can be activated or deactivated via the [[obsmon|Observatory Monitor]].  The current status is displayed and there is a button for activating/deactivating it.
+
+When a Human Intervention is activated, the following window appears:
+
+![](Dash/Images/HumanIntervention.JPG)
