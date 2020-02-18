@@ -1,6 +1,6 @@
 # The Observatory Monitor
 This application monitors the status of the Wise40 Observatory and may decide to shut it down when any of the following conditions occur:
-* A [[humanintervention|Human Intervention]] has been activated
+* A [[Human Intervention|humanintervention]] has been activated
 * It is not [[safetooperate|SafeToOperate]]
 * The telescope has been idle for a long while (settable, defaulting to 1 hour)
 
@@ -19,7 +19,7 @@ Some statuses are displayed:
 
 The operator can use the buttons to:
 * Turn the projector inside the dome on or off
-* Activate or deactivate a [[humanintervention|Human Intervention]]
+* Activate or deactivate a [[Human Intervention|humanintervention]]
 
 ## Mode of operation
 ### Monitoring
