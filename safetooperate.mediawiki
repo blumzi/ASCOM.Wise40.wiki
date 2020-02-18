@@ -4,12 +4,14 @@
 * It servers as a '''''single-point-of-information'''''  as to whether it is safe to operate the ''Wise40'' Observatory or not.
 * The decision is based on a [https://github.com/blumzi/ASCOM.Wise40/blob/fea5f76bcf5658463423ac4858a8714a34157744/SafeToOperate/WiseSafeToOperate.cs#L154 prioritized list] of sensors (see below).  The first unsafe sensor forces the main <code>IsSafe</code> property to <code>False</code>
 * <code>SafeToOperate</code> provides an <code>Action("unsafereasons")</code> interface for getting the list of reasons for not being safe
+* <code>SafeToOperate</code> also provides centralized safety information to the other observatories in the Wise campus.  The <code>IsSafe</code> value is derived from the same set of sensors as for the ''Wise40'' observatory, while disregarding those defined as '''Wise40Specific''' (such as the ''Wise40'' door-lock, platform, etc.).  This information is provided via the <code>Action("wise-issafe")</code> and <code>Action("wise-unsafereasons")</code> interfaces.
 
 == Consumers ==
 
 * Observatory Automation entities, such as '''LCO''' and maybe '''ACP''' should make sure it is safe to operate the equipment by querying the state of <code>SafeToOperate.IsSafe</code>.
 * The [[obsmon|Observatory Monitor]] application decides, based on the value of <code>SafeToOperate.IsSafe</code> (and other inputs) whether to park the equipment and close the dome shutter.
 * ''Wise40'' drivers (e.g. Telescope, Dome, Focuser, etc.) will throw <code>ASCOM.InvalidOperationException</code> when asked to perform various actions while <code>SafeToOperate.IsSafe</code> is <code>False</code>.
+* Safety monitoring elements running at other observatories in the ''Wise'' campus may query the central <code>wise-issafe</code> and <code>wise-unsafereasons</code> and benefit from the central safety decisions
 
 == Setup ==
 The <code>SafeToOperate</code> driver is configured by the following Setup window.
