@@ -37,3 +37,8 @@ When either the _Telescope_ has become **Idle** or it is no longer _SafeToOperat
 
 The observatory will become **Idle**.  Whenever conditions come back to normal it will re-start serving commands from its clients (usually **LCO**).
 
+### Logging
+A running log of all the decisions taken and the actions performed is shown in the scroll-able log section of the main interface window.
+
+A daily log file (`C:\Wise40\Logs\<current-date>\ObservatoryMonitor.txt`) keeps record of all the logged items.
+
