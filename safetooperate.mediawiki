@@ -2,13 +2,13 @@
 
 * <code>SafeToOperate</code> is an [http://www.ascom-standards.org/Help/Platform/html/T_ASCOM_DeviceInterface_ISafetyMonitor.htm ASCOM SafetyMonitor] driver.  It provides a single boolean property named <code>IsSafe</code>.
 * It servers as a '''''single-point-of-information'''''  as to whether it is safe to operate the ''Wise40'' Observatory or not.
-* The decision is based on a [https://github.com/blumzi/ASCOM.Wise40/blob/7bb90981c15c3f75d4fb8133fb4ba6f43f556a8a/SafeToOperate/WiseSafeToOperate.cs#L143 prioritized list] of sensors (see below).  The first unsafe sensor forces the main <code>IsSafe</code> property to <code>False</code>
+* The decision is based on a [https://github.com/blumzi/ASCOM.Wise40/blob/fea5f76bcf5658463423ac4858a8714a34157744/SafeToOperate/WiseSafeToOperate.cs#L154 prioritized list] of sensors (see below).  The first unsafe sensor forces the main <code>IsSafe</code> property to <code>False</code>
 * <code>SafeToOperate</code> provides an <code>Action("unsafereasons")</code> interface for getting the list of reasons for not being safe
 
 == Consumers ==
 
 * Observatory Automation entities, such as '''LCO''' and maybe '''ACP''' should make sure it is safe to operate the equipment by querying the state of <code>SafeToOperate.IsSafe</code>.
-* The [[obsmon|Observatory Monitor]] application decides, based on <code>SafeToOperate.IsSafe</code> (and other inputs) whether to park the equipment and close the dome shutter.
+* The [[obsmon|Observatory Monitor]] application decides, based on the value of <code>SafeToOperate.IsSafe</code> (and other inputs) whether to park the equipment and close the dome shutter.
 * ''Wise40'' drivers (e.g. Telescope, Dome, Focuser, etc.) will throw <code>ASCOM.InvalidOperationException</code> when asked to perform various actions while <code>SafeToOperate.IsSafe</code> is <code>False</code>.
 
 == Setup ==
@@ -19,19 +19,19 @@ The <code>SafeToOperate</code> driver is configured by the following Setup windo
 
 The values:
 * Are saved to the respective ASCOM profile.
-* Are read by the driver at initialization-time. This means that in order to re-load the settings the application (e.g. the ''ASCOM Remote Driver Server'') needs to be re-started.
+* Are read by the driver at initialization-time. This means that in order to re-load the settings the application (e.g. the ''ASCOM Remote Server'') needs to be re-started.
 
 Each of the sensors has:
 * An '''enabled/disabled''' toggle switch. A disabled sensor will not be sampled.
 * A '''maximal value'''. When exceeded the sensor becomes ''unsafe''.
 * An '''interval''' (in seconds) at which it is sampled.
-* A number of '''repeats'''.  The number of samples needed to decide if the sensor is ''safe'' or ''unsafe''.  The sensor is initially ''unsafe'' until at least this number of samples has been gathered.
+* A number of '''repeats'''.  The number of consecutive readings needed to decide if the sensor is ''safe''.  The sensor is initially ''unsafe'' until at least this number of samples has been gathered.
 
 ; Data Age
-:Both our weather stations include a time stamp in the data they produce.  The ''Unsafe if data is older than'' box sets the maximal age (in seconds) of the data we should use.  if the data is older than this, it will be deemed ''unsafe''.  A value of zero disables this check.
+:The weather stations include a time stamp in the data they produce.  The ''Unsafe if data is older than'' box sets the maximal age (in seconds) of the data we should use.  if the data is older than this, it will be deemed ''unsafe''.  A value of zero disables this check.
 
 ; Stabilization period
-: If the status changes from ''safe'' to ''unsafe'' the driver stays ''unsafe'' for a period of time to let conditions become stable again.  The ''Restore Safety after'' box specifies the length (in minutes) of the ''stabilization'' period. It is common for all the sensors.<br>
+: If the status changes from ''safe'' to ''unsafe'' the driver stays ''unsafe'' for a period of time to let conditions become stable again.  The ''Restore Safety after'' box specifies the length (in minutes) of the ''stabilization'' period. It is common to all the sensors.<br>
 <br>
 The ''Sun'' sensor (calculated value)
 * Does not have a ''stabilization'' period
@@ -48,7 +48,7 @@ The single boolean value reported by the <code>IsSafe</code> method integrates t
 == Unsafe Reasons ==
 The <code>SafeToOperate</code> driver will report a detailed list of reasons for being ''unsafe'' through the ASCOM method:
 
-  string Command("unsafereasons")
+  string Action("unsafereasons", "")
 
 == Summary ==
 Well, that's a lot of information but when is it ''safe'' and when is it ''unsafe'' to operate the Wise40 Observatory.  
