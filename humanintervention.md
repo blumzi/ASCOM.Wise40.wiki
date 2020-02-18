@@ -5,6 +5,10 @@ As things are not ideal (the code is not that clever and the sensors not very re
 ## Activation/Deactivation
 The _Human Intervention_ can be activated or deactivated via the [[obsmon|Observatory Monitor]].  The current status is displayed and there is a button for activating/deactivating it.
 
-When a Human Intervention is activated, the following window appears:
+When a _Human Intervention_ is activated, the following window appears:
 
-![](Dash/Images/HumanIntervention.JPG)
+![](https://github.com/blumzi/ASCOM.Wise40/blob/master/Dash/Images/HumanIntervention.JPG)
+
+* The Operator's name goes into the `Operator` text field (it will be pre-populated if the operator is already known)
+* The reason for activating this intervention goes into the `Reason` field.  Please make this as informative as possible!
+* The `Campus global` check box (pre-checked) indicates whether this intervention is relevant to all the observatories on campus (when checked) or just to the **Wise40** observatory (when un-checked).
