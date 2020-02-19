@@ -2,7 +2,7 @@
 This application monitors the status of the Wise40 Observatory and may decide to shut it down when any of the following conditions occur:
 * A [[Human Intervention|humanintervention]] has been activated
 * It is not [[SafeToOperate|safetooperate]]
-* The telescope has been idle for a long while (settable, defaulting to 1 hour)
+* The telescope is [[idle|https://github.com/blumzi/ASCOM.Wise40/wiki/wisetelescope#inactivity-timer]]
 
 ## The interface
 The Observatory Monitor displays the following window:
